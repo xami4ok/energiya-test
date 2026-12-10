@@ -38,6 +38,14 @@ nav.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-
 .chips button{font:inherit;font-size:14px;padding:7px 12px;min-height:38px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .chips button[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1.5px var(--acc);font-weight:700}
 .chips small{color:var(--mut);margin-left:4px}
+.srcs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 10px}
+.srcs b{font-size:14px;color:var(--mut);margin-right:4px}
+.srcs button{font:inherit;font-size:14px;display:inline-flex;gap:7px;align-items:center;padding:7px 12px;min-height:38px;border-radius:8px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.srcs button i{display:grid;place-items:center;width:18px;height:18px;border-radius:4px;border:1.5px solid var(--mut);font-style:normal;font-size:13px;line-height:1}
+.srcs button[aria-pressed=true]{border-color:var(--acc)}
+.srcs button[aria-pressed=true] i{background:var(--acc);border-color:var(--acc);color:#fff}
+.srcs small{color:var(--mut)}
+.srctag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:999px;background:var(--gbg);color:var(--g);margin:0 4px 0 0}
 button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,30px)}
 .meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--mut);font-size:14px;margin-bottom:10px}
@@ -109,6 +117,7 @@ footer{margin-top:28px;color:var(--mut);font-size:13px}
   <button data-m="mist" aria-pressed="false"></button>
   <button data-m="all" aria-pressed="false"></button>
 </nav>
+<div class="srcs" id="srcs"></div>
 <div class="chips" id="chips"></div>
 <main id="view"></main>
 <footer id="foot"></footer>
@@ -548,7 +557,14 @@ window.QB=[
 ["S","2000 йилгача бинолар ташқи ҳимоя конструкциялари қандай талаблар асосида лойиҳаланган?","Гигиеник талаблар асосида","Энергия самарадорлик асосида","Яшил стандартлар асосида","Халқаро стандартлар",""],
 ["S","Лойиҳа-смета ҳужжатлари таркибига қандай махсус бўлим киритилган?","“Энергия самарадорлик” бўлими","“Экология” бўлими","“Дизайн” бўлими","“Реклама” бўлими",""],
 ["S","2030 йилга келиб мамлакат иқтисодиётининг энергия сарфи неча фоизга камайиши керак?","30%","5%","50%","70%","“Energiya samaradorligi va tejamkorligi” мақоласи."],
-["S","Қурилишда банд бўлган ишчилар сони (лекция бўйича)?","1,2 млн киши","120 минг","12 млн","500 минг",""]
+["S","Қурилишда банд бўлган ишчилар сони (лекция бўйича)?","1,2 млн киши","120 минг","12 млн","500 минг",""],
+// ===== Қўшимча: “Савол-жавоб” ва “тест Энергия самарадорлик” файлларидан =====
+["S", "Биноларнинг энергия самарадорлиги атамасига изоҳ беринг.", "Сарфланадиган энергия ресурсларини тежашни ҳисобга олган ҳолда бино ва иншоотларни (сифати, ҳажми ва хизмат даври) такомиллаштиришга қаратилган чора-тадбирлар мажмуини амалга ошириш усули", "Бино ва иншоотларнинг дастлабки имкониятларини сақлаган ҳолда энергия ресурслари истеъмолини камайтириш бўйича чора-тадбирлар мажмуи", "Бино ва иншоотларни қуриш учун ажратилган маблағлар ҳажми", "Фақат электр энергиясини тежаш чоралари", "Иккинчи вариант — “энергия тежамкорлиги” таърифи, адаштирманг."],
+["S", "Тўсувчи конструкцияларга қайси конструктив элементлар киради?", "Ташқи девор; пойдевор ва ертўла деворлари; томёпма; чордоқ ва қаватлараро ораёпмалар; пол; дераза, фонар, эшик ва дарвозалар", "Фақат ички деворлар ва тўсиқлар", "Колонналар, ригеллар ва зиналар", "Фақат пойдевор ва ертўла", ""],
+["N", "Тўсувчи конструкцияларнинг иссиқлик изоляцияловчи қатламларида қуруқ ҳолатдаги материалларнинг иссиқлик ўтказувчанлик коэффициенти одатда қанча бўлиши керак? (Савол-жавоб бўйича)", "0,14 Вт/(м·°С)", "0,6 Вт/(м·°С)", "1,0 Вт/(м·°С)", "1,4 Вт/(м·°С)", "“Савол-жавоб” файлидаги жавоб. ҚМҚ 2.01.04-18 1.6-бандида эса 0,06 келтирилган."],
+["S", "Тутун чиқарилаётган қувур (газоход) деб нимага айтилади?", "Автоматлаштирилган иситиш қозонидан ёниш маҳсулотларини тутун йўлигача етказиб берувчи газ сизиб чиқмайдиган канал ёки қувур", "Ҳавони етказиб бериш ёки чиқариш учун канал ёки қувур", "Ёниш маҳсулотларини атмосферага вертикал чиқарувчи канал (тутун йўли)", "Иссиқ сув узатиш қувури", ""],
+["L", "Республикадаги барча ёқилғи (автобензин, суюлтирилган ва сиқилган газ) қуйиш шохобчаларининг маиший-техник эҳтиёжлари ва ҳудудини ёритиш учун электр энергиясининг камида неча фоизи қуёш панеллари орқали қопланиши талаб этилади?", "50%", "60%", "70%", "Тўғри жавоб мавжуд эмас", "ПФ-220. Файлда тўғри жавоб белгиланмаган — А вариант олинди."],
+["Y", "Ҳаракат сенсори бу ...", "Ҳаракатни сезса, чироқлар ёки бошқа жиҳозларни ёқадиган қурилма", "Инсонлар ҳаракатланишини тўхтатадиган қурилма", "Автомобиллар ҳаракатланишини тўхтатадиган қурилма", "Тўғри жавоб мавжуд эмас", ""]
 ];
 
 </script>
@@ -989,6 +1005,62 @@ window.QB_RU=(window.QB_RU||[]).concat([
 ["На сколько процентов должна снизиться энергоёмкость экономики страны к 2030 году?","30%","5%","50%","70%","Статья «Energiya samaradorligi va tejamkorligi»."],
 ["Число работников, занятых в строительстве (по лекции)?","1,2 млн человек","120 тысяч","12 млн","500 тысяч",""]
 ]);
+// Дополнительно: из «Савол-жавоб» и «тест Энергия самарадорлик»
+window.QB_RU=window.QB_RU.concat([
+[
+"Дайте определение термина «энергоэффективность зданий».",
+"Способ реализации комплекса мер, направленных на совершенствование зданий и сооружений (качество, объём и срок службы) с учётом экономии расходуемых энергоресурсов",
+"Комплекс мер по снижению потребления энергоресурсов при сохранении исходных возможностей зданий и сооружений",
+"Объём средств, выделенных на строительство зданий и сооружений",
+"Только меры по экономии электроэнергии",
+"Второй вариант — определение «энергосбережения», не перепутайте."
+],
+[
+"Какие конструктивные элементы относятся к ограждающим конструкциям?",
+"Наружная стена; фундамент и стены подвала; покрытие; чердачные и междуэтажные перекрытия; пол; окна, фонари, двери и ворота",
+"Только внутренние стены и перегородки",
+"Колонны, ригели и лестницы",
+"Только фундамент и подвал",
+""
+],
+[
+"Каким обычно должен быть коэффициент теплопроводности материалов в сухом состоянии в теплоизоляционных слоях ограждающих конструкций? (по «Савол-жавоб»)",
+"0,14 Вт/(м·°С)",
+"0,6 Вт/(м·°С)",
+"1,0 Вт/(м·°С)",
+"1,4 Вт/(м·°С)",
+"Ответ из файла «Савол-жавоб». В п. 1.6 КМК 2.01.04-18 указано 0,06."
+],
+[
+"Что называют дымоотводящей трубой (газоходом)?",
+"Газонепроницаемый канал или труба, отводящая продукты сгорания от автоматизированного котла до дымохода",
+"Канал или труба для подачи или удаления воздуха",
+"Вертикальный канал, выводящий продукты сгорания в атмосферу (дымоход)",
+"Труба подачи горячей воды",
+""
+],
+[
+"Какая минимальная доля электроэнергии для бытово-технических нужд и освещения территории всех автозаправочных станций (бензин, сжиженный и сжатый газ) должна покрываться солнечными панелями?",
+"50%",
+"60%",
+"70%",
+"Правильного ответа нет",
+"УП-220. В файле правильный ответ не отмечен — взят вариант А."
+],
+[
+"Датчик движения — это ...",
+"Устройство, которое при обнаружении движения включает свет или другое оборудование",
+"Устройство, останавливающее движение людей",
+"Устройство, останавливающее движение автомобилей",
+"Правильного ответа нет",
+""
+]
+]);
+
+</script>
+<script>
+// Из каких файлов взяты вопросы: номера (с 0) в window.QB. Вопрос может быть сразу в нескольких файлах.
+window.SOURCES=[{"k": "te", "name": "тест Энергия самарадорлик", "ids": [0, 1, 2, 3, 5, 6, 7, 27, 28, 29, 30, 31, 32, 33, 34, 45, 46, 47, 48, 50, 51, 70, 71, 72, 84, 86, 88, 147, 148, 149, 150, 151, 153, 154, 155, 156, 157, 158, 170, 171, 172, 173, 176, 177, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 243, 290, 311, 343, 376, 377, 378, 411, 412, 413, 425, 426]}, {"k": "sj", "name": "Савол-жавоб", "ids": [70, 72, 75, 76, 83, 86, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 117, 121, 374, 375, 397, 398, 399, 400, 401, 421, 422, 423, 424]}, {"k": "tl", "name": "ТЕСТЛАР", "ids": [0, 1, 3, 5, 6, 7, 70, 71, 72, 88, 144, 147, 148, 149, 150, 151, 153, 154, 155, 156, 157, 158, 159, 170, 171, 172, 173, 176, 177, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 243, 290, 343, 376, 377, 378, 411, 412, 413]}];
 
 </script>
 <script>
@@ -1013,8 +1085,8 @@ function lat(s){
 }
 // ---------- интерфейс ----------
 const UI={
- cy:{h1:"Энергия самарадорлик: тест тренажёри",stat:(n,s,w)=>`Жами <b>${n}</b> савол · ўтилган <b>${s}</b> · хатоларда <b>${w}</b>`,tabs:["Машқ","Имтиҳон","Хатоларим","Барча саволлар ва жавоблар"],allT:"Барча мавзулар",qOf:(i,n)=>`Савол ${i} / ${n}`,choose:"Жавобни танланг",next:"Кейинги",nextHint:"Enter — кейинги",yes:"Тўғри.",no:"Нотўғри.",right:"Тўғри жавоб:",noMist:"Ҳозирча хато йўқ. Машқ ёки имтиҳондан ўтинг — нотўғри жавоблар шу ерга тушади.",noQ:"Савол йўқ.",round:n=>`Айлана тугади: ${n} та савол.`,again:"Яна бир марта (аралаштириб)",mistP:"Хатолар устида ишлаш · ",howMany:"Саволлар сони",allOf:" (мавзудаги барчаси)",time:"Вақт",noLim:"Чекловсиз",perMin:"Ҳар саволга 1 дақиқа",per30:"Ҳар саволга 30 сония",info:t=>`Мавзу: ${t}. Жавоблар охирида текширилади; натижа энергия самарадорлик синфи кўринишида.`,allTl:"барча мавзулар",start:"Имтиҳонни бошлаш",examHint:"Жавоб дарҳол қабул қилинади, натижа — охирида",outOf:(o,n,g)=>`${n} тадан ${o} та тўғри · ${g} синф`,newEx:"Янги имтиҳон",toMist:"Хатоларга ўтиш",lt50:"50% дан кам",your:"Сизнинг жавобингиз: ",noAns:"Жавоб берилмаган (вақт тугади)",rightL:"Тўғри: ",search:"Саволлар ва жавоблар бўйича қидириш",nQ:n=>`${n} та савол`,none:"Ҳеч нарса топилмади.",errs:n=>` · хатолар: ${n}`,foot:"Саволлар жилддаги файллардан йиғилган: тайёр тестлар (ТЕСТЛАР, Савол-жавоб, тест Энергия самарадорлик, Energiya samaradorligi, «Энергия тежамкорлик» сканлари) ва 1.1–3.6 маърузалар. Вариантлар ҳар сафар аралаштирилади. Тугмалар: 1–4 — жавоб, Enter — кейинги. Натижалар фақат шу браузерда сақланади.",html:"uz-Cyrl"},
- ru:{h1:"Энергоэффективность: тест-тренажёр",stat:(n,s,w)=>`Всего <b>${n}</b> вопросов · пройдено <b>${s}</b> · в ошибках <b>${w}</b>`,tabs:["Тренировка","Экзамен","Мои ошибки","Все вопросы с ответами"],allT:"Все темы",qOf:(i,n)=>`Вопрос ${i} из ${n}`,choose:"Выберите ответ",next:"Дальше",nextHint:"Enter — следующий",yes:"Верно.",no:"Неверно.",right:"Правильно:",noMist:"Ошибок пока нет. Пройдите тренировку или экзамен — неверные ответы попадут сюда.",noQ:"Нет вопросов.",round:n=>`Круг пройден: ${n} вопросов.`,again:"Ещё раз (перемешать)",mistP:"Работа над ошибками · ",howMany:"Сколько вопросов",allOf:" (все из темы)",time:"Время",noLim:"Без ограничения",perMin:"1 минута на вопрос",per30:"30 секунд на вопрос",info:t=>`Тема: ${t}. Ответы проверяются в конце; итог — в виде класса энергоэффективности.`,allTl:"все темы",start:"Начать экзамен",examHint:"Ответ засчитывается сразу, результат — в конце",outOf:(o,n,g)=>`${o} из ${n} верно · класс ${g}`,newEx:"Новый экзамен",toMist:"К ошибкам",lt50:"меньше 50%",your:"Ваш ответ: ",noAns:"Нет ответа (время вышло)",rightL:"Правильно: ",search:"Поиск по вопросам и ответам",nQ:n=>`${n} вопросов`,none:"Ничего не найдено.",errs:n=>` · ошибок: ${n}`,foot:"Вопросы собраны из файлов папки: готовые тесты (ТЕСТЛАР, Савол-жавоб, тест Энергия самарадорлик, Energiya samaradorligi, сканы «Энергия тежамкорлик») и лекции 1.1–3.6. Оригинал — на узбекском; русский текст — перевод. Варианты перемешиваются при каждом показе. Клавиши: 1–4 — ответ, Enter — дальше. Прогресс хранится только в этом браузере.",html:"ru"}
+ cy:{h1:"Энергия самарадорлик: тест тренажёри",stat:(n,s,w)=>`Жами <b>${n}</b> савол · ўтилган <b>${s}</b> · хатоларда <b>${w}</b>`,tabs:["Машқ","Имтиҳон","Хатоларим","Барча саволлар ва жавоблар"],allT:"Барча мавзулар",srcH:"Манбалар:",other:"Қолган саволлар (маърузалар)",srcHint:"Камида битта манба танланг",qOf:(i,n)=>`Савол ${i} / ${n}`,choose:"Жавобни танланг",next:"Кейинги",nextHint:"Enter — кейинги",yes:"Тўғри.",no:"Нотўғри.",right:"Тўғри жавоб:",noMist:"Ҳозирча хато йўқ. Машқ ёки имтиҳондан ўтинг — нотўғри жавоблар шу ерга тушади.",noQ:"Савол йўқ.",round:n=>`Айлана тугади: ${n} та савол.`,again:"Яна бир марта (аралаштириб)",mistP:"Хатолар устида ишлаш · ",howMany:"Саволлар сони",allOf:" (барчаси)",time:"Вақт",noLim:"Чекловсиз",perMin:"Ҳар саволга 1 дақиқа",per30:"Ҳар саволга 30 сония",info:t=>`Мавзу: ${t}. Жавоблар охирида текширилади; натижа энергия самарадорлик синфи кўринишида.`,allTl:"барча мавзулар",start:"Имтиҳонни бошлаш",examHint:"Жавоб дарҳол қабул қилинади, натижа — охирида",outOf:(o,n,g)=>`${n} тадан ${o} та тўғри · ${g} синф`,newEx:"Янги имтиҳон",toMist:"Хатоларга ўтиш",lt50:"50% дан кам",your:"Сизнинг жавобингиз: ",noAns:"Жавоб берилмаган (вақт тугади)",rightL:"Тўғри: ",search:"Саволлар ва жавоблар бўйича қидириш",nQ:n=>`${n} та савол`,none:"Ҳеч нарса топилмади.",errs:n=>` · хатолар: ${n}`,foot:"Саволлар жилддаги файллардан йиғилган: тайёр тестлар (ТЕСТЛАР, Савол-жавоб, тест Энергия самарадорлик, Energiya samaradorligi, «Энергия тежамкорлик» сканлари) ва 1.1–3.6 маърузалар. Вариантлар ҳар сафар аралаштирилади. Тугмалар: 1–4 — жавоб, Enter — кейинги. Натижалар фақат шу браузерда сақланади.",html:"uz-Cyrl"},
+ ru:{h1:"Энергоэффективность: тест-тренажёр",stat:(n,s,w)=>`Всего <b>${n}</b> вопросов · пройдено <b>${s}</b> · в ошибках <b>${w}</b>`,tabs:["Тренировка","Экзамен","Мои ошибки","Все вопросы с ответами"],allT:"Все темы",srcH:"Источники:",other:"Остальные вопросы (лекции)",srcHint:"Выберите хотя бы один источник",qOf:(i,n)=>`Вопрос ${i} из ${n}`,choose:"Выберите ответ",next:"Дальше",nextHint:"Enter — следующий",yes:"Верно.",no:"Неверно.",right:"Правильно:",noMist:"Ошибок пока нет. Пройдите тренировку или экзамен — неверные ответы попадут сюда.",noQ:"Нет вопросов.",round:n=>`Круг пройден: ${n} вопросов.`,again:"Ещё раз (перемешать)",mistP:"Работа над ошибками · ",howMany:"Сколько вопросов",allOf:" (все выбранные)",time:"Время",noLim:"Без ограничения",perMin:"1 минута на вопрос",per30:"30 секунд на вопрос",info:t=>`Тема: ${t}. Ответы проверяются в конце; итог — в виде класса энергоэффективности.`,allTl:"все темы",start:"Начать экзамен",examHint:"Ответ засчитывается сразу, результат — в конце",outOf:(o,n,g)=>`${o} из ${n} верно · класс ${g}`,newEx:"Новый экзамен",toMist:"К ошибкам",lt50:"меньше 50%",your:"Ваш ответ: ",noAns:"Нет ответа (время вышло)",rightL:"Правильно: ",search:"Поиск по вопросам и ответам",nQ:n=>`${n} вопросов`,none:"Ничего не найдено.",errs:n=>` · ошибок: ${n}`,foot:"Вопросы собраны из файлов папки: готовые тесты (ТЕСТЛАР, Савол-жавоб, тест Энергия самарадорлик, Energiya samaradorligi, сканы «Энергия тежамкорлик») и лекции 1.1–3.6. Оригинал — на узбекском; русский текст — перевод. Варианты перемешиваются при каждом показе. Клавиши: 1–4 — ответ, Enter — дальше. Прогресс хранится только в этом браузере.",html:"ru"}
 };
 const TOPICS_RU={L:"Законы и указы",N:"Нормы КМК / ШНК",H:"Теплотехника",I:"Теплоизоляция",Y:"Освещение и инсоляция",Q:"Солнечная энергия и ВИЭ",A:"Энергоаудит",S:"Основные понятия"};
 const LKEY="es-trainer-lang";
@@ -1024,6 +1096,13 @@ function u(k,...a){const src=UI[lang==="ru"?"ru":"cy"][k];let v=typeof src==="fu
 const T=window.TOPICS, RU=window.QB_RU||[];
 const tn=k=>lang==="ru"?TOPICS_RU[k]:lang==="la"?lat(T[k]):T[k];
 const Q=window.QB.map((x,i)=>({id:i,t:x[0],v:{cy:{q:x[1],a:x.slice(2,6),e:x[6]||""},ru:RU[i]?{q:RU[i][0],a:RU[i].slice(1,5),e:RU[i][5]||""}:null}}));
+const SRCS=window.SOURCES||[];
+Q.forEach(q=>q.s=[]);SRCS.forEach(s=>s.ids.forEach(i=>Q[i]&&Q[i].s.push(s.k)));
+const SKEY="es-trainer-src", ALLS=[...SRCS.map(s=>s.k),"other"];
+let srcSel=new Set(ALLS);
+try{const a=JSON.parse(localStorage.getItem(SKEY)||"null");if(Array.isArray(a)){const f=a.filter(k=>ALLS.includes(k));if(f.length)srcSel=new Set(f)}}catch(e){}
+const inSrc=q=>q.s.length?q.s.some(k=>srcSel.has(k)):srcSel.has("other");
+const srcName=k=>k==="other"?u("other"):SRCS.find(s=>s.k===k).name;
 function V(q,l=lang){if(l==="ru"&&q.v.ru)return q.v.ru;if(l==="la"){const c=q.v.cy;return q.v.la||(q.v.la={q:lat(c.q),a:c.a.map(lat),e:lat(c.e)})}return q.v.cy}
 
 const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -1045,10 +1124,19 @@ function stat(){$("#stat").innerHTML=u("stat",Q.length,Object.keys(st.seen).leng
 function chips(){
   const show=mode==="train"||mode==="all"||(mode==="exam"&&!exam);
   if(!show){$("#chips").innerHTML="";return}
-  const cnt=k=>k==="all"?Q.length:Q.filter(q=>q.t===k).length;
+  const b=base(), cnt=k=>k==="all"?b.length:b.filter(q=>q.t===k).length;
   $("#chips").innerHTML=["all",...Object.keys(T)].map(k=>`<button data-t="${k}" aria-pressed="${k===topic}">${k==="all"?u("allT"):esc(tn(k))}<small>${cnt(k)}</small></button>`).join("");
 }
-function pool(){return topic==="all"?Q:Q.filter(q=>q.t===topic)}
+function base(){return Q.filter(inSrc)}
+function pool(){const b=base();return topic==="all"?b:b.filter(q=>q.t===topic)}
+function mistList(){return base().filter(q=>st.wrong[q.id])}
+function srcs(){
+  const show=mode==="train"||mode==="mist"||mode==="all"||(mode==="exam"&&!exam);
+  if(!show){$("#srcs").innerHTML="";return}
+  const cnt=k=>k==="other"?Q.filter(q=>!q.s.length).length:Q.filter(q=>q.s.includes(k)).length;
+  $("#srcs").innerHTML=`<b>${u("srcH")}</b>`+ALLS.map(k=>{const on=srcSel.has(k);return `<button data-s="${k}" aria-pressed="${on}"><i>${on?"✓":""}</i>${esc(srcName(k))}<small>${cnt(k)}</small></button>`}).join("");
+}
+function rerenderMode(){if(mode==="train")startTrain(pool());else if(mode==="mist")startTrain(mistList());else if(mode==="exam")renderExamSetup();else if(mode==="all")renderAll()}
 function mark(q,ok){
   st.seen[q.id]=1;
   if(ok)delete st.wrong[q.id];else st.wrong[q.id]=(st.wrong[q.id]||0)+1;
@@ -1073,7 +1161,7 @@ function renderTrain(keep){
   if(!deck.length){$("#view").innerHTML=`<div class="card empty">${mode==="mist"?u("noMist"):u("noQ")}</div>`;return}
   if(pos>=deck.length){
     $("#view").innerHTML=`<div class="card"><p class="q">${u("round",deck.length)}</p><div class="row"><button class="btn" id="again">${u("again")}</button></div></div>`;
-    $("#again").onclick=()=>startTrain(mode==="mist"?Q.filter(q=>st.wrong[q.id]):pool());return;
+    $("#again").onclick=()=>startTrain(mode==="mist"?mistList():pool());return;
   }
   $("#view").innerHTML=card(deck[pos],pos,deck.length,mode==="mist"?u("mistP"):"",keep);
   if(keep&&answered)showFeedback(deck[pos],picked,false);
@@ -1104,7 +1192,7 @@ function renderExamSetup(){
   $("#go").onclick=()=>{
     const n=+$("#en").value, per=+$("#et").value;
     exam={list:shuffle(pool()).slice(0,n),i:0,ans:[],end:per?Date.now()+n*per*60000:0};
-    chips();renderExam();tick();
+    srcs();chips();renderExam();tick();
   };
 }
 let timer=null;
@@ -1126,7 +1214,7 @@ function renderExam(keep){
     <div class="ladder">${bands.map((b,i)=>`<div class="${b[0]===g?"me":""}" style="width:${48+i*8}%;background:${b[2]};color:${i>=2&&i<=4?"#141714":"#fff"}">${b[0]}<span>${b[1]}</span></div>`).join("")}</div>
   </div></div>
   <div class="list">${miss.map(a=>{const v=V(a.q);return `<div class="item"><p>${esc(v.q)}</p><div class="wr">${u("your")}${esc(v.a[a.pick])}</div><div class="ans">${u("rightL")}${esc(v.a[0])}</div>${v.e?`<div class="tp">${esc(v.e)}</div>`:""}</div>`}).join("")}${skipped.map(q=>{const v=V(q);return `<div class="item"><p>${esc(v.q)}</p><div class="wr">${u("noAns")}</div><div class="ans">${u("rightL")}${esc(v.a[0])}</div></div>`}).join("")}</div>`;
-  $("#re").onclick=()=>{exam=null;chips();renderExamSetup()};
+  $("#re").onclick=()=>{exam=null;srcs();chips();renderExamSetup()};
   $("#tomist").onclick=()=>setMode("mist");
 }
 function renderAll(){
@@ -1135,21 +1223,21 @@ function renderAll(){
   const hay=q=>["cy","la","ru"].map(l=>{const v=V(q,l);return v.q+" "+v.a[0]}).join(" ").toLowerCase();
   const list=pool().filter(q=>!f||hay(q).includes(f));
   $("#view").innerHTML=`<div class="row" style="margin-top:0"><input type="search" id="find" placeholder="${u("search")}" value="${esc(filter)}"><span class="hint">${u("nQ",list.length)}</span></div>
-  <div class="list">${list.map(q=>{const v=V(q);return `<div class="item"><p>${q.id+1}. ${esc(v.q)}</p><div class="ans">✓ ${esc(v.a[0])}</div>${v.e?`<div class="tp">${esc(v.e)}</div>`:""}<div class="tp">${esc(tn(q.t))}${st.wrong[q.id]?u("errs",st.wrong[q.id]):""}</div></div>`}).join("")||`<div class="empty">${u("none")}</div>`}</div>`;
+  <div class="list">${list.map(q=>{const v=V(q);return `<div class="item"><p>${q.id+1}. ${esc(v.q)}</p><div class="ans">✓ ${esc(v.a[0])}</div>${v.e?`<div class="tp">${esc(v.e)}</div>`:""}<div class="tp">${q.s.map(k=>`<span class="srctag">${esc(srcName(k))}</span>`).join("")}${esc(tn(q.t))}${st.wrong[q.id]?u("errs",st.wrong[q.id]):""}</div></div>`}).join("")||`<div class="empty">${u("none")}</div>`}</div>`;
   const inp=$("#find");inp.oninput=()=>{filter=inp.value;const p=inp.selectionStart;renderAll();const n=$("#find");n.focus();n.setSelectionRange(p,p)};
 }
 function setMode(m){
   mode=m;clearInterval(timer);if(m!=="exam")exam=null;
   document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===m));
-  chips();
+  srcs();chips();
   if(m==="train")startTrain(pool());
-  else if(m==="mist")startTrain(Q.filter(q=>st.wrong[q.id]));
+  else if(m==="mist")startTrain(mistList());
   else if(m==="exam")renderExamSetup();
   else renderAll();
 }
 function setLang(l){
   lang=l;try{localStorage.setItem(LKEY,l)}catch(e){}
-  statics();stat();chips();
+  statics();stat();srcs();chips();
   // перерисовать текущий экран, не теряя место и выбранный ответ
   if(mode==="train"||mode==="mist")renderTrain(true);
   else if(mode==="exam"){if(exam)renderExam(true);else renderExamSetup()}
@@ -1157,6 +1245,11 @@ function setLang(l){
 }
 $("#lang").onclick=e=>{const b=e.target.closest("button");if(b&&b.dataset.l!==lang)setLang(b.dataset.l)};
 $("#tabs").onclick=e=>{const b=e.target.closest("button");if(b)setMode(b.dataset.m)};
+$("#srcs").onclick=e=>{const b=e.target.closest("button");if(!b)return;const k=b.dataset.s;
+  if(srcSel.has(k)){if(srcSel.size===1){b.animate&&b.animate([{transform:"translateX(-4px)"},{transform:"translateX(4px)"},{transform:"none"}],{duration:200});b.title=u("srcHint");return}srcSel.delete(k)}else srcSel.add(k);
+  try{localStorage.setItem(SKEY,JSON.stringify([...srcSel]))}catch(e){}
+  if(!pool().length)topic="all";
+  srcs();chips();rerenderMode()};
 $("#chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;topic=b.dataset.t;chips();if(mode==="train")startTrain(pool());else if(mode==="exam")renderExamSetup();else if(mode==="all")renderAll()};
 $("#view").onclick=e=>{const o=e.target.closest(".opt");if(o&&!o.disabled)return answer(+o.dataset.k);if(e.target.id==="next")next()};
 document.addEventListener("keydown",e=>{
