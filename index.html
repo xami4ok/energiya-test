@@ -89,6 +89,43 @@ footer{margin-top:28px;color:var(--mut);font-size:13px}
 .lang{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;padding:3px;gap:2px}
 .lang button{font:inherit;font-size:14px;font-weight:700;padding:6px 12px;min-height:36px;border-radius:999px;border:0;background:transparent;color:var(--mut);cursor:pointer}
 .lang button[aria-pressed=true]{background:var(--acc);color:#fff}
+/* учить играя */
+.srcs:empty,.chips:empty{display:none}
+.play{display:grid;gap:14px}
+.ghead{display:flex;align-items:center;justify-content:space-between;gap:12px}.ghead .btn{padding:8px 14px}.ghead span{color:var(--mut);font-size:14px;min-width:40px;text-align:right}
+.hubtop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}.hubtop svg{display:block;width:100%;max-height:280px}
+.duebox{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 18px;border:1.5px solid var(--line);border-radius:14px}.duebox>div{flex:1 1 240px}.duebox span{display:block;color:var(--mut);font-size:14px}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.games button{display:flex;gap:16px;align-items:center;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;cursor:pointer}.games button:hover{border-color:var(--ink)}
+.games svg{flex:none;width:48px;height:48px}.games b{display:block;font-size:18px;line-height:1.25}.games small{color:var(--mut);font-size:14px}
+.token{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}.token b{font-weight:800;font-size:40px;line-height:1.1;letter-spacing:-.02em}.token span{color:var(--mut)}
+.loss{display:block;width:100%;max-width:600px;margin:12px auto 0}
+.loss .shape{fill:light-dark(#e6dccb,#3a342b);stroke:light-dark(#6b6257,#a89c8b);stroke-width:2}.loss .glass{fill:light-dark(#bfe3f5,#24485c)}.loss .frame{stroke:light-dark(#6b6257,#a89c8b);stroke-width:2}
+.loss .hitbox{fill:transparent}.loss text{font:700 13px Onest,system-ui,sans-serif;fill:var(--ink);pointer-events:none}
+.loss [role=button]{cursor:pointer}.loss [role=button]:hover .shape,.loss [role=button]:focus-visible .shape{stroke:var(--acc);stroke-width:4}.loss g{outline:none}
+.loss .set .shape{fill:light-dark(#f8c9c4,#5a2422)}.loss .set .glass{fill:light-dark(#f8c9c4,#5a2422)}
+.ins{fill:none;stroke:#fdb913;stroke-width:9;stroke-linejoin:round}
+.flow path{stroke-dasharray:14 9;animation:flow 1.1s linear infinite}@keyframes flow{to{stroke-dashoffset:-23}}
+.shake{animation:shake .25s}@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.sval{display:block;font-weight:800;font-size:clamp(40px,9vw,64px);line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.track{position:relative;padding:16px 0 8px}.track input{appearance:none;-webkit-appearance:none;display:block;width:100%;height:36px;margin:0;background:transparent;cursor:grab;touch-action:pan-y}
+.track input::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--line)}.track input::-moz-range-track{height:8px;border-radius:4px;background:var(--line)}
+.track input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:50%;background:var(--ink);border:0}.track input::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--ink);border:0}
+.zone{position:absolute;top:30px;height:8px;min-width:4px;background:var(--g);border-radius:4px;pointer-events:none}
+.mark{position:absolute;top:2px;width:0;margin-left:-8px;border:8px solid transparent;border-top:13px solid var(--g);pointer-events:none}
+.ends{display:flex;justify-content:space-between;color:var(--mut);font-size:13px}
+.memo{display:block;margin-top:10px;padding:10px 14px;border-radius:10px;background:var(--gbg);color:var(--ink)}
+.nowdoc b{display:block;font-size:24px;font-weight:800;line-height:1.2}.nowdoc span,.nowdoc small{color:var(--mut);font-size:14px}
+.tl{list-style:none;margin:6px 0 0;padding:0 0 0 22px;position:relative}.tl:before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:3px;border-radius:2px;background:var(--line)}
+.tl li{position:relative;padding:8px 0}.tl li:not(.gap):before{content:"";position:absolute;left:-22px;top:13px;width:15px;height:15px;border-radius:50%;background:var(--mut)}.tl .good:before{background:var(--g)!important}.tl .bad:before{background:var(--r)!important}
+.tl time{display:block;color:var(--acc);font-weight:700;font-size:14px}.tl .bad time{color:var(--r)}.tl li b{display:block;line-height:1.3}.tl li span{color:var(--mut);font-size:14px}
+.tl .gap{padding:0}.tl .gap button{font:inherit;font-size:14px;width:100%;min-height:44px;text-align:left;padding:0 14px;border:1.5px dashed var(--line);border-radius:10px;background:transparent;color:var(--mut);cursor:pointer}.tl .gap button:hover{border-color:var(--acc);color:var(--ink)}
+.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pairs>div{display:grid;grid-auto-rows:1fr;gap:8px}
+.pairs button{font:inherit;font-weight:600;font-size:15px;line-height:1.25;min-height:60px;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer;overflow-wrap:anywhere}
+.pairs [aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}.pairs .dn{border-color:var(--g);background:var(--gbg);color:var(--mut)}.pairs .er{border-color:var(--r);background:var(--rbg)}
+.done2{display:grid;gap:8px}.done2 div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px}.done2 span{color:var(--mut)}
+@media(max-width:600px){.hubtop,.games{grid-template-columns:minmax(0,1fr)}.games button{padding:12px 14px}.hubtop svg{max-height:210px}}
+@media(prefers-reduced-motion:reduce){.flow path,.shake{animation:none}}
 @media(max-width:600px){.side{align-items:flex-start}.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:calc(-1*max(4vw,16px));margin-right:calc(-1*max(4vw,16px));padding:0 max(4vw,16px) 4px}.chips::-webkit-scrollbar{display:none}.chips button{flex:none;white-space:nowrap}nav.tabs button{padding:8px 13px;font-size:14px}}
 @media(max-width:600px){.result{grid-template-columns:minmax(0,1fr)}.opt{padding:11px 12px}}
 @media(prefers-reduced-motion:reduce){.bar>div{transition:none}}
@@ -113,6 +150,7 @@ footer{margin-top:28px;color:var(--mut);font-size:13px}
 
 <nav class="tabs" id="tabs">
   <button data-m="train" aria-pressed="true"></button>
+  <button data-m="play" aria-pressed="false"></button>
   <button data-m="exam" aria-pressed="false"></button>
   <button data-m="mist" aria-pressed="false"></button>
   <button data-m="all" aria-pressed="false"></button>
@@ -1403,6 +1441,361 @@ window.SOURCES=[{"k":"te","name":"тест Энергия самарадорли
 
 </script>
 <script>
+// Факты для вкладки «Учить играя». Тексты: [узб. кириллица, русский]; латиница получается автоматически.
+// NUM: [ключ, вопрос, верно от, верно до, мин, макс, шаг, единица, зацепка для памяти]
+window.GAME_NUM=[
+["h_vent",["Уйда вентиляция орқали қанча иссиқлик йўқолади?","Сколько тепла дом теряет через вентиляцию?"],25,35,0,100,1,["%","%"],["Ўртаси 30: тўртдан бирдан учдан биргача.","В середине 30: от четверти до трети."]],
+["h_roof",["Уйда том орқали қанча иссиқлик йўқолади?","Сколько тепла дом теряет через крышу?"],20,30,0,100,1,["%","%"],["Илиқ ҳаво юқорига кўтарилади. Вентиляциядан 5 га кам: 20–30.","Тёплый воздух идёт вверх. На 5 меньше, чем вентиляция: 20–30."]],
+["h_wall",["Уйда деворлар орқали қанча иссиқлик йўқолади?","Сколько тепла дом теряет через стены?"],30,30,0,100,1,["%","%"],["Деворда оралиқ йўқ, аниқ сон: 30.","У стен не диапазон, а одно число: 30."]],
+["h_win",["Уйда деразалар орқали қанча иссиқлик йўқолади (схема бўйича)?","Сколько тепла дом теряет через окна (по схеме)?"],10,20,0,100,1,["%","%"],["Томдан 10 га кам: 10–20.","На 10 меньше, чем крыша: 10–20."]],
+["h_floor",["Уйда пол орқали қанча иссиқлик йўқолади?","Сколько тепла дом теряет через пол?"],5,5,0,100,1,["%","%"],["Энг кам: иссиқлик пастга кам кетади. 5.","Меньше всего: вниз тепло почти не уходит. 5."]],
+["ch",["2024 йилги ЎРҚ-940 Қонунда неча боб бор?","Сколько глав в Законе ЗРУ-940 (2024)?"],11,11,1,30,1,["боб","глав"],["11 × 5 = 55: 11 боб, 55 модда.","11 × 5 = 55: 11 глав, 55 статей."]],
+["art",["2024 йилги ЎРҚ-940 Қонунда неча модда бор?","Сколько статей в Законе ЗРУ-940 (2024)?"],55,55,10,100,1,["модда","статей"],["11 × 5 = 55: 11 боб, 55 модда.","11 × 5 = 55: 11 глав, 55 статей."]],
+["art97",["1997 йилги Қонунда неча модда бор?","Сколько статей в Законе 1997 года?"],24,24,5,60,1,["модда","статей"],["Суткадагидек 24 соат, 4 бўлим.","Как часов в сутках: 24. Разделов 4."]],
+["gas",["Табиий газнинг неча фоизи биноларга кетади?","Какая доля природного газа уходит на здания?"],60,60,0,100,1,["%","%"],["Зинапоя: иссиқлик 70, газ 60, кўмир 56, электр 34.","Лесенка: тепло 70, газ 60, уголь 56, электричество 34."]],
+["coal",["Кўмирнинг неча фоизи биноларга кетади?","Какая доля угля уходит на здания?"],56,56,0,100,1,["%","%"],["Газдан сал кам: 60 → 56.","Чуть меньше газа: 60 → 56."]],
+["el",["Электр энергиясининг неча фоизи биноларга кетади?","Какая доля электроэнергии уходит на здания?"],34,34,0,100,1,["%","%"],["Учдан бир атрофида: 34.","Примерно треть: 34."]],
+["heat",["Иссиқлик энергиясининг неча фоизи биноларга кетади?","Какая доля тепловой энергии уходит на здания?"],70,70,0,100,1,["%","%"],["Тўрттасидан энг каттаси: 70.","Самое большое из четырёх: 70."]],
+["tot",["Жами энергиянинг неча фоизи биноларга кетади?","Какая доля всей энергии уходит на здания?"],50,50,0,100,1,["%","%"],["Энергиянинг ярми биноларда.","Половина всей энергии — в зданиях."]],
+["co2",["Иссиқхона газларининг неча фоизи бинолардан чиқади?","Какую долю парниковых газов дают здания?"],25,25,0,100,1,["%","%"],["Энергиянинг ярми, газларнинг чораги: 50 ва 25.","Половина энергии, четверть газов: 50 и 25."]],
+["e1",["Энергия йўқотишда лойиҳа хатоларининг улуши?","Доля ошибок проекта в потерях энергии?"],5,7,0,60,1,["%","%"],["Иш қанча кеч бўлса, хато шунча қиммат: 5–7, 10–12, 15–20, 40–45.","Ряд по росту: 5–7, 10–12, 15–20, 40–45. Проект — самый малый."]],
+["e2",["Энергия йўқотишда материал танлаш хатоларининг улуши?","Доля ошибок выбора материалов в потерях энергии?"],10,12,0,60,1,["%","%"],["Лойиҳадан тахминан икки баравар кўп: 10–12.","Примерно вдвое больше проекта: 10–12."]],
+["e3",["Энергия йўқотишда эксплуатация хатоларининг улуши?","Доля ошибок эксплуатации в потерях энергии?"],15,20,0,60,1,["%","%"],["Қатор: 5–7, 10–12, 15–20, 40–45.","Ряд: 5–7, 10–12, 15–20, 40–45."]],
+["e4",["Энергия йўқотишда қурилиш хатоларининг улуши?","Доля ошибок строительства в потерях энергии?"],40,45,0,60,1,["%","%"],["Қурувчининг хатоси энг қиммат: 40–45.","Ошибка строителя самая дорогая: 40–45."]],
+["leed",["LEED бўйича энг юқори балл?","Максимальный балл LEED?"],110,110,40,200,5,["балл","баллов"],["100 ва яна 10.","Сто и ещё десять."]],
+["leedp",["LEED “Платина” неча баллдан бошланади?","С какого балла начинается LEED «Платина»?"],80,80,30,110,1,["балл","баллов"],["Босқичлар: 40, 50, 60, 80.","Ступени: 40, 50, 60, 80."]],
+["leede",["LEED да энергия бўлими неча балл беради?","Сколько баллов LEED даёт раздел «Энергия»?"],33,33,1,60,1,["балл","баллов"],["110 нинг учдан биридан сал кам: 33.","Чуть меньше трети от 110: 33."]],
+["bre",["BREEAM “Ажойиб” (Outstanding) учун камида неча фоиз керак?","Сколько процентов нужно для BREEAM Outstanding?"],85,85,20,100,1,["%","%"],["Охирги уч босқич 15 тадан: 55, 70, 85.","Последние ступени через 15: 55, 70, 85."]],
+["dgnb",["DGNB бинони неча йиллик ҳаёти бўйича баҳолайди?","За сколько лет жизни здания оценивает DGNB?"],50,50,5,100,5,["йил","лет"],["Ярим аср.","Полвека."]],
+["cls",["Энергия самарадорлиги синфи неча йил амал қилади?","Сколько лет действует класс энергоэффективности?"],5,5,1,20,1,["йил","лет"],["5 та синф, 5 йил, аудит ҳам 5 йилда бир марта.","5 классов, 5 лет, и аудит раз в 5 лет."]],
+["aud",["Даврий энергия аудити неча йилда камида бир марта ўтказилади?","Раз в сколько лет, не реже, проводят периодический энергоаудит?"],5,5,1,20,1,["йил","лет"],["Синф муддати билан бир хил: 5.","Столько же, сколько действует класс: 5."]],
+["app",["A++ синфли бино стандарт уйдан неча фоизгача кам энергия сарфлайди?","На сколько процентов, до, меньше энергии тратит здание класса A++?"],60,60,0,100,1,["%","%"],["A++ – 60, A+ – 50–60, A – 40–50.","A++ — 60, A+ — 50–60, A — 40–50."]],
+["m200",["Неча м² дан катта бинога энергия самарадорлиги тоифаси белгиланади?","Для зданий больше скольких м² устанавливают класс энергоэффективности?"],200,200,50,1000,50,["м²","м²"],["25-модда: 200 м².","Статья 25: 200 м²."]],
+["inst",["ПФ-220 бўйича қуёш панели неча йил фоизсиз бўлиб тўланади?","На сколько лет по УП-220 даётся беспроцентная рассрочка на солнечные панели?"],3,3,1,10,1,["йил","года"],["Солиқ имтиёзи ҳам (сақлаш тизимисиз) 3 йил.","Налоговая льгота без накопителя — тоже 3 года."]],
+["alt",["Бино энергиясининг неча фоизи муқобил манбалардан бўлиши керак (ҚМҚ 2.01.18-18)?","Какая доля энергии здания должна идти от альтернативных источников (КМК 2.01.18-18)?"],30,30,0,100,1,["%","%"],["Тақдимотдаги 2030 йилги мақсад ҳам 30%.","Цель на 2030 год в презентации тоже 30%."]],
+["rad",["Радиатор ортидаги қайтаргич самарани қанчага оширади?","На сколько повышает отдачу отражатель за радиатором?"],20,20,0,60,1,["%","%"],["Эшик 5, термостат 10, қайтаргич 20.","Двери 5, термостат 10, отражатель 20."]],
+["seal",["Деразани тўғри герметизация қилиш йўқотишни қанчага камайтиради?","На сколько снижает потери правильная герметизация окон?"],30,40,0,80,1,["%","%"],["Тирқиш – учдан бир иссиқлик: 30–40.","Щели — это треть тепла: 30–40."]],
+["sens",["Ҳаракат сенсорли ёритгич электрни қанчага тежайди?","Сколько электричества экономит свет с датчиком движения?"],30,50,0,100,1,["%","%"],["Йўлакда вақтнинг ярмида ҳеч ким йўқ: 50 гача.","Половину времени в коридоре никого нет: до 50."]],
+["sun",["Ўзбекистонда йилига ўртача неча қуёшли кун?","Сколько в среднем солнечных дней в году в Узбекистане?"],320,330,100,365,5,["кун","дней"],["Бир йилдан бир ойча кам.","Весь год минус примерно месяц."]],
+["ang",["Қуёш панели қандай бурчакда ўрнатилади?","Под каким углом ставят солнечные панели?"],30,40,0,90,1,["°","°"],["Тошкент кенглиги 41°, бурчак шунга яқин.","Широта Ташкента 41°, угол близок к ней."]],
+["life",["Қуёш панели неча йил хизмат қилади?","Сколько лет служит солнечная панель?"],20,25,1,60,1,["йил","лет"],["Бир авлод: 20–25.","Одно поколение: 20–25."]],
+["fur",["Катта қуёш печи фокусидаги ҳарорат қанчадан ошади?","Какую температуру превышает фокус Большой солнечной печи?"],3000,3000,500,6000,100,["°C","°C"],["Қуёш юзаси 5800 K, печь – ярмидан сал кўп.","Поверхность Солнца 5800 K, печь — чуть больше половины."]],
+["led",["LED чўғланма лампадан неча фоиз кам электр сарфлайди?","На сколько процентов LED потребляет меньше лампы накаливания?"],85,85,0,100,1,["%","%"],["100 Вт ўрнига 15 Вт.","Вместо 100 Вт — 15 Вт."]],
+["lamp",["Чўғланма лампа энергиясининг неча фоизи иссиқликка кетади?","Сколько энергии лампы накаливания уходит в тепло?"],95,95,0,100,1,["%","%"],["Лампа эмас, печка: ёруғликка атиги 5.","Не лампа, а печка: на свет только 5."]],
+["brick",["10 см изоляция неча см ғишт деворга тенг?","Скольким см кирпичной стены равны 10 см утеплителя?"],180,180,20,300,10,["см","см"],["Бўйингиздек қалин девор: 180.","Стена толщиной с ваш рост: 180."]],
+["uz",["Ўзбекистонда уйни иситишга сарф, кВт·соат/м²?","Удельный расход тепла в Узбекистане, кВт·ч/м²?"],290,290,50,500,5,["кВт·соат/м²","кВт·ч/м²"],["Голландиядан уч баравар кўп: 95 × 3 ≈ 290.","Втрое больше Голландии: 95 × 3 ≈ 290."]],
+["nl",["Голландияда уйни иситишга сарф, кВт·соат/м²?","Удельный расход тепла в Голландии, кВт·ч/м²?"],95,95,50,500,5,["кВт·соат/м²","кВт·ч/м²"],["95 × 3 ≈ 290 (Ўзбекистон).","95 × 3 ≈ 290 (Узбекистан)."]],
+["gmin",["Шамоллатилувчи фасадда ҳаво қатлами камида неча мм?","Минимальный воздушный зазор вентфасада, мм?"],45,45,10,150,1,["мм","мм"],["45 дан 80 гача, ўртача 60.","От 45 до 80, в среднем 60."]],
+["gmax",["Шамоллатилувчи фасадда ҳаво қатлами кўпи билан неча мм?","Максимальный воздушный зазор вентфасада, мм?"],80,80,10,150,1,["мм","мм"],["45 дан 80 гача, ўртача 60.","От 45 до 80, в среднем 60."]],
+["hr",["Шудринг нуқтаси ҳисобида турар жой хонаси намлиги?","Влажность жилой комнаты для расчёта точки росы?"],55,55,20,100,1,["%","%"],["Хона 55, ошхона 60, ванна 65: ҳар сафар +5.","Комната 55, кухня 60, ванная 65: каждый раз +5."]],
+["hk",["Шудринг нуқтаси ҳисобида ошхона намлиги?","Влажность кухни для расчёта точки росы?"],60,60,20,100,1,["%","%"],["Хона 55, ошхона 60, ванна 65: ҳар сафар +5.","Комната 55, кухня 60, ванная 65: каждый раз +5."]],
+["hb",["Шудринг нуқтаси ҳисобида ванна намлиги?","Влажность ванной для расчёта точки росы?"],65,65,20,100,1,["%","%"],["Хона 55, ошхона 60, ванна 65: ҳар сафар +5.","Комната 55, кухня 60, ванная 65: каждый раз +5."]],
+["hs",["Иситиш даври: ўртача кунлик ҳарорат неча °C дан паст бўлганда?","Отопительный период — когда среднесуточная температура ниже скольких °C?"],10,10,-10,25,1,["°C","°C"],["Куртка кийиладиган ҳаво: +10.","Погода для куртки: +10."]],
+["felt",["Кигиз ҳажмининг камида неча фоизи ҳаво?","Сколько воздуха, не меньше, в объёме войлока?"],75,75,0,100,1,["%","%"],["Тўртдан уч қисми ҳаво, шунинг учун иссиқ.","Три четверти — воздух, поэтому тепло."]],
+["asb",["Асбест неча °C гача ўзгармайди?","До скольких °C асбест не меняется?"],500,500,100,1500,50,["°C","°C"],["Асбест 500, паронит 450.","Асбест 500, паронит 450."]],
+["win20",["20 м² хонага неча м² дераза керак?","Сколько м² окон нужно комнате 20 м²?"],2.5,4,0.5,12,0.5,["м²","м²"],["20 ни 8 га ва 5 га бўлинг: 2,5 ва 4.","Разделите 20 на 8 и на 5: 2,5 и 4."]],
+["res",["Турар жойлар умумий энергиянинг неча фоизини сарфлайди?","Какую долю всей энергии тратит жильё?"],39,39,0,100,1,["%","%"],["Барча бинолар 50, шундан турар жой 39.","Все здания — 50, из них жильё — 39."]],
+["old",["Уйларнинг неча фоизи 1960–80 йилларда қурилган?","Какая доля домов построена в 1960–80-х?"],83,83,0,100,1,["%","%"],["80-йиллар – 83.","Восьмидесятые — 83."]],
+["wh",["Оқ фасаднинг нур қайтариш коэффициенти?","Коэффициент отражения белого фасада?"],0.7,0.7,0,1,0.05,["",""],["Оқ 0,7, қора 0,15.","Белый 0,7, чёрный 0,15."]],
+["bl",["Қора фасаднинг нур қайтариш коэффициенти?","Коэффициент отражения чёрного фасада?"],0.15,0.15,0,1,0.05,["",""],["Оқ 0,7, қора 0,15.","Белый 0,7, чёрный 0,15."]]
+];
+// DATE: [ключ, "ГГГГ-ММ-ДД" или "ГГГГ", название, о чём]
+window.GAME_DATE=[
+["d1","1990",["BREEAM стандарти","Стандарт BREEAM"],["Британия","Британия"]],
+["d2","1997-04-25",["“Энергиядан оқилона фойдаланиш” Қонуни","Закон «О рациональном использовании энергии»"],["4 бўлим, 24 модда","4 раздела, 24 статьи"]],
+["d3","1998",["LEED стандарти","Стандарт LEED"],["АҚШ","США"]],
+["d4","2006-08-07",["ВМҚ 164-сон","ПКМ № 164"],["энергетик текширув қоидалари","правила энергообследований"]],
+["d5","2013-03-01",["ПФ-4512","УП-4512"],["муқобил энергия манбалари","альтернативные источники энергии"]],
+["d6","2016-12-22",["ПҚ-2692","ПП-2692"],["саноатнинг эскирган ускуналари","изношенное оборудование заводов"]],
+["d7","2017-08-23",["ПҚ-3238","ПП-3238"],["Энергия тежаш миллий компанияси","Национальная энергосберегающая компания"]],
+["d8","2017-11-08",["ПҚ-3379","ПП-3379"],["энергия ресурсларидан оқилона фойдаланиш","рациональное использование энергоресурсов"]],
+["d9","2019-08-22",["ПҚ-4422","ПП-4422"],["самарадорлик ва ҚТЭМ бўйича тезкор чоралар","ускоренные меры по эффективности и ВИЭ"]],
+["d10","2020-03-13",["ПФ-5963","УП-5963"],["хорижий қурилиш нормалари","зарубежные строительные нормы"]],
+["d11","2020-07-10",["ПҚ-4779","ПП-4779"],["иқтисодиётнинг энергия самарадорлиги","энергоэффективность экономики"]],
+["d12","2020-11-27",["ПФ-6119","УП-6119"],["қурилиш стратегияси 2021–2025","стратегия строительства 2021–2025"]],
+["d14","2022-09-09",["ПФ-220","УП-220"],["қуёш панелларига компенсация","компенсации за солнечные панели"]],
+["d15","2022-10-06",["ВМҚ 577-сон","ПКМ № 577"],["ШНҚларни тизимлаштириш","систематизация ШНК"]],
+["d17","2022-12-21",["ПФ-269","УП-269"],["Ўзэнергоинспекция","Узэнергоинспекция"]],
+["d18","2023-02-16",["ПҚ-57","ПП-57"],["“Қуёшли хонадон” дастури","программа «Солнечный дом»"]],
+["d19","2023-08-28",["ПФ-151","УП-151"],["қурилиш соҳасини бошқариш","управление строительной сферой"]],
+["d20","2023-09-11",["ВМҚ 460-сон","ПКМ № 460"],["мутахассисларни сертификатлаш","сертификация специалистов"]],
+["d21","2024-08-07",["ЎРҚ-940 Қонун","Закон ЗРУ-940"],["энергияни тежаш, 11 боб","энергосбережение, 11 глав"]],
+["d22","2024-10-19",["ВМҚ 690-сон","ПКМ № 690"],["биноларни аудитдан ўтказиш тартиби","порядок энергоаудита зданий"]]
+];
+// PAIR: наборы [название, [[ключ, слева, справа], ...]]
+window.GAME_PAIR=[
+[["Бирликлар","Единицы"],[
+["p1",["Люкс","Люкс"],["ёритилганлик","освещённость"]],
+["p2",["Люмен","Люмен"],["ёруғлик оқими","световой поток"]],
+["p3",["Кандела","Кандела"],["ёруғлик кучи","сила света"]],
+["p4",["г/м³","г/м³"],["абсолют намлик","абсолютная влажность"]],
+["p5",["Вт/(м·°C)","Вт/(м·°C)"],["иссиқлик ўтказувчанлик λ","теплопроводность λ"]],
+["p6",["м²·°C/Вт","м²·°C/Вт"],["термик қаршилик R","термическое сопротивление R"]]]],
+[["Асбоблар","Приборы"],[
+["p7",["Люксметр","Люксметр"],["ёритилганлик","освещённость"]],
+["p8",["Ассман психрометри","Психрометр Ассмана"],["намлик","влажность"]],
+["p9",["Шумомер","Шумомер"],["шовқин","шум"]],
+["p10",["Анемометр","Анемометр"],["ҳаво тезлиги","скорость воздуха"]],
+["p11",["Пирометр","Пирометр"],["тегинмасдан ҳарорат","температура без касания"]],
+["p12",["Тепловизор","Тепловизор"],["иссиқлик сурати","картина тепла"]]]],
+[["Нормалар","Нормы"],[
+["p13",["ҚМҚ 2.01.04","КМК 2.01.04"],["иссиқлик техникаси","теплотехника"]],
+["p14",["ШНҚ 2.01.05","ШНК 2.01.05"],["ёритиш","освещение"]],
+["p15",["ШНҚ 2.01.01","ШНК 2.01.01"],["иқлим ва геология","климат и геология"]],
+["p16",["ШНҚ 2.01.18","ШНК 2.01.18"],["энергия сарфи меъёрлари","нормы расхода энергии"]],
+["p17",["ҚМҚ 2.03.10","КМК 2.03.10"],["томлар","крыши"]],
+["p18",["ҚМҚ 2.03.13","КМК 2.03.13"],["поллар","полы"]]]],
+[["Формулалар","Формулы"],[
+["p19",["δ / λ","δ / λ"],["қатлам қаршилиги R","сопротивление слоя R"]],
+["p20",["R₀ ≥ R₀ᵗʳ","R₀ ≥ R₀ᵗʳ"],["қишки шарт","условие для зимы"]],
+["p21",["1 / R₀","1 / R₀"],["иссиқлик узатиш k (U)","теплопередача k (U)"]],
+["p22",["eₙ · m","eₙ · m"],["ТЁК меъёри","норма КЕО"]],
+["p23",["δ / μ","δ / μ"],["буғга қаршилик","сопротивление пару"]],
+["p24",["τ₁·τ₂·τ₃·τ₄·τ₅","τ₁·τ₂·τ₃·τ₄·τ₅"],["ёруғлик ўтказиш τ₀","светопропускание τ₀"]]]],
+[["Қуёш тизимлари","Солнечные системы"],[
+["p25",["Off-grid","Off-grid"],["автоном, тармоқсиз","автономная, без сети"]],
+["p26",["On-grid","On-grid"],["фақат тармоқ билан","только вместе с сетью"]],
+["p27",["Гибрид","Гибридная"],["узилишсиз, аккумулятор билан","без перебоев, с аккумулятором"]],
+["p28",["Вакуум трубкали","Вакуумный коллектор"],["совуқда ҳам ишлайди","работает и в холод"]],
+["p29",["Ясси панелли","Плоский коллектор"],["содда, катта юза керак","простой, нужна площадь"]],
+["p30",["Минора ҚЭС","Башенная СЭС"],["гелиостатлар майдони","поле гелиостатов"]]]],
+[["Материаллар","Материалы"],[
+["p31",["Фибра","Фибра"],["рух хлоридли қоғоз","бумага с хлоридом цинка"]],
+["p32",["Паронит","Паронит"],["асбест ва каучук","асбест и каучук"]],
+["p33",["Кигиз","Войлок"],["жун толаси","шерсть"]],
+["p34",["Минерал пахта","Минвата"],["ёнмайди, буғ ўтказади","не горит, пропускает пар"]],
+["p35",["Пенополистирол","Пенополистирол"],["сувни деярли ўтказмайди","почти не пропускает влагу"]],
+["p36",["Зиғир толаси","Льняное волокно"],["ўсимликдан, “суюқ шиша” билан","растение с «жидким стеклом»"]]]],
+[["Давлатлар","Страны"],[
+["p37",["LEED","LEED"],["АҚШ","США"]],
+["p38",["BREEAM","BREEAM"],["Британия","Британия"]],
+["p39",["DGNB","DGNB"],["Германия","Германия"]],
+["p40",["JIS","JIS"],["Япония","Япония"]],
+["p41",["GB, JG","GB, JG"],["Хитой","Китай"]],
+["p42",["KBC","KBC"],["Корея","Корея"]]]]
+];
+
+</script>
+<script>
+// Вкладка «Учить играя»: дом с потерями, ползунок, лента времени, пары, умный повтор.
+window.makeGames=function(c){
+const {lat,shuffle,esc,$}=c;
+const ru=()=>c.lang()==="ru", la=()=>c.lang()==="la";
+const t=p=>ru()?p[1]:la()?lat(p[0]):p[0];          // [узб, рус] → текст текущего языка
+const e=p=>esc(t(p));
+const num=v=>String(Math.round(v*100)/100).replace("-","−").replace(".",",");
+const W={
+  hubT:["Уйингизни E синфдан A++ гача кўтаринг","Поднимите свой дом с класса E до A++"],
+  hubP:["Ҳар бир эслаб қолган факт уйни яхшилайди.","Каждый запомненный факт улучшает дом."],
+  learned:["Эслаб қолинди","Запомнено"],
+  due:["Такрорлаш","Повторить"],dueT:["Такрорлаш вақти келди","Пора повторить"],
+  dueP:["Хато қилинганлари 5 дақиқада, тўғрилари 1, 3, 7 ва 21 кундан кейин қайтади.","Ошибки возвращаются через 5 минут, верные ответы — через 1, 3, 7 и 21 день."],
+  dueNo:["Ҳозир такрорлайдиган нарса йўқ. Ўйин ўйнанг.","Сейчас повторять нечего. Сыграйте в игру."],
+  g1:["Иссиқлик қаердан қочади?","Где убегает тепло?"],g1p:["Сонни уйнинг керакли жойига қўйинг","Поставьте число на нужную часть дома"],
+  g2:["Сонни топ","Поймай число"],g2p:["Суриб, тўғри сонга яқинлашинг","Двигайте ползунок как можно ближе к ответу"],
+  g3:["Вақт лентаси","Лента времени"],g3p:["Қонунларни сана бўйича жойлаштиринг","Расставьте законы по датам"],
+  g4:["Жуфтини топ","Найди пару"],g4p:["Чап ва ўнг томонни боғланг","Соедините левое с правым"],
+  back:["Ўйинлар","К играм"],check:["Текшириш","Проверить"],next:["Кейинги","Дальше"],again:["Яна ўйнаш","Сыграть ещё"],
+  hit:["Топдингиз!","Точно!"],near:["Яқин.","Близко."],miss:["Узоқ.","Мимо."],ans:["Жавоб:","Ответ:"],mem:["Эслаб қолиш:","Как запомнить:"],
+  where:["иссиқлик қаердан чиқади?","через что уходит?"],wrong:["Бу ер эмас, яна уриниб кўринг.","Не здесь, попробуйте ещё."],
+  vent:["Вентиляция","Вентиляция"],roof:["Том","Крыша"],wall:["Деворлар","Стены"],win:["Деразалар","Окна"],floor:["Пол","Пол"],
+  ins:["Уйни изоляция қилиш","Утеплить дом"],
+  insP:["Изоляцияли 1,5 ғиштли девор: йўқотиш 78,6 ўрнига 26,8 кВт·соат/м². Ҳар 1 м² мавсумда 6,48 м³ газ тежайди.","Стена в 1,5 кирпича с утеплением: потери 26,8 вместо 78,6 кВт·ч/м². Каждый м² за сезон экономит 6,48 м³ газа."],
+  allH:["Қизил оқим қанча қалин бўлса, иссиқлик шунча кўп қочади.","Чем толще красная струя, тем больше тепла уходит."],
+  here:["Шу ерга","Сюда"],put:["Бу ҳужжат қаерга тўғри келади?","Куда поставить этот документ?"],early:["олдинроқ","раньше"],late:["кейинроқ","позже"],
+  right:["Тўғри.","Верно."],no:["Нотўғри. Тўғри жойига қўйдик.","Неверно. Поставили на верное место."],
+  fin:["Ўйин тугади","Раунд пройден"],score:["тўғри","верно"],when:["қачон қабул қилинган?","когда принят?"],whenS:["қачон ишлаб чиқилган?","когда разработан?"],what:["бу нима ёки нимага тегишли?","что это или к чему относится?"],
+  you:["Сиз","Вы"],slide:["Жавобингиз","Ваш ответ"],from:["та фактдан","из"],round:["Савол","Вопрос"]
+};
+const w=k=>t(W[k]);
+const NUM=window.GAME_NUM, DATE=window.GAME_DATE, PAIR=window.GAME_PAIR;
+const PF=PAIR.flatMap((g,gi)=>g[1].map(p=>({k:p[0],l:p[1],r:p[2],g:gi})));
+const ALL=[...NUM.map(x=>x[0]),...DATE.map(x=>x[0]),...PF.map(x=>x.k)];
+// ---------- память: коробки повторения ----------
+const KEY="es-trainer-play-v1", MIN=60000, DAY=864e5, GAP=[5*MIN,DAY,3*DAY,7*DAY,21*DAY];
+let mem={};try{mem=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(x){}
+function rec(k,r){ // r: 1 верно, 0.5 близко, 0 ошибка
+  const m=mem[k], now=Date.now();
+  if(r===1){ if(m&&m.d>now&&m.b>0)return; const b=m?Math.min(m.b+1,4):1; mem[k]={b,d:now+GAP[b]} }
+  else if(r===0||!m||m.b===0)mem[k]={b:0,d:now+GAP[0]};
+  else mem[k]={b:m.b,d:now+GAP[0]};
+  try{localStorage.setItem(KEY,JSON.stringify(mem))}catch(x){}
+}
+const due=()=>ALL.filter(k=>mem[k]&&mem[k].d<=Date.now());
+const learned=()=>ALL.filter(k=>mem[k]&&mem[k].b>0).length;
+const CL=[["E",0,"#ed1c24"],["D",.1,"#f37021"],["C",.25,"#fdb913"],["B",.45,"#bfd730"],["A",.65,"#4cb848"],["A++",.85,"#00843d"]];
+const level=()=>{const p=learned()/ALL.length;let i=0;CL.forEach((x,j)=>{if(p>=x[1])i=j});return i};
+// сначала незнакомое и забытое, потом остальное
+const pickN=(list,key,n)=>shuffle(list).sort((a,b)=>((mem[key(a)]||{b:0}).b)-((mem[key(b)]||{b:0}).b)).slice(0,n);
+const MON=[["январь","января"],["февраль","февраля"],["март","марта"],["апрель","апреля"],["май","мая"],["июнь","июня"],["июль","июля"],["август","августа"],["сентябрь","сентября"],["октябрь","октября"],["ноябрь","ноября"],["декабрь","декабря"]];
+function date(s){const [y,m,d]=s.split("-");if(!m)return ru()?y+" г.":la()?y+"-yil":y+" йил";return ru()?`${+d} ${MON[m-1][1]} ${y}`:`${la()?y+"-yil":y+" йил"} ${+d} ${la()?lat(MON[m-1][0]):MON[m-1][0]}`}
+
+let S={scr:"hub"};
+const out=h=>{$("#view").innerHTML=`<div class="play">${h}</div>`};
+const head=(title,i,n)=>`<div class="ghead"><button class="btn sec" data-a="hub">← ${w("back")}</button><b>${title}</b><span>${n?`${i} / ${n}`:""}</span></div>`;
+
+// ---------- дом на главном экране ----------
+function myHouse(L){
+  const c1=CL[L][2];
+  return `<svg viewBox="0 0 320 210" role="img" aria-label="${CL[L][0]}">
+  <path d="M0 186H320" stroke="var(--line)" stroke-width="3"/>
+  ${L>=5?`<circle cx="282" cy="36" r="16" fill="#fdb913"/>`:""}
+  <path d="M50 96L160 26L270 96Z" fill="${L>=2?"#8a4b32":"#7a726a"}"/>
+  ${L>=1?`<path d="M42 97L160 21L278 97" fill="none" stroke="#fdb913" stroke-width="8" stroke-linejoin="round"/>`:""}
+  <rect x="68" y="96" width="184" height="90" fill="${L>=2?"#f0d9b5":"#b9aea0"}"/>
+  ${L>=2?`<rect x="60" y="96" width="9" height="90" fill="#fdb913"/><rect x="251" y="96" width="9" height="90" fill="#fdb913"/>`:`<path d="M92 108l8 14-6 10 9 12M226 160l-8-12 7-9" fill="none" stroke="#5b524a" stroke-width="2.5"/>`}
+  ${[88,190].map(x=>`<rect x="${x}" y="116" width="42" height="34" fill="${L>=4?"#ffe27a":L>=3?"#a9d8f0":"#6f7a80"}" stroke="${L>=3?"#fff":"#5b524a"}" stroke-width="4"/><path d="M${x+21} 116v34" stroke="${L>=3?"#fff":"#5b524a"}" stroke-width="3"/>`).join("")}
+  <rect x="144" y="136" width="32" height="50" fill="${L>=3?"#00843d":"#5b524a"}"/>
+  ${L>=5?`<g fill="#1d3f72" stroke="#cfe0f5" stroke-width="1.5"><path d="M176 42l34 22-12 14-34-22z"/><path d="M214 66l34 22-12 14-34-22z"/></g>`:""}
+  ${L<3?`<g class="flow" fill="none" stroke="#e5484d" stroke-width="${9-L*2.5}"><path d="M120 46q-8-16 0-30"/><path d="M206 50q8-16 0-32"/><path d="M${L>=2?50:56} 140q-16-8-34 0"/></g>`:""}
+  <path d="M6 10h52l12 15-12 15H6z" fill="${c1}"/><text x="14" y="32" font-size="20" font-weight="800" fill="${L===2||L===3?"#141714":"#fff"}">${CL[L][0]}</text></svg>`;
+}
+function hub(){
+  const n=learned(), N=ALL.length, L=level(), d=due().length;
+  out(`<div class="card hubtop"><div>${myHouse(L)}</div><div><p class="q" style="margin-bottom:6px">${w("hubT")}</p><p class="hint" style="margin:0 0 12px">${w("hubP")}</p>
+    <div class="bar" style="margin-bottom:8px"><div style="width:${(n/N*100).toFixed(1)}%"></div></div><div class="stat">${w("learned")}: <b>${n}</b> / ${N}</div></div></div>
+  <div class="duebox"><div><b>${w(d?"dueT":"due")}${d?": "+d:""}</b><span>${w(d?"dueP":"dueNo")}</span></div>${d?`<button class="btn" data-a="rev">${w("due")}</button>`:""}</div>
+  <div class="games">${[["house","g1"],["slide","g2"],["time","g3"],["pair","g4"]].map(([a,k])=>`<button data-a="${a}">${ICON[a]}<span><b>${w(k)}</b><small>${w(k+"p")}</small></span></button>`).join("")}</div>`);
+}
+const ICON={
+house:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 25L24 10l18 15" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 25v15h24V25" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M24 34c-4-4 4-6 0-11" fill="none" stroke="#e5484d" stroke-width="4" stroke-linecap="round"/></svg>`,
+slide:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 30h38" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="30" cy="30" r="7" fill="#00a04a"/><path d="M30 8v9" stroke="#f37021" stroke-width="4" stroke-linecap="round"/></svg>`,
+time:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 6v36" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><g fill="#f37021"><circle cx="13" cy="13" r="5"/><circle cx="13" cy="25" r="5"/><circle cx="13" cy="37" r="5"/></g><path d="M25 13h17M25 25h12M25 37h17" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>`,
+pair:`<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="8" width="15" height="12" rx="3" fill="#00a04a"/><rect x="29" y="28" width="15" height="12" rx="3" fill="#00a04a"/><rect x="4" y="28" width="15" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><rect x="29" y="8" width="15" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M19 14l10 20" stroke="#00a04a" stroke-width="3"/></svg>`};
+
+// ---------- 1. дом с потерями ----------
+const PARTS=["vent","roof","wall","win","floor"];
+const FLOW={vent:["M92 52V8",30],roof:["M226 62L262 24",25],wall:["M50 152H8",30],win:["M254 150H334",15],floor:["M170 224V256",5]};
+const LAB={vent:[110,20],roof:[170,92],wall:[96,196],win:[222,186],floor:[170,216]};
+const rng=k=>{const x=NUM.find(y=>y[0]==="h_"+k);return x[2]===x[3]?`${x[2]}%`:`${x[2]}–${x[3]}%`};
+function startHouse(){S={scr:"house",order:shuffle(PARTS),i:0,done:{},bad:{},miss:false,msg:"",ins:false};house()}
+function house(){
+  const cur=S.order[S.i], end=!cur, cut=k=>S.ins&&(k==="wall"||k==="roof");
+  const g=k=>`<g class="part ${S.done[k]?"set":""} ${S.shake===k?"shake":""}" data-p="${k}" ${S.done[k]||end?"":`role="button" tabindex="0"`} aria-label="${w(k)}">`;
+  const lab=k=>`<text x="${LAB[k][0]}" y="${LAB[k][1]}" text-anchor="${k==="vent"?"start":"middle"}">${w(k)}${S.done[k]?` ${rng(k)}`:""}</text>`;
+  const svg=`<svg class="loss" viewBox="0 0 340 262">
+   ${g("roof")}<path class="shape" d="M28 118L170 34L312 118Z"/>${S.ins?`<path d="M20 118L170 28L320 118" class="ins"/>`:""}${lab("roof")}</g>
+   ${g("vent")}<rect class="shape" x="78" y="30" width="28" height="60"/><rect class="hitbox" x="66" y="0" width="140" height="${32}"/>${lab("vent")}</g>
+   ${g("wall")}<rect class="shape" x="50" y="118" width="240" height="84"/>${S.ins?`<path d="M45 118V202M295 118V202" class="ins"/>`:""}${lab("wall")}</g>
+   ${g("win")}<rect class="shape glass" x="190" y="128" width="64" height="44"/><path d="M222 128v44" class="frame"/><rect class="hitbox" x="184" y="124" width="80" height="68"/>${lab("win")}</g>
+   ${g("floor")}<rect class="shape" x="40" y="202" width="260" height="20"/>${lab("floor")}</g>
+   <g class="flow" fill="none" stroke="#e5484d">${PARTS.filter(k=>S.done[k]).map(k=>`<path d="${FLOW[k][0]}" stroke-width="${Math.max(2,FLOW[k][1]*(cut(k)?.34:1)*.7)}" opacity="${cut(k)?.65:.9}"/>`).join("")}</g></svg>`;
+  const ok=PARTS.length-Object.keys(S.bad).length;
+  out(head(w("g1"),Math.min(S.i+1,5),5)+`<div class="card">
+   ${end?`<p class="q" style="margin-bottom:8px">${ok} / 5 ${w("score")}</p>`:`<div class="token"><b>${rng(cur)}</b><span>${w("where")}</span></div>`}
+   ${svg}<div class="fb" aria-live="polite">${end?`<span class="note">${w(S.ins?"insP":"allH")}</span>`:S.msg}</div>
+   ${end?`<div class="row">${S.ins?"":`<button class="btn" data-a="ins">${w("ins")}</button>`}<button class="btn ${S.ins?"":"sec"}" data-a="house">${w("again")}</button></div>`:""}</div>`);
+  S.shake=null;
+}
+function tapPart(k){
+  const cur=S.order[S.i];if(!cur||S.done[k])return;
+  if(k===cur){rec("h_"+k,S.miss?0:1);S.done[k]=1;S.i++;S.miss=false;const x=NUM.find(y=>y[0]==="h_"+k);S.msg=`<span class="yes">${w("right")}</span> <span class="note">${e(x[8])}</span>`}
+  else{S.miss=true;S.bad[cur]=1;S.shake=k;S.msg=`<span class="nope">${w("wrong")}</span>`}
+  house();
+}
+
+// ---------- 2. ползунок и повтор ----------
+const qNum=x=>({type:"num",k:x[0],x});
+const qDate=d=>{const oth=shuffle(DATE.filter(y=>y[1].slice(0,4)!==d[1].slice(0,4))).slice(0,3);return {type:"pick",k:d[0],q:[d[2],d[1].length>4?"when":"whenS"],sub:d[3],opts:shuffle([d,...oth]).map(y=>({k:y[0],d:y[1]}))}};
+const qPair=p=>({type:"pick",k:p.k,q:[p.l,"what"],opts:shuffle([p,...shuffle(PF.filter(y=>y.g===p.g&&y.k!==p.k)).slice(0,3)]).map(y=>({k:y.k,r:y.r}))});
+function startSlide(){S={scr:"run",title:"g2",again:"slide",list:pickN(NUM.filter(x=>!x[0].startsWith("h_")),x=>x[0],8).map(qNum),i:0,ok:0};init();run()}
+function startRev(){const l=shuffle(due()).slice(0,15);if(!l.length)return hubGo();S={scr:"run",title:"due",again:"rev",i:0,ok:0,list:l.map(k=>{const n=NUM.find(x=>x[0]===k);if(n)return qNum(n);const d=DATE.find(x=>x[0]===k);return d?qDate(d):qPair(PF.find(p=>p.k===k))})};init();run()}
+function init(){const q=S.list[S.i];S.res=null;S.pick=null;if(q&&q.type==="num"){const [,,lo,hi,mn,mx,st]=q.x,n=Math.round((mx-mn)/st);
+  // старт в случайном месте, но не рядом с ответом
+  do S.val=+(mn+Math.floor(Math.random()*(n+1))*st).toFixed(4);while(S.val>lo-(mx-mn)*.1&&S.val<hi+(mx-mn)*.1)}}
+const unit=x=>{const s=t(x[7]);return s?(/^[%°]/.test(s)&&s!=="°C"?s:" "+s):""};
+function run(){
+  const n=S.list.length, q=S.list[S.i];
+  if(!q)return out(head(w(S.title))+`<div class="card"><p class="big">${S.ok} / ${n}</p><p class="q">${w("fin")}</p><div class="stat">${w("learned")}: <b>${learned()}</b> / ${ALL.length}</div><div class="row">${S.again==="rev"&&!due().length?"":`<button class="btn" data-a="${S.again}">${w(S.again==="rev"?"due":"again")}</button>`}<button class="btn sec" data-a="hub">${w("back")}</button></div></div>`);
+  const nx=`<div class="row"><button class="btn" data-a="nx">${w("next")}</button></div>`;
+  if(q.type==="num"){
+    const x=q.x,[,qq,lo,hi,mn,mx,st]=x, pc=v=>(v-mn)/(mx-mn)*100, done=S.res!==null;
+    const at=v=>`calc(14px + (100% - 28px) * ${(pc(v)/100).toFixed(4)})`;
+    out(head(w(S.title),S.i+1,n)+`<div class="card"><p class="q">${e(qq)}</p>
+     <output class="sval">${num(S.val)}${esc(unit(x))}</output>
+     <div class="track"><input type="range" id="rng" aria-label="${w("slide")}" min="${mn}" max="${mx}" step="${st}" value="${S.val}" ${done?"disabled":""}>
+     ${done?`<i class="zone" style="left:${at(lo)};width:calc((100% - 28px) * ${((pc(hi)-pc(lo))/100).toFixed(4)})"></i><em class="mark" style="left:${at((lo+hi)/2)}"></em>`:""}</div>
+     <div class="ends"><span>${num(mn)}</span><span>${num(mx)}</span></div>
+     <div class="fb" aria-live="polite">${done?`<span class="${S.res===1?"yes":"nope"}">${w(S.res===1?"hit":S.res?"near":"miss")}</span> ${w("ans")} <b>${num(lo)}${hi>lo?"–"+num(hi):""}${esc(unit(x))}</b><span class="memo"><b>${w("mem")}</b> ${e(x[8])}</span>`:""}</div>
+     ${done?nx:`<div class="row"><button class="btn" data-a="chk">${w("check")}</button></div>`}</div>`);
+  }else{
+    const done=S.pick!==null;
+    out(head(w(S.title),S.i+1,n)+`<div class="card"><p class="q">${e(q.q[0])}: ${w(q.q[1])}</p>${q.sub?`<p class="hint">${e(q.sub)}</p>`:""}
+     <div class="opts">${q.opts.map((o,j)=>`<button class="opt gopt ${done?(o.k===q.k?"ok":S.pick===o.k?"no":""):""}" data-o="${o.k}" ${done?"disabled":""}><span class="k">${j+1}</span><span>${o.d?date(o.d):e(o.r)}</span></button>`).join("")}</div>
+     <div class="fb" aria-live="polite">${done?`<span class="${S.pick===q.k?"yes":"nope"}">${w(S.pick===q.k?"right":"miss")}</span>`:""}</div>${done?nx:""}</div>`);
+  }
+}
+function check(){
+  const q=S.list[S.i],[k,,lo,hi,mn,mx]=q.x,v=S.val,far=v<lo?lo-v:v>hi?v-hi:0;
+  S.res=far<1e-9?1:far/(mx-mn)<=.07?.5:0;if(S.res===1)S.ok++;rec(k,S.res);run();foc("nx");
+}
+const foc=a=>{const b=document.querySelector(`.play [data-a=${a}]`);if(b)b.focus({preventScroll:true})};
+
+// ---------- 3. лента времени ----------
+function startTime(){
+  const l=pickN(DATE,x=>x[0],7);S={scr:"time",line:[l[0]],queue:l.slice(1),n:6,i:0,ok:0,last:null,res:null};time();
+}
+function time(){
+  const cur=S.queue[0];
+  const item=d=>`<li class="${S.last===d[0]?(S.res?"good":"bad"):""}"><time>${date(d[1])}</time><b>${e(d[2])}</b><span>${e(d[3])}</span></li>`;
+  const gap=j=>cur?`<li class="gap"><button data-g="${j}">+ ${w("here")}</button></li>`:"";
+  out(head(w("g3"),Math.min(S.i+1,S.n),S.n)+`<div class="card">
+   ${cur?`<div class="nowdoc"><span>${w("put")}</span><b>${e(cur[2])}</b><small>${e(cur[3])}</small></div>`:`<p class="q" style="margin-bottom:8px">${S.ok} / ${S.n} ${w("score")}</p>`}
+   <div class="fb" aria-live="polite" style="margin-top:8px">${S.res===null?"":`${e(DATE.find(d=>d[0]===S.last)[2])}: <span class="${S.res?"yes":"nope"}">${w(S.res?"right":"no").toLowerCase()}</span>`}</div>
+   <ol class="tl">${gap(0)}${S.line.map((d,j)=>item(d)+gap(j+1)).join("")}</ol>
+   ${cur?"":`<div class="row"><button class="btn" data-a="time">${w("again")}</button><button class="btn sec" data-a="hub">${w("back")}</button></div>`}</div>`);
+}
+function put(j){
+  const d=S.queue.shift(); let r=S.line.findIndex(x=>x[1]>d[1]);if(r<0)r=S.line.length;
+  S.res=j===r;if(S.res)S.ok++;rec(d[0],S.res?1:0);S.line.splice(r,0,d);S.last=d[0];S.i++;time();
+}
+
+// ---------- 4. пары ----------
+function startPair(){
+  // набор, где меньше всего выучено
+  const sc=g=>g[1].reduce((a,p)=>a+((mem[p[0]]||{b:0}).b),0)+Math.random();
+  const g=PAIR.slice().filter(x=>x!==S.prev).sort((a,b)=>sc(a)-sc(b))[0];
+  S={scr:"pair",g,prev:g,L:shuffle(g[1]),R:shuffle(g[1]),done:{},bad:{},sel:null,err:null};pair();
+}
+function pair(){
+  const n=g=>S.g[1].length, fin=Object.keys(S.done).length===n();
+  const b=(p,side)=>{const id=side+p[0],dn=S.done[p[0]];return `<button data-pr="${id}" aria-pressed="${S.sel===id}" class="${dn?"dn":""} ${S.err&&S.err.includes(id)?"er shake":""}" ${dn?"disabled":""}>${e(p[side==="l"?1:2])}</button>`};
+  const order=S.g[1].map(p=>p[0]).filter(k=>S.done[k]);
+  out(head(w("g4"),Object.keys(S.done).length,n())+`<div class="card"><p class="q">${e(S.g[0])}</p>
+   ${fin?`<div class="done2">${S.g[1].map(p=>`<div><b>${e(p[1])}</b><span>${e(p[2])}${S.bad[p[0]]?" ✗":""}</span></div>`).join("")}</div>
+     <p class="q" style="margin:16px 0 0">${n()-Object.keys(S.bad).length} / ${n()} ${w("score")}</p><div class="row"><button class="btn" data-a="pair">${w("next")}</button><button class="btn sec" data-a="hub">${w("back")}</button></div>`
+   :`<div class="pairs"><div>${S.L.map(p=>b(p,"l")).join("")}</div><div>${S.R.map(p=>b(p,"r")).join("")}</div></div>`}</div>`);
+  S.err=null;
+}
+function tapPair(id){
+  if(!S.sel||S.sel[0]===id[0]){S.sel=S.sel===id?null:id;return pair()}
+  const a=S.sel.slice(1),b=id.slice(1);
+  if(a===b){S.done[a]=1;rec(a,S.bad[a]?0:1)}
+  else{S.bad[(S.sel[0]==="l"?S.sel:id).slice(1)]=1;S.err=[S.sel,id]}
+  S.sel=null;pair();
+}
+
+function hubGo(){S={scr:"hub",prev:S.prev};hub()}
+const GO={hub:hubGo,rev:startRev,house:startHouse,slide:startSlide,time:startTime,pair:startPair,ins(){S.ins=true;house()},chk:check,nx(){S.i++;init();run()}};
+function click(ev){
+  const x=s=>ev.target.closest(s);let el;
+  if((el=x("[data-a]"))){const was=S.scr;GO[el.dataset.a]();if(S.scr!==was)$("#tabs").scrollIntoView({block:"start"});return}
+  if((el=x("[data-p]"))&&S.scr==="house")return tapPart(el.dataset.p);
+  if((el=x("[data-g]")))return put(+el.dataset.g);
+  if((el=x("[data-pr]"))&&!el.disabled)return tapPair(el.dataset.pr);
+  if((el=x("[data-o]"))&&!el.disabled){const q=S.list[S.i];S.pick=el.dataset.o;const ok=S.pick===q.k;if(ok)S.ok++;rec(q.k,ok?1:0);run();foc("nx")}
+}
+function input(ev){if(ev.target.id==="rng"){S.val=+ev.target.value;document.querySelector(".sval").textContent=num(S.val)+unit(S.list[S.i].x)}}
+function key(ev){
+  if((ev.key==="Enter"||ev.key===" ")&&ev.target.closest&&ev.target.closest("g[data-p]")){ev.preventDefault();tapPart(ev.target.closest("g[data-p]").dataset.p)}
+  else if(ev.key==="Enter"&&ev.target.id==="rng"){ev.preventDefault();check()}
+}
+const render=()=>({hub,house,run,time,pair})[S.scr]();
+return {open:hubGo,render,click,input,key};
+};
+
+</script>
+<script>
 {
 // ---------- Ўзбек кирилл → лотин ----------
 const MAP={"а":"a","б":"b","в":"v","г":"g","д":"d","ё":"yo","ж":"j","з":"z","и":"i","й":"y","к":"k","л":"l","м":"m","н":"n","о":"o","п":"p","р":"r","с":"s","т":"t","у":"u","ф":"f","х":"x","ч":"ch","ш":"sh","щ":"sh","ъ":"ʼ","ь":"","ы":"i","э":"e","ю":"yu","я":"ya","ў":"o‘","қ":"q","ғ":"g‘","ҳ":"h"};
@@ -1424,8 +1817,8 @@ function lat(s){
 }
 // ---------- интерфейс ----------
 const UI={
- cy:{h1:"Энергия самарадорлик: тест тренажёри",stat:(n,s,w)=>`Жами <b>${n}</b> савол · ўтилган <b>${s}</b> · хатоларда <b>${w}</b>`,tabs:["Машқ","Имтиҳон","Хатоларим","Барча саволлар ва жавоблар"],allT:"Барча мавзулар",srcH:"Манбалар:",other:"Қолган саволлар (маърузалар)",srcHint:"Камида битта манба танланг",qOf:(i,n)=>`Савол ${i} / ${n}`,choose:"Жавобни танланг",next:"Кейинги",nextHint:"Enter — кейинги",yes:"Тўғри.",no:"Нотўғри.",right:"Тўғри жавоб:",noMist:"Ҳозирча хато йўқ. Машқ ёки имтиҳондан ўтинг — нотўғри жавоблар шу ерга тушади.",noQ:"Савол йўқ.",round:n=>`Айлана тугади: ${n} та савол.`,again:"Яна бир марта (аралаштириб)",mistP:"Хатолар устида ишлаш · ",howMany:"Саволлар сони",allOf:" (барчаси)",time:"Вақт",noLim:"Чекловсиз",perMin:"Ҳар саволга 1 дақиқа",per30:"Ҳар саволга 30 сония",info:t=>`Мавзу: ${t}. Жавоблар охирида текширилади; натижа энергия самарадорлик синфи кўринишида.`,allTl:"барча мавзулар",start:"Имтиҳонни бошлаш",examHint:"Жавоб дарҳол қабул қилинади, натижа — охирида",outOf:(o,n,g)=>`${n} тадан ${o} та тўғри · ${g} синф`,newEx:"Янги имтиҳон",toMist:"Хатоларга ўтиш",lt50:"50% дан кам",your:"Сизнинг жавобингиз: ",noAns:"Жавоб берилмаган (вақт тугади)",rightL:"Тўғри: ",search:"Саволлар ва жавоблар бўйича қидириш",nQ:n=>`${n} та савол`,none:"Ҳеч нарса топилмади.",errs:n=>` · хатолар: ${n}`,foot:"Саволлар жилддаги файллардан йиғилган: тайёр тестлар (ТЕСТЛАР, Савол-жавоб, тест Энергия самарадорлик, Energiya samaradorligi, «Энергия тежамкорлик» сканлари), МАЛАКА ЖАВОБЛАРИ слайдлари, 1.1–3.6 ва янги маърузалар. Вариантлар ҳар сафар аралаштирилади. Тугмалар: 1–4 — жавоб, Enter — кейинги. Натижалар фақат шу браузерда сақланади.",html:"uz-Cyrl"},
- ru:{h1:"Энергоэффективность: тест-тренажёр",stat:(n,s,w)=>`Вопросов: <b>${n}</b> · пройдено <b>${s}</b> · в ошибках <b>${w}</b>`,tabs:["Тренировка","Экзамен","Мои ошибки","Все вопросы с ответами"],allT:"Все темы",srcH:"Источники:",other:"Остальные вопросы (лекции)",srcHint:"Выберите хотя бы один источник",qOf:(i,n)=>`Вопрос ${i} из ${n}`,choose:"Выберите ответ",next:"Дальше",nextHint:"Enter — следующий",yes:"Верно.",no:"Неверно.",right:"Правильно:",noMist:"Ошибок пока нет. Пройдите тренировку или экзамен — неверные ответы попадут сюда.",noQ:"Нет вопросов.",round:n=>`Круг пройден: ${n} вопросов.`,again:"Ещё раз (перемешать)",mistP:"Работа над ошибками · ",howMany:"Сколько вопросов",allOf:" (все выбранные)",time:"Время",noLim:"Без ограничения",perMin:"1 минута на вопрос",per30:"30 секунд на вопрос",info:t=>`Тема: ${t}. Ответы проверяются в конце; итог — в виде класса энергоэффективности.`,allTl:"все темы",start:"Начать экзамен",examHint:"Ответ засчитывается сразу, результат — в конце",outOf:(o,n,g)=>`${o} из ${n} верно · класс ${g}`,newEx:"Новый экзамен",toMist:"К ошибкам",lt50:"меньше 50%",your:"Ваш ответ: ",noAns:"Нет ответа (время вышло)",rightL:"Правильно: ",search:"Поиск по вопросам и ответам",nQ:n=>`${n} вопросов`,none:"Ничего не найдено.",errs:n=>` · ошибок: ${n}`,foot:"Вопросы собраны из файлов папки: готовые тесты (ТЕСТЛАР, Савол-жавоб, тест Энергия самарадорлик, Energiya samaradorligi, сканы «Энергия тежамкорлик»), слайды МАЛАКА ЖАВОБЛАРИ, лекции 1.1–3.6 и новые. Оригинал — на узбекском; русский текст — перевод. Варианты перемешиваются при каждом показе. Клавиши: 1–4 — ответ, Enter — дальше. Прогресс хранится только в этом браузере.",html:"ru"}
+ cy:{h1:"Энергия самарадорлик: тест тренажёри",stat:(n,s,w)=>`Жами <b>${n}</b> савол · ўтилган <b>${s}</b> · хатоларда <b>${w}</b>`,tabs:["Машқ","Ўйнаб ўрганиш","Имтиҳон","Хатоларим","Барча саволлар ва жавоблар"],allT:"Барча мавзулар",srcH:"Манбалар:",other:"Қолган саволлар (маърузалар)",srcHint:"Камида битта манба танланг",qOf:(i,n)=>`Савол ${i} / ${n}`,choose:"Жавобни танланг",next:"Кейинги",nextHint:"Enter — кейинги",yes:"Тўғри.",no:"Нотўғри.",right:"Тўғри жавоб:",noMist:"Ҳозирча хато йўқ. Машқ ёки имтиҳондан ўтинг — нотўғри жавоблар шу ерга тушади.",noQ:"Савол йўқ.",round:n=>`Айлана тугади: ${n} та савол.`,again:"Яна бир марта (аралаштириб)",mistP:"Хатолар устида ишлаш · ",howMany:"Саволлар сони",allOf:" (барчаси)",time:"Вақт",noLim:"Чекловсиз",perMin:"Ҳар саволга 1 дақиқа",per30:"Ҳар саволга 30 сония",info:t=>`Мавзу: ${t}. Жавоблар охирида текширилади; натижа энергия самарадорлик синфи кўринишида.`,allTl:"барча мавзулар",start:"Имтиҳонни бошлаш",examHint:"Жавоб дарҳол қабул қилинади, натижа — охирида",outOf:(o,n,g)=>`${n} тадан ${o} та тўғри · ${g} синф`,newEx:"Янги имтиҳон",toMist:"Хатоларга ўтиш",lt50:"50% дан кам",your:"Сизнинг жавобингиз: ",noAns:"Жавоб берилмаган (вақт тугади)",rightL:"Тўғри: ",search:"Саволлар ва жавоблар бўйича қидириш",nQ:n=>`${n} та савол`,none:"Ҳеч нарса топилмади.",errs:n=>` · хатолар: ${n}`,foot:"Саволлар жилддаги файллардан йиғилган: тайёр тестлар (ТЕСТЛАР, Савол-жавоб, тест Энергия самарадорлик, Energiya samaradorligi, «Энергия тежамкорлик» сканлари), МАЛАКА ЖАВОБЛАРИ слайдлари, 1.1–3.6 ва янги маърузалар. Вариантлар ҳар сафар аралаштирилади. Тугмалар: 1–4 — жавоб, Enter — кейинги. Натижалар фақат шу браузерда сақланади.",html:"uz-Cyrl"},
+ ru:{h1:"Энергоэффективность: тест-тренажёр",stat:(n,s,w)=>`Вопросов: <b>${n}</b> · пройдено <b>${s}</b> · в ошибках <b>${w}</b>`,tabs:["Тренировка","Учить играя","Экзамен","Мои ошибки","Все вопросы с ответами"],allT:"Все темы",srcH:"Источники:",other:"Остальные вопросы (лекции)",srcHint:"Выберите хотя бы один источник",qOf:(i,n)=>`Вопрос ${i} из ${n}`,choose:"Выберите ответ",next:"Дальше",nextHint:"Enter — следующий",yes:"Верно.",no:"Неверно.",right:"Правильно:",noMist:"Ошибок пока нет. Пройдите тренировку или экзамен — неверные ответы попадут сюда.",noQ:"Нет вопросов.",round:n=>`Круг пройден: ${n} вопросов.`,again:"Ещё раз (перемешать)",mistP:"Работа над ошибками · ",howMany:"Сколько вопросов",allOf:" (все выбранные)",time:"Время",noLim:"Без ограничения",perMin:"1 минута на вопрос",per30:"30 секунд на вопрос",info:t=>`Тема: ${t}. Ответы проверяются в конце; итог — в виде класса энергоэффективности.`,allTl:"все темы",start:"Начать экзамен",examHint:"Ответ засчитывается сразу, результат — в конце",outOf:(o,n,g)=>`${o} из ${n} верно · класс ${g}`,newEx:"Новый экзамен",toMist:"К ошибкам",lt50:"меньше 50%",your:"Ваш ответ: ",noAns:"Нет ответа (время вышло)",rightL:"Правильно: ",search:"Поиск по вопросам и ответам",nQ:n=>`${n} вопросов`,none:"Ничего не найдено.",errs:n=>` · ошибок: ${n}`,foot:"Вопросы собраны из файлов папки: готовые тесты (ТЕСТЛАР, Савол-жавоб, тест Энергия самарадорлик, Energiya samaradorligi, сканы «Энергия тежамкорлик»), слайды МАЛАКА ЖАВОБЛАРИ, лекции 1.1–3.6 и новые. Оригинал — на узбекском; русский текст — перевод. Варианты перемешиваются при каждом показе. Клавиши: 1–4 — ответ, Enter — дальше. Прогресс хранится только в этом браузере.",html:"ru"}
 };
 const TOPICS_RU={L:"Законы и указы",N:"Нормы КМК / ШНК",H:"Теплотехника",I:"Теплоизоляция",Y:"Освещение и инсоляция",Q:"Солнечная энергия и ВИЭ",A:"Энергоаудит",S:"Основные понятия"};
 const LKEY="es-trainer-lang";
@@ -1567,6 +1960,7 @@ function renderAll(){
   <div class="list">${list.map(q=>{const v=V(q);return `<div class="item"><p>${q.id+1}. ${esc(v.q)}</p><div class="ans">✓ ${esc(v.a[0])}</div>${v.e?`<div class="tp">${esc(v.e)}</div>`:""}<div class="tp">${q.s.map(k=>`<span class="srctag">${esc(srcName(k))}</span>`).join("")}${esc(tn(q.t))}${st.wrong[q.id]?u("errs",st.wrong[q.id]):""}</div></div>`}).join("")||`<div class="empty">${u("none")}</div>`}</div>`;
   const inp=$("#find");inp.oninput=()=>{filter=inp.value;const p=inp.selectionStart;renderAll();const n=$("#find");n.focus();n.setSelectionRange(p,p)};
 }
+const games=window.makeGames({lat,shuffle,esc,$,lang:()=>lang});
 function setMode(m){
   mode=m;clearInterval(timer);if(m!=="exam")exam=null;
   document.querySelectorAll("#tabs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===m));
@@ -1574,6 +1968,7 @@ function setMode(m){
   if(m==="train")startTrain(pool());
   else if(m==="mist")startTrain(mistList());
   else if(m==="exam")renderExamSetup();
+  else if(m==="play")games.open();
   else renderAll();
 }
 function setLang(l){
@@ -1582,6 +1977,7 @@ function setLang(l){
   // перерисовать текущий экран, не теряя место и выбранный ответ
   if(mode==="train"||mode==="mist")renderTrain(true);
   else if(mode==="exam"){if(exam)renderExam(true);else renderExamSetup()}
+  else if(mode==="play")games.render();
   else renderAll();
 }
 $("#lang").onclick=e=>{const b=e.target.closest("button");if(b&&b.dataset.l!==lang)setLang(b.dataset.l)};
@@ -1592,8 +1988,10 @@ $("#srcs").onclick=e=>{const b=e.target.closest("button");if(!b)return;const k=b
   if(!pool().length)topic="all";
   srcs();chips();rerenderMode()};
 $("#chips").onclick=e=>{const b=e.target.closest("button");if(!b)return;topic=b.dataset.t;chips();if(mode==="train")startTrain(pool());else if(mode==="exam")renderExamSetup();else if(mode==="all")renderAll()};
-$("#view").onclick=e=>{const o=e.target.closest(".opt");if(o&&!o.disabled)return answer(+o.dataset.k);if(e.target.id==="next")next()};
+$("#view").oninput=e=>{if(mode==="play")games.input(e)};
+$("#view").onclick=e=>{if(mode==="play")return games.click(e);const o=e.target.closest(".opt");if(o&&!o.disabled)return answer(+o.dataset.k);if(e.target.id==="next")next()};
 document.addEventListener("keydown",e=>{
+  if(mode==="play")return games.key(e);
   if(e.target.tagName==="INPUT"||e.target.tagName==="SELECT")return;
   if(/^[1-4]$/.test(e.key)&&document.querySelector(".opt:not(:disabled)")){e.preventDefault();answer(+e.key-1)}
   else if(e.key==="Enter"&&answered&&mode!=="exam"&&e.target.tagName!=="BUTTON"){e.preventDefault();next()}
