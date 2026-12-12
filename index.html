@@ -91,41 +91,35 @@ footer{margin-top:28px;color:var(--mut);font-size:13px}
 .lang button[aria-pressed=true]{background:var(--acc);color:#fff}
 /* учить играя */
 .srcs:empty,.chips:empty{display:none}
-.play{display:grid;gap:14px}
-.ghead{display:flex;align-items:center;justify-content:space-between;gap:12px}.ghead .btn{padding:8px 14px}.ghead span{color:var(--mut);font-size:14px;min-width:40px;text-align:right}
-.hubtop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}.hubtop svg{display:block;width:100%;max-height:280px}
-.duebox{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 18px;border:1.5px solid var(--line);border-radius:14px}.duebox>div{flex:1 1 240px}.duebox span{display:block;color:var(--mut);font-size:14px}
-.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.games button{display:flex;gap:16px;align-items:center;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;cursor:pointer}.games button:hover{border-color:var(--ink)}
-.games svg{flex:none;width:48px;height:48px}.games b{display:block;font-size:18px;line-height:1.25}.games small{color:var(--mut);font-size:14px}
-.token{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}.token b{font-weight:800;font-size:40px;line-height:1.1;letter-spacing:-.02em}.token span{color:var(--mut)}
-.loss{display:block;width:100%;max-width:600px;margin:12px auto 0}
-.loss .shape{fill:light-dark(#e6dccb,#3a342b);stroke:light-dark(#6b6257,#a89c8b);stroke-width:2}.loss .glass{fill:light-dark(#bfe3f5,#24485c)}.loss .frame{stroke:light-dark(#6b6257,#a89c8b);stroke-width:2}
-.loss .hitbox{fill:transparent}.loss text{font:700 13px Onest,system-ui,sans-serif;fill:var(--ink);pointer-events:none}
-.loss [role=button]{cursor:pointer}.loss [role=button]:hover .shape,.loss [role=button]:focus-visible .shape{stroke:var(--acc);stroke-width:4}.loss g{outline:none}
-.loss .set .shape{fill:light-dark(#f8c9c4,#5a2422)}.loss .set .glass{fill:light-dark(#f8c9c4,#5a2422)}
-.ins{fill:none;stroke:#fdb913;stroke-width:9;stroke-linejoin:round}
-.flow path{stroke-dasharray:14 9;animation:flow 1.1s linear infinite}@keyframes flow{to{stroke-dashoffset:-23}}
-.shake{animation:shake .25s}@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
-.sval{display:block;font-weight:800;font-size:clamp(40px,9vw,64px);line-height:1.1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.track{position:relative;padding:16px 0 8px}.track input{appearance:none;-webkit-appearance:none;display:block;width:100%;height:36px;margin:0;background:transparent;cursor:grab;touch-action:pan-y}
-.track input::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--line)}.track input::-moz-range-track{height:8px;border-radius:4px;background:var(--line)}
-.track input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:50%;background:var(--ink);border:0}.track input::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--ink);border:0}
-.zone{position:absolute;top:30px;height:8px;min-width:4px;background:var(--g);border-radius:4px;pointer-events:none}
-.mark{position:absolute;top:2px;width:0;margin-left:-8px;border:8px solid transparent;border-top:13px solid var(--g);pointer-events:none}
-.ends{display:flex;justify-content:space-between;color:var(--mut);font-size:13px}
-.memo{display:block;margin-top:10px;padding:10px 14px;border-radius:10px;background:var(--gbg);color:var(--ink)}
-.nowdoc b{display:block;font-size:24px;font-weight:800;line-height:1.2}.nowdoc span,.nowdoc small{color:var(--mut);font-size:14px}
-.tl{list-style:none;margin:6px 0 0;padding:0 0 0 22px;position:relative}.tl:before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:3px;border-radius:2px;background:var(--line)}
-.tl li{position:relative;padding:8px 0}.tl li:not(.gap):before{content:"";position:absolute;left:-22px;top:13px;width:15px;height:15px;border-radius:50%;background:var(--mut)}.tl .good:before{background:var(--g)!important}.tl .bad:before{background:var(--r)!important}
-.tl time{display:block;color:var(--acc);font-weight:700;font-size:14px}.tl .bad time{color:var(--r)}.tl li b{display:block;line-height:1.3}.tl li span{color:var(--mut);font-size:14px}
-.tl .gap{padding:0}.tl .gap button{font:inherit;font-size:14px;width:100%;min-height:44px;text-align:left;padding:0 14px;border:1.5px dashed var(--line);border-radius:10px;background:transparent;color:var(--mut);cursor:pointer}.tl .gap button:hover{border-color:var(--acc);color:var(--ink)}
-.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pairs>div{display:grid;grid-auto-rows:1fr;gap:8px}
-.pairs button{font:inherit;font-weight:600;font-size:15px;line-height:1.25;min-height:60px;padding:8px 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer;overflow-wrap:anywhere}
-.pairs [aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}.pairs .dn{border-color:var(--g);background:var(--gbg);color:var(--mut)}.pairs .er{border-color:var(--r);background:var(--rbg)}
-.done2{display:grid;gap:8px}.done2 div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px}.done2 span{color:var(--mut)}
-@media(max-width:600px){.hubtop,.games{grid-template-columns:minmax(0,1fr)}.games button{padding:12px 14px}.hubtop svg{max-height:210px}}
-@media(prefers-reduced-motion:reduce){.flow path,.shake{animation:none}}
+#view{scroll-margin-top:12px}
+.play{display:grid;align-content:start;min-height:100vh;gap:14px;max-width:680px;margin:0 auto}.play h2{font-size:18px;font-weight:800;margin:14px 0 -4px}.play p{margin-top:0}
+.ghead{display:flex;align-items:center;gap:14px}.ghead .btn{flex:none;padding:8px 14px}.ghead b{line-height:1.25}
+.first .q{font-size:clamp(22px,3vw,28px);margin-bottom:16px}.first .hint{margin-bottom:10px;font-size:15px}
+.btn.wide{display:block;width:100%;min-height:54px;font-size:17px}.btn.wide+.btn.wide{margin-top:10px}
+.duebox{font:inherit;color:var(--ink);text-align:left;cursor:pointer;padding:14px 18px;border:2px solid #f0a000;border-radius:14px;background:transparent}.duebox b{display:block;font-size:17px}.duebox span{color:var(--mut);font-size:14px}
+.decks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.decks button{font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 6px;cursor:pointer;display:grid;gap:4px;justify-items:center}.decks i{font-style:normal;font-weight:800;font-size:26px;line-height:1.2;color:var(--acc)}.decks b{font-size:14px}
+.lessons{display:grid;gap:8px}.lessons button{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 14px;min-height:56px;cursor:pointer}.lessons button:hover,.decks button:hover{border-color:var(--ink)}
+.lessons i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;border:1.5px solid var(--mut);font-style:normal;font-weight:700;font-size:14px}.lessons .ok i{background:var(--g);border-color:var(--g);color:var(--bg)}.lessons b{line-height:1.3}.lessons small{color:var(--mut)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.steps button{font:inherit;font-weight:700;font-size:14px;display:flex;gap:7px;align-items:center;justify-content:center;min-height:44px;padding:4px;border:0;border-bottom:4px solid var(--line);background:transparent;color:var(--mut);cursor:pointer}.steps i{font-style:normal}.steps [aria-pressed=true]{color:var(--ink);border-color:var(--acc)}
+.stage{display:grid;align-content:center;min-height:250px;margin:0 0 14px}.pic{display:block;width:100%;max-width:520px;margin:0 auto}.pic text{font:700 13px Onest,system-ui,sans-serif;fill:var(--ink);pointer-events:none}
+.say{font-size:18px;line-height:1.5}.nav .grow{flex:1;min-height:54px;font-size:17px}.nav .sec{min-height:54px}
+.bigN,.bigA{font-weight:800;text-align:center;line-height:1.1;margin:0 0 16px;letter-spacing:-.02em}.bigN{font-size:clamp(48px,12vw,72px)}.bigA{font-size:22px;margin:10px 0 0;letter-spacing:0}
+.grid100{display:grid;grid-template-columns:repeat(20,1fr);gap:3px;width:100%;max-width:440px;margin:0 auto}.grid100 i{aspect-ratio:1;border-radius:3px;background:var(--line)}.grid100 .on{background:#f37021}.grid100 .half{background:light-dark(#f9bf97,#7d4422)}
+.dots{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;max-width:400px;margin:0 auto}.dots i{width:20px;height:20px;border-radius:50%;background:#f37021}
+.meter{height:26px;border-radius:6px;background:var(--line);overflow:hidden}.meter i{display:block;height:100%;background:#f37021}.ends{display:flex;justify-content:space-between;color:var(--mut);font-size:13px;margin-top:4px}
+.pyr{display:grid;gap:5px;justify-items:center}.pyr div{min-height:54px;display:grid;align-content:center;justify-items:center;text-align:center;color:#fff;border-radius:6px;padding:6px 8px;line-height:1.2}.pyr b{font-size:20px;font-weight:800}.pyr span{font-size:13px}.pyr .dim{opacity:.3}
+.sheet{position:relative;width:100%;max-width:230px;min-height:170px;margin:0 auto;background:#fff;color:#141714;border:1.5px solid #cfd6cf;border-radius:8px;padding:30px 14px 14px;overflow:hidden;display:grid;align-content:center;text-align:center;gap:6px;line-height:1.25}.sheet i{position:absolute;inset:0 0 auto;height:16px;background:var(--c)}.sheet b{font-size:26px;font-weight:800;color:var(--c)}.sheet span{font-size:14px;overflow-wrap:anywhere}
+.docday{display:grid;grid-template-columns:minmax(0,1.1fr) auto minmax(0,1fr);gap:10px;align-items:center}.docday em,.tiles em{font-style:normal;font-size:28px;font-weight:800;color:var(--mut)}.cal{position:relative;background:#fff;color:#141714;border:1.5px solid #cfd6cf;border-radius:8px;min-height:170px;padding:26px 6px 10px;overflow:hidden;display:grid;align-content:center;justify-items:center;line-height:1.1}.cal i{position:absolute;inset:0 0 auto;height:16px;background:#e5484d}.cal b{font-size:52px;font-weight:800}.cal strong{font-size:26px;font-weight:800;margin-top:6px}
+.tiles{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.2fr);gap:12px;align-items:center;text-align:center}.tiles b,.tiles span{display:grid;place-items:center;min-height:130px;border-radius:12px;padding:12px;font-weight:800;font-size:20px;line-height:1.25;overflow-wrap:anywhere}.tiles b{background:var(--ink);color:var(--bg)}.tiles span{background:var(--gbg);border:2px solid var(--g)}
+.memo{display:block;margin:10px 0 0;padding:12px 14px;border-radius:10px;background:var(--gbg);color:var(--ink);font-size:16px}
+.flip{--c:var(--acc);width:100%;min-height:320px;display:grid;align-content:center;justify-items:center;gap:12px;text-align:center;font:inherit;font-size:17px;color:var(--ink);background:var(--card);border:2px solid var(--line);border-top:12px solid var(--c);border-radius:16px;padding:22px 18px}button.flip{cursor:pointer}.flip .fbig{font-size:clamp(34px,9vw,52px);font-weight:800;line-height:1.1;letter-spacing:-.02em;overflow-wrap:anywhere}.flip .fmid,.flip .fq{font-size:26px;font-weight:800;line-height:1.25}.flip small{color:var(--mut);font-size:15px}.flip .ask{color:var(--mut)}.flip.back{animation:flip .25s}.flip .memo{width:100%}@keyframes flip{from{transform:rotateY(70deg)}to{transform:none}}
+.cardwrap .hint{text-align:center;margin:10px 0 0;font-size:14px}.two{display:grid;grid-template-columns:1fr 1fr}.two .btn{min-height:56px;font-size:17px}.btn.good{background:#00843d;color:#fff}.btn.bad{background:transparent;color:var(--r);border:2px solid var(--r)}
+.three .big3{display:block;text-align:center;font-size:19px;font-weight:700;min-height:62px}.abt{font-size:15px;margin:-10px 0 14px}.play mark{background:#f37021;color:#141714;border-radius:6px;padding:0 8px}.play .fb{margin-bottom:12px}
+.loss .shape{fill:light-dark(#e6dccb,#3a342b);stroke:light-dark(#6b6257,#a89c8b);stroke-width:2}.loss .glass{fill:light-dark(#bfe3f5,#24485c)}.loss .frame{stroke:light-dark(#6b6257,#a89c8b);stroke-width:2}.loss .hitbox{fill:transparent}.loss g{outline:none}
+.loss [role=button]{cursor:pointer}.loss [role=button]:hover .shape,.loss [role=button]:focus-visible .shape{stroke:var(--acc);stroke-width:4}.loss .hot .shape{fill:light-dark(#f8c9c4,#7a2c28);stroke:#e5484d;stroke-width:4}
+.flow path{stroke-dasharray:14 9;animation:flow 1.1s linear infinite}@keyframes flow{to{stroke-dashoffset:-23}}.shake{animation:shake .25s}@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@media(max-width:600px){.stage{min-height:230px}.docday em,.tiles em{font-size:20px}.docday{gap:6px}.docday .sheet{padding:26px 6px 10px}.docday .sheet span{font-size:12.5px;hyphens:auto}.sheet b{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.flow path,.shake,.flip.back{animation:none}}
 @media(max-width:600px){.side{align-items:flex-start}.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:calc(-1*max(4vw,16px));margin-right:calc(-1*max(4vw,16px));padding:0 max(4vw,16px) 4px}.chips::-webkit-scrollbar{display:none}.chips button{flex:none;white-space:nowrap}nav.tabs button{padding:8px 13px;font-size:14px}}
 @media(max-width:600px){.result{grid-template-columns:minmax(0,1fr)}.opt{padding:11px 12px}}
 @media(prefers-reduced-motion:reduce){.bar>div{transition:none}}
@@ -1574,10 +1568,62 @@ window.GAME_PAIR=[
 ["p41",["GB, JG","GB, JG"],["Хитой","Китай"]],
 ["p42",["KBC","KBC"],["Корея","Корея"]]]]
 ];
+// ABBR: кто издаёт документ. [ключ, вид, сокращение, расшифровка, зацепка]
+window.GAME_ABBR=[
+["a1","law",["ЎРҚ","ЗРУ"],["Ўзбекистон Республикаси Қонуни","Закон Республики Узбекистан"],["Қонун энг юқорида. Уни Олий Мажлис қабул қилади.","Закон выше всех. Его принимает парламент, Олий Мажлис."]],
+["a2","up",["ПФ","УП"],["Президент Фармони","Указ Президента"],["Ф – Фармон: катта, умумий қарор.","У — Указ: крупное решение Президента."]],
+["a3","pp",["ПҚ","ПП"],["Президент Қарори","Постановление Президента"],["Қ – Қарор: аниқ чоралар.","Две П: Постановление Президента. Конкретные меры."]],
+["a4","pkm",["ВМҚ","ПКМ"],["Вазирлар Маҳкамаси Қарори","Постановление Кабинета Министров"],["ВМ – Вазирлар Маҳкамаси: ҳукумат тартиб ва қоидаларни белгилайди.","КМ — Кабинет Министров: правительство задаёт правила и порядок."]]
+];
+// зацепки к датам
+window.GAME_DATE_HINT={
+d1:["Биринчи стандарт: 1990. LEED 8 йил кейин.","Самый первый стандарт: 1990. LEED — через 8 лет."],
+d2:["Эски қонун: 25.04.97. 24 модда.","Старый закон: 25.04.97. В нём 24 статьи."],
+d3:["BREEAM 1990, LEED 1998: 8 йил фарқ.","BREEAM — 1990, LEED — 1998: разница 8 лет."],
+d4:["7 август: янги Қонун ҳам 7 августда чиққан (2024).","7 августа: новый Закон вышел в тот же день, только в 2024."],
+d5:["Баҳорнинг биринчи куни: 1 март.","Первый день весны: 1 марта."],
+d6:["22.12: йилнинг энг узун кечаси атрофида.","22.12: около самой длинной ночи года."],
+d7:["3238 ичида 23 ва 8 бор: 23.08.","В номере 3238 спрятаны 23 и 8: 23.08."],
+d8:["2017 йилда икки ПҚ: август (3238) ва ноябрь (3379).","В 2017 два ПП: август (3238) и ноябрь (3379)."],
+d9:["4422 рақами 22 билан тугайди: 22 август.","Номер 4422 кончается на 22: 22 августа."],
+d10:["13.03.2020. 2020 йилда учта ҳужжат: март, июль, ноябрь.","13.03.2020. В 2020 три документа: март, июль, ноябрь."],
+d11:["10.07.2020: йилнинг ўртаси, ёз.","10.07.2020: середина года, лето."],
+d12:["Стратегия 2021 йилдан, шунинг учун 2020 йил охирида: 27 ноябрь.","Стратегия с 2021 года, поэтому приняли в конце 2020: 27 ноября."],
+d14:["220 вольт ва 09.09: икки тўққиз.","220 вольт и 09.09: две девятки."],
+d15:["ПФ-220 дан бир ой кейин: 6 октябрь 2022.","Через месяц после УП-220: 6 октября 2022."],
+d17:["21.12.2022: 2, 1, 1, 2 ва яна 2022.","21.12.2022: число и месяц читаются зеркально, 21–12."],
+d18:["16.02.2023: “Қуёшли хонадон” қиш охирида.","16.02.2023: «Солнечный дом» в конце зимы."],
+d19:["28.08.2023: иккита 8.","28.08.2023: две восьмёрки."],
+d20:["ПФ-151 дан икки ҳафта кейин: 11 сентябрь 2023.","Через две недели после УП-151: 11 сентября 2023."],
+d21:["07.08: кетма-кет 7 ва 8. Йили 2024.","07.08: 7 и 8 подряд. Год 2024."],
+d22:["Янги Қонундан сал кам 2,5 ой кейин: 19 октябрь 2024.","Почти через 2,5 месяца после нового Закона: 19 октября 2024."]
+};
+// LESSON: [id, раздел, рисунок, название, объяснение «как это устроено», ключи фактов]
+window.GAME_SEC={law:["Ҳужжатлар","Документы"],home:["Уй ва иссиқлик","Дом и тепло"],en:["Энергия ва қуёш","Энергия и солнце"],term:["Атамалар","Термины"]};
+window.GAME_LESSON=[
+["l1","home","house",["Иссиқлик уйдан қаерга қочади?","Куда из дома уходит тепло?"],["Ичкарида иссиқ, ташқарида совуқ. Иссиқлик доим совуққа қараб юради: девор, том, дераза, пол ва вентиляция орқали. Ҳозир ҳар бирини кўрсатаман.","Внутри тепло, снаружи холодно. Тепло всегда идёт к холоду: через стены, крышу, окна, пол и вентиляцию. Сейчас покажу каждое место."],["h_wall","h_vent","h_roof","h_win","h_floor"]],
+["l2","law","pyr",["ЎРҚ, ПФ, ПҚ, ВМҚ нима?","Что такое ЗРУ, УП, ПП и ПКМ?"],["Ҳарфлар ҳужжатни ким чиқарганини билдиради. Энг юқорида қонун, кейин Президент ҳужжатлари, кейин ҳукумат қарори.","Буквы говорят, кто издал документ. Выше всех закон, ниже документы Президента, ещё ниже постановления правительства."],["a1","a2","a3","a4"]],
+["l3","law","doc:law",["Икки Қонун: эски ва янги","Два Закона: старый и новый"],["Энергия тежаш ҳақида икки қонунни билиш керак: эски – 1997 йил, янги – 2024 йил. Янгиси каттароқ ва синф, аудит қоидаларини белгилайди.","Об экономии энергии надо знать два закона: старый 1997 года и новый 2024 года. Новый больше, он задаёт правила про классы и аудит."],["d2","art97","d21","ch","art","m200","cls","aud"]],
+["l4","law","doc:up",["Президент Фармонлари (ПФ)","Указы Президента (УП)"],["ПФ – Президент Фармони. Ҳар бирида уч нарсани эсланг: рақам, нима ҳақида, сана.","УП — Указ Президента. В каждом запоминайте три вещи: номер, о чём, дата."],["d5","d10","d12","d14","d17","d19","inst"]],
+["l5","law","doc:pp",["Президент Қарорлари (ПҚ)","Постановления Президента (ПП)"],["ПҚ – Президент Қарори: ким нима қилиши аниқ ёзилади. Рақам, мавзу ва санани боғланг.","ПП — Постановление Президента: конкретно, кто что делает. Связывайте номер, тему и дату."],["d6","d7","d8","d9","d11","d18"]],
+["l6","law","doc:pkm",["Вазирлар Маҳкамаси Қарорлари (ВМҚ)","Постановления Кабмина (ПКМ)"],["ВМҚ – ҳукумат қарори. Бу ерда тартиб ва қоидалар: текширув, сертификат, аудит.","ПКМ — постановление правительства. Здесь порядок и правила: проверки, сертификаты, аудит."],["d4","d15","d20","d22"]],
+["l7","en","city",["Бинолар қанча энергия “ейди”?","Сколько энергии «съедают» здания?"],["Уйлар иситилади, ёритилади, совитилади. Шунинг учун мамлакат энергиясининг ярмига яқини биноларга кетади. Кейинги расмларда 100 та катак – бу 100%.","Здания греют, освещают и охлаждают. Поэтому на них уходит около половины энергии страны. Дальше на картинках 100 клеток — это 100%."],["tot","heat","gas","coal","el","res","co2","old"]],
+["l8","home","house",["Энергия кимнинг хатосидан йўқолади?","Из-за чьих ошибок теряется энергия?"],["Бино лойиҳадан қурилишгача йўл босади, ҳар босқичда хато бўлиши мумкин. Энг қиммати – қурувчининг хатоси.","Здание проходит путь от проекта до жизни в нём, и на каждом шаге можно ошибиться. Дороже всего ошибка строителя."],["e1","e2","e3","e4","seal","rad"]],
+["l9","home","wall",["Девор, изоляция ва намлик","Стена, утеплитель и влага"],["Изоляция иссиқликни ушлаб қолади: юпқа қатлам қалин ғишт ўрнини босади. Фасад ортидаги ҳаво қатлами намни олиб кетади.","Утеплитель держит тепло: тонкий слой заменяет толстый кирпич. А воздушный зазор за фасадом уносит влагу."],["brick","uz","nl","gmin","gmax","hr","hk","hb","hs"]],
+["l10","en","sun",["Қуёш панели қандай ишлайди?","Как работает солнечная панель?"],["Қуёш нури панелда токка айланади. Инвертор уни розеткага яроқли қилади. Ортиқчаси аккумуляторга ёки тармоққа кетади.","Свет превращается в панели в ток. Инвертор делает его пригодным для розетки. Лишнее уходит в аккумулятор или в сеть."],["sun","ang","life","fur","alt","p25","p26","p27"]],
+["l11","en","lamp",["Лампа ва ёруғлик","Лампы и свет"],["Чўғланма лампа асосан иситади, ёруғлик кам беради. LED эса деярли исимайди, шунинг учун тежамли.","Лампа накаливания в основном греет, а света даёт мало. LED почти не греется, поэтому экономит."],["lamp","led","sens","win20","wh","bl","p1","p2","p3"]],
+["l12","term","label",["LEED, BREEAM, DGNB","LEED, BREEAM, DGNB"],["Бу бинога баҳо қўядиган тизимлар, мактабдаги баҳодек. Ҳар бирининг давлати ва бали бор.","Это системы, которые ставят зданию оценку, как в школе. У каждой своя страна и свои баллы."],["p38","d1","bre","p37","d3","leed","leedp","leede","p39","dgnb","app"]],
+["l13","term","tool",["Қайси асбоб нимани ўлчайди?","Какой прибор что измеряет?"],["Энергоаудитор уйга асбоблар билан келади. Ҳар бир асбоб битта нарсани ўлчайди.","Энергоаудитор приходит с приборами. Каждый прибор измеряет что-то одно."],["p12","p11","p7","p8","p10","p9"]],
+["l14","term","book",["ҚМҚ ва ШНҚ рақамлари","Номера КМК и ШНК"],["ҚМҚ ва ШНҚ – қурилиш қоидалари. Рақам қоида нима ҳақидалигини билдиради.","КМК и ШНК — строительные правила. По номеру понятно, о чём правило."],["p13","p14","p15","p16","p17","p18"]],
+["l15","term","wall",["Формула ва бирликлар","Формулы и единицы"],["Битта асосий фикр: қатлам қалин (δ) ва иссиқликни ёмон ўтказса (λ кичик), қаршилик R катта, уй иссиқ бўлади.","Одна главная мысль: чем толще слой (δ) и чем хуже он проводит тепло (λ меньше), тем больше сопротивление R и теплее дом."],["p19","p5","p6","p20","p21","p4","p22","p23","p24"]],
+["l16","term","wall",["Изоляция материаллари","Материалы для утепления"],["Изоляция ичида ҳаво кўп, ҳаво эса иссиқликни ёмон ўтказади. Материаллар нимадан қилингани билан фарқланади.","В утеплителе много воздуха, а воздух плохо проводит тепло. Материалы различаются тем, из чего сделаны."],["p34","p35","p33","felt","p36","p31","p32","asb"]],
+["l17","en","sun",["Қуёш коллекторлари ва станциялар","Солнечные коллекторы и станции"],["Панель ток беради, коллектор эса сувни иситади. Минорали станцияда кўзгулар нурни битта нуқтага йиғади.","Панель даёт ток, а коллектор греет воду. На башенной станции зеркала собирают свет в одну точку."],["p29","p28","p30"]],
+["l18","term","book",["Қайси стандарт қайси давлатники?","Чей это стандарт?"],["Ҳар давлатнинг ўз қурилиш стандартлари бор. Ҳарфларга қаранг: J – Japan, K – Korea.","У каждой страны свои строительные стандарты. Смотрите на буквы: J — Japan, K — Korea."],["p40","p41","p42"]]
+];
 
 </script>
 <script>
-// Вкладка «Учить играя»: дом с потерями, ползунок, лента времени, пары, умный повтор.
+// Вкладка «Учить играя»: уроки «Смотри → Карточки → Играй», колоды карточек и умный повтор.
 window.makeGames=function(c){
 const {lat,shuffle,esc,$}=c;
 const ru=()=>c.lang()==="ru", la=()=>c.lang()==="la";
@@ -1585,213 +1631,240 @@ const t=p=>ru()?p[1]:la()?lat(p[0]):p[0];          // [узб, рус] → те�
 const e=p=>esc(t(p));
 const num=v=>String(Math.round(v*100)/100).replace("-","−").replace(".",",");
 const W={
-  hubT:["Уйингизни E синфдан A++ гача кўтаринг","Поднимите свой дом с класса E до A++"],
-  hubP:["Ҳар бир эслаб қолган факт уйни яхшилайди.","Каждый запомненный факт улучшает дом."],
-  learned:["Эслаб қолинди","Запомнено"],
-  due:["Такрорлаш","Повторить"],dueT:["Такрорлаш вақти келди","Пора повторить"],
-  dueP:["Хато қилинганлари 5 дақиқада, тўғрилари 1, 3, 7 ва 21 кундан кейин қайтади.","Ошибки возвращаются через 5 минут, верные ответы — через 1, 3, 7 и 21 день."],
-  dueNo:["Ҳозир такрорлайдиган нарса йўқ. Ўйин ўйнанг.","Сейчас повторять нечего. Сыграйте в игру."],
-  g1:["Иссиқлик қаердан қочади?","Где убегает тепло?"],g1p:["Сонни уйнинг керакли жойига қўйинг","Поставьте число на нужную часть дома"],
-  g2:["Сонни топ","Поймай число"],g2p:["Суриб, тўғри сонга яқинлашинг","Двигайте ползунок как можно ближе к ответу"],
-  g3:["Вақт лентаси","Лента времени"],g3p:["Қонунларни сана бўйича жойлаштиринг","Расставьте законы по датам"],
-  g4:["Жуфтини топ","Найди пару"],g4p:["Чап ва ўнг томонни боғланг","Соедините левое с правым"],
-  back:["Ўйинлар","К играм"],check:["Текшириш","Проверить"],next:["Кейинги","Дальше"],again:["Яна ўйнаш","Сыграть ещё"],
-  hit:["Топдингиз!","Точно!"],near:["Яқин.","Близко."],miss:["Узоқ.","Мимо."],ans:["Жавоб:","Ответ:"],mem:["Эслаб қолиш:","Как запомнить:"],
-  where:["иссиқлик қаердан чиқади?","через что уходит?"],wrong:["Бу ер эмас, яна уриниб кўринг.","Не здесь, попробуйте ещё."],
+  hello:["Учта қадам: кўринг, карточкани ёдланг, ўйнанг","Три шага: посмотрите, запомните карточки, сыграйте"],
+  start:["Бошлаш","Начать"],go:["Давом этиш","Продолжить"],lesson:["Дарс","Урок"],allDone:["Ҳамма дарслар ўтилди. Такрорлаб туринг.","Все уроки пройдены. Теперь только повторяйте."],
+  learned:["Эслаб қолинди","Запомнено"],due:["Такрорлаш","Повторить"],dueP:["Буларни унутиб қўймаслик вақти келди","Пора освежить, чтобы не забыть"],
+  decks:["Карточкалар","Карточки"],dNum:["Рақамлар","Цифры"],dDoc:["Ҳужжатлар","Документы"],dTerm:["Атамалар","Термины"],
+  s1:["Кўринг","Смотри"],s2:["Карточкалар","Карточки"],s3:["Ўйнанг","Играй"],
+  back:["Ҳамма дарслар","Все уроки"],next:["Кейинги","Дальше"],prev:["Орқага","Назад"],how:["Бу қандай ишлайди","Как это устроено"],
+  toCards:["Карточкаларга ўтиш","К карточкам"],toPlay:["Ўйинга ўтиш","Играть"],
+  think:["Аввал ўзингиз эсланг, кейин карточкани босинг","Сначала вспомните сами, потом нажмите на карточку"],
+  yes:["Билардим","Знал"],no:["Билмасдим","Не знал"],noP:["“Билмасдим” карточкалари яна қайтади","Карточки «Не знал» вернутся ещё раз"],
+  mem:["Эслаб қолиш:","Как запомнить:"],right:["Тўғри!","Верно!"],wrong:["Нотўғри. Тўғри жавоб:","Неверно. Правильно:"],againQ:["Бу савол яна қайтади","Этот вопрос ещё вернётся"],
+  tapHouse:["Расмда уйнинг шу қисмини босинг: {} иссиқлик қаердан чиқади?","Нажмите на часть дома: где уходит {} тепла?"],notHere:["Бу ер эмас. Яна бир уриниб кўринг.","Не здесь. Попробуйте ещё раз."],
+  fin:["Дарс ўтилди!","Урок пройден!"],finC:["Карточкалар тугади","Карточки закончились"],finR:["Такрорлаш тугади","Повтор закончен"],score:["биринчи уринишда тўғри","верно с первого раза"],
+  nextL:["Кейинги дарс","Следующий урок"],again:["Яна бир марта","Ещё раз"],of:["/","из"],
   vent:["Вентиляция","Вентиляция"],roof:["Том","Крыша"],wall:["Деворлар","Стены"],win:["Деразалар","Окна"],floor:["Пол","Пол"],
-  ins:["Уйни изоляция қилиш","Утеплить дом"],
-  insP:["Изоляцияли 1,5 ғиштли девор: йўқотиш 78,6 ўрнига 26,8 кВт·соат/м². Ҳар 1 м² мавсумда 6,48 м³ газ тежайди.","Стена в 1,5 кирпича с утеплением: потери 26,8 вместо 78,6 кВт·ч/м². Каждый м² за сезон экономит 6,48 м³ газа."],
-  allH:["Қизил оқим қанча қалин бўлса, иссиқлик шунча кўп қочади.","Чем толще красная струя, тем больше тепла уходит."],
-  here:["Шу ерга","Сюда"],put:["Бу ҳужжат қаерга тўғри келади?","Куда поставить этот документ?"],early:["олдинроқ","раньше"],late:["кейинроқ","позже"],
-  right:["Тўғри.","Верно."],no:["Нотўғри. Тўғри жойига қўйдик.","Неверно. Поставили на верное место."],
-  fin:["Ўйин тугади","Раунд пройден"],score:["тўғри","верно"],when:["қачон қабул қилинган?","когда принят?"],whenS:["қачон ишлаб чиқилган?","когда разработан?"],what:["бу нима ёки нимага тегишли?","что это или к чему относится?"],
-  you:["Сиз","Вы"],slide:["Жавобингиз","Ваш ответ"],from:["та фактдан","из"],round:["Савол","Вопрос"]
+  when:["қачон қабул қилинган?","когда принят?"],whenS:["қачон ишлаб чиқилган?","когда разработан?"],abbr:["– бу нима дегани?","— что это значит?"],
+  g0:["нимани ўлчайди?","что этим измеряют?"],g1:["нимани ўлчайди?","что измеряет?"],g2:["нима ҳақида?","о чём?"],g3:["– бу нима?","— что это?"],g4:["– бу қандай тизим?","— что это за система?"],g5:["– бу нима?","— что это?"],g6:["қайси давлатники?","чей стандарт?"],
+  up:["юқорироқ","выше"],low:["қуйироқ","ниже"],panel:["Панель","Панель"],inv:["Инвертор","Инвертор"],bat:["Аккумулятор","Аккумулятор"],home:["Уй","Дом"],grid:["Тармоқ","Сеть"],
+  in:["ичкари +20°","внутри +20°"],outd:["ташқари −10°","снаружи −10°"],brickL:["ғишт","кирпич"],insL:["изоляция","утеплитель"],heat:["иссиқлик","тепло"],light:["ёруғлик","свет"]
 };
 const w=k=>t(W[k]);
-const NUM=window.GAME_NUM, DATE=window.GAME_DATE, PAIR=window.GAME_PAIR;
-const PF=PAIR.flatMap((g,gi)=>g[1].map(p=>({k:p[0],l:p[1],r:p[2],g:gi})));
-const ALL=[...NUM.map(x=>x[0]),...DATE.map(x=>x[0]),...PF.map(x=>x.k)];
+const NUM=window.GAME_NUM, DATE=window.GAME_DATE, PAIR=window.GAME_PAIR, ABBR=window.GAME_ABBR, SEC=window.GAME_SEC, LES=Object.keys(SEC).flatMap(s=>window.GAME_LESSON.filter(l=>l[1]===s)), DH=window.GAME_DATE_HINT;
+
+// ---------- факты: у каждого вопрос, ответ и зацепка ----------
+const F={};
+NUM.forEach(x=>F[x[0]]={k:x[0],type:"num",x,deck:"num"});
+DATE.forEach(x=>{const s=x[2][1];F[x[0]]={k:x[0],type:"date",x,deck:"doc",doc:/^З/.test(s)?"law":/^УП/.test(s)?"up":/^ПП/.test(s)?"pp":/^ПКМ/.test(s)?"pkm":"std"}});
+PAIR.forEach((g,gi)=>g[1].forEach(p=>F[p[0]]={k:p[0],type:"pair",x:p,g:gi,deck:"term"}));
+ABBR.forEach(x=>F[x[0]]={k:x[0],type:"abbr",x,deck:"doc",doc:x[1]});
+const ALL=LES.flatMap(l=>l[5]);
+const unit=x=>{const s=t(x[7]);return s?(/^[%°]/.test(s)&&s!=="°C"?s:" "+s):""};
+const span=(x,lo,hi)=>num(lo)+(hi>lo?"–"+num(hi):"")+unit(x);
+const MON=[["январь","января"],["февраль","февраля"],["март","марта"],["апрель","апреля"],["май","мая"],["июнь","июня"],["июль","июля"],["август","августа"],["сентябрь","сентября"],["октябрь","октября"],["ноябрь","ноября"],["декабрь","декабря"]];
+const mon=m=>ru()?MON[m-1][1]:la()?lat(MON[m-1][0]):MON[m-1][0];
+function date(s){const [y,m,d]=s.split("-");if(!m)return ru()?y+" год":la()?y+"-yil":y+" йил";return ru()?`${+d} ${mon(m)} ${y}`:`${la()?y+"-yil":y+" йил"} ${+d} ${mon(m)}`}
+const title=f=>f.type==="num"?t(f.x[1]):f.type==="date"?`${t(f.x[2])}: ${w(f.x[1].length>4?"when":"whenS")}`:f.type==="abbr"?`${t(f.x[2])} ${w("abbr")}`:`${t(f.x[1])}${/^(–|—)/.test(w("g"+f.g))?" ":": "}${w("g"+f.g)}`;
+const ans=f=>f.type==="num"?span(f.x,f.x[2],f.x[3]):f.type==="date"?date(f.x[1]):f.type==="abbr"?t(f.x[3]):t(f.x[2]);
+const hint=f=>f.type==="num"?t(f.x[8]):f.type==="date"?(DH[f.k]?t(DH[f.k]):""):f.type==="abbr"?t(f.x[4]):"";
+const about=f=>f.type==="date"?t(f.x[3]):"";
+
 // ---------- память: коробки повторения ----------
-const KEY="es-trainer-play-v1", MIN=60000, DAY=864e5, GAP=[5*MIN,DAY,3*DAY,7*DAY,21*DAY];
-let mem={};try{mem=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(x){}
-function rec(k,r){ // r: 1 верно, 0.5 близко, 0 ошибка
+const KEY="es-trainer-play-v1", LK="es-trainer-lessons-v1", DAY=864e5, GAP=[3e5,DAY,3*DAY,7*DAY,21*DAY];
+const load=k=>{try{return JSON.parse(localStorage.getItem(k)||"{}")||{}}catch(x){return {}}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(x){}};
+let mem=load(KEY), done=load(LK);
+function rec(k,ok){
   const m=mem[k], now=Date.now();
-  if(r===1){ if(m&&m.d>now&&m.b>0)return; const b=m?Math.min(m.b+1,4):1; mem[k]={b,d:now+GAP[b]} }
-  else if(r===0||!m||m.b===0)mem[k]={b:0,d:now+GAP[0]};
-  else mem[k]={b:m.b,d:now+GAP[0]};
-  try{localStorage.setItem(KEY,JSON.stringify(mem))}catch(x){}
+  if(ok){if(m&&m.d>now&&m.b>0)return;const b=m?Math.min(m.b+1,4):1;mem[k]={b,d:now+GAP[b]}}
+  else mem[k]={b:0,d:now+GAP[0]};
+  save(KEY,mem);
 }
 const due=()=>ALL.filter(k=>mem[k]&&mem[k].d<=Date.now());
-const learned=()=>ALL.filter(k=>mem[k]&&mem[k].b>0).length;
-const CL=[["E",0,"#ed1c24"],["D",.1,"#f37021"],["C",.25,"#fdb913"],["B",.45,"#bfd730"],["A",.65,"#4cb848"],["A++",.85,"#00843d"]];
-const level=()=>{const p=learned()/ALL.length;let i=0;CL.forEach((x,j)=>{if(p>=x[1])i=j});return i};
-// сначала незнакомое и забытое, потом остальное
-const pickN=(list,key,n)=>shuffle(list).sort((a,b)=>((mem[key(a)]||{b:0}).b)-((mem[key(b)]||{b:0}).b)).slice(0,n);
-const MON=[["январь","января"],["февраль","февраля"],["март","марта"],["апрель","апреля"],["май","мая"],["июнь","июня"],["июль","июля"],["август","августа"],["сентябрь","сентября"],["октябрь","октября"],["ноябрь","ноября"],["декабрь","декабря"]];
-function date(s){const [y,m,d]=s.split("-");if(!m)return ru()?y+" г.":la()?y+"-yil":y+" йил";return ru()?`${+d} ${MON[m-1][1]} ${y}`:`${la()?y+"-yil":y+" йил"} ${+d} ${la()?lat(MON[m-1][0]):MON[m-1][0]}`}
+const known=ks=>ks.filter(k=>mem[k]&&mem[k].b>0).length;
 
+// ---------- рисунки ----------
+const COL={law:"#c2322d",up:"#1f5fbf",pp:"#00843d",pkm:"#b65a00",std:"#5d655e"};
+const PART={h_vent:"vent",h_roof:"roof",h_wall:"wall",h_win:"win",h_floor:"floor"};
+const FLOW={vent:["M92 52V6",30],roof:["M226 62L264 22",25],wall:["M52 152H4",30],win:["M254 150H338",15],floor:["M170 222V256",5]};
+const LAB={vent:[112,20],roof:[170,94],wall:[104,190],win:[222,188],floor:[170,216]};
+const rng=p=>{const x=F["h_"+p].x;return x[2]===x[3]?`${x[2]}%`:`${x[2]}–${x[3]}%`};
+function house(shown,o){ // shown: какие части раскрыты; o.tap — можно нажимать; o.hot — выделить
+  o=o||{};
+  const g=p=>`<g class="part ${shown.includes(p)?"set":""} ${o.hot===p?"hot":""} ${o.shake===p?"shake":""}" data-p="${p}" ${o.tap&&!shown.includes(p)?`role="button" tabindex="0" aria-label="${w(p)}"`:""}>`;
+  const l=p=>`<text x="${LAB[p][0]}" y="${LAB[p][1]}" text-anchor="${p==="vent"?"start":"middle"}">${w(p)}${shown.includes(p)?" "+rng(p):""}</text>`;
+  return `<svg class="pic loss" viewBox="0 0 340 260">
+  ${g("roof")}<path class="shape" d="M28 118L170 34L312 118Z"/>${l("roof")}</g>
+  ${g("vent")}<rect class="shape" x="78" y="30" width="28" height="60"/><rect class="hitbox" x="66" y="0" width="140" height="32"/>${l("vent")}</g>
+  ${g("wall")}<rect class="shape" x="50" y="118" width="240" height="84"/>${l("wall")}</g>
+  ${g("win")}<rect class="shape glass" x="190" y="126" width="64" height="44"/><path d="M222 126v44" class="frame"/><rect class="hitbox" x="184" y="122" width="80" height="72"/>${l("win")}</g>
+  ${g("floor")}<rect class="shape" x="40" y="202" width="260" height="20"/>${l("floor")}</g>
+  <g class="flow" fill="none" stroke="#e5484d">${(o.all?Object.keys(FLOW):shown).map(p=>`<path d="${FLOW[p][0]}" stroke-width="${Math.max(3,FLOW[p][1]*.7)}" opacity="${o.hot&&o.hot!==p?.35:.95}"/>`).join("")}</g></svg>`;
+}
+const svg=(vb,s)=>`<svg class="pic" viewBox="${vb}" aria-hidden="true">${s}</svg>`;
+const tx=(x,y,s,o)=>`<text x="${x}" y="${y}" text-anchor="middle" ${o||""}>${esc(s)}</text>`;
+function pyramid(hot){
+  return `<div class="pyr">${ABBR.map((a,i)=>`<div style="width:${46+i*18}%;background:${COL[a[1]]}" class="${hot&&hot!==a[0]?"dim":""}"><b>${e(a[2])}</b><span>${hot===a[0]||!hot?e(a[3]):""}</span></div>`).join("")}</div>`;
+}
+function sheet(doc,big,sub){return `<div class="sheet" style="--c:${COL[doc]}"><i></i><b>${esc(big)}</b><span>${esc(sub)}</span></div>`}
+function solar(mode){ // mode: undefined всё, p25 автономная, p26 сетевая, p27 гибридная
+  const bat=mode!=="p26", gr=mode!=="p25";
+  const box=(x,y,s,f)=>`<rect x="${x}" y="${y}" width="92" height="44" rx="8" fill="${f}"/>${tx(x+46,y+27,s,'fill="#fff" style="fill:#fff"')}`;
+  return svg("0 0 340 200",`<circle cx="34" cy="32" r="18" fill="#fdb913"/><g class="flow" fill="none" stroke="#fdb913" stroke-width="5"><path d="M50 44L74 62"/></g>
+  ${box(16,78,w("panel"),"#1d3f72")}${box(124,78,w("inv"),"#5d655e")}${box(232,78,w("home"),"#00843d")}
+  <g class="flow" fill="none" stroke="#f0a000" stroke-width="5"><path d="M108 100H124"/><path d="M216 100H232"/>${bat?`<path d="M170 122V148"/>`:""}${gr?`<path d="M170 78V48"/>`:""}</g>
+  ${bat?box(124,148,w("bat"),"#b65a00"):""}${gr?box(124,4,w("grid"),"#6a4bb0"):""}`);
+}
+function wallPic(){return svg("0 0 340 190",`<rect x="70" y="10" width="110" height="150" fill="#b5654a"/><path d="M70 40H180M70 70H180M70 100H180M70 130H180M106 10V40M142 40V70M106 70V100M142 100V130M106 130V160" stroke="#e8cdbf" stroke-width="3"/><rect x="180" y="10" width="62" height="150" fill="#fdd35c"/><path d="M190 26q12 14 0 28t0 28 0 28 0 28M212 26q12 14 0 28t0 28 0 28 0 28" fill="none" stroke="#b98a00" stroke-width="3"/>
+  <g class="flow" fill="none" stroke="#e5484d"><path d="M14 85H180" stroke-width="16"/><path d="M180 85H242" stroke-width="9"/><path d="M242 85H326" stroke-width="4"/></g>
+  ${tx(36,120,w("heat"))}${tx(125,180,w("brickL"))}${tx(211,180,w("insL"))}${tx(34,24,"+20°")}${tx(300,24,"−10°")}`)}
+function lampPic(){
+  const b=(x,n,h,c)=>`<circle cx="${x}" cy="50" r="30" fill="${c}"/><rect x="${x-13}" y="78" width="26" height="20" rx="3" fill="#8a928b"/>${tx(x,124,n)}<rect x="${x-60}" y="136" width="120" height="16" rx="4" fill="#fdb913"/><rect x="${x-60}" y="136" width="${h*1.2}" height="16" rx="4" fill="#e5484d"/>`;
+  return svg("0 0 340 180",b(86,ru()?"накаливания":la()?"cho‘g‘lanma":"чўғланма",95,"#ffb347")+`<circle cx="254" cy="50" r="30" fill="#fff3b0" stroke="#c9b458" stroke-width="2"/><rect x="241" y="78" width="26" height="20" rx="3" fill="#8a928b"/>${tx(254,124,"LED")}<path d="M206 40l-14-6M206 60l-14 6M302 40l14-6M302 60l14 6" stroke="#fdb913" stroke-width="5" stroke-linecap="round"/><g>${tx(86,170,w("heat")+" 95%")}${tx(254,150,"−85%","style=\"font-size:22px\"")}${tx(254,170,ru()?"тока":la()?"tok":"ток")}</g>`);
+}
+const cityPic=()=>svg("0 0 340 150",`<path d="M0 138H340" stroke="var(--line)" stroke-width="4"/>${[[24,60,52],[88,24,60],[160,76,46],[218,40,56],[286,84,36]].map(([x,y,wd],i)=>`<rect x="${x}" y="${y}" width="${wd}" height="${138-y}" fill="${["#00843d","#1f5fbf","#b65a00","#c2322d","#6a4bb0"][i]}"/>`+Array.from({length:Math.floor((128-y)/22)},(_,r)=>[0,1].map(k=>`<rect x="${x+8+k*(wd/2-2)}" y="${y+10+r*22}" width="${wd/2-14}" height="11" fill="#ffe27a"/>`).join("")).join("")).join("")}`);
+const labelPic=()=>`<div class="ladder">${[["A","#00843d"],["B","#4cb848"],["C","#e0c800"],["D","#f37021"],["E","#ed1c24"]].map((b,i)=>`<div style="width:${44+i*12}%;background:${b[1]};${i===2?"color:#141714":""}">${b[0]}</div>`).join("")}</div>`;
+const toolPic=()=>svg("0 0 340 150",`<rect x="36" y="20" width="120" height="84" rx="10" fill="#2b322c"/><rect x="46" y="30" width="100" height="64" rx="4" fill="#274c8f"/><path d="M60 90L96 48L132 90Z" fill="#fdb913"/><rect x="76" y="66" width="40" height="28" fill="#e5484d"/><rect x="84" y="104" width="24" height="38" rx="5" fill="#2b322c"/><circle cx="250" cy="72" r="54" fill="none" stroke="#5d655e" stroke-width="8"/><path d="M212 92a42 42 0 1 1 76 0" fill="none" stroke="#00a04a" stroke-width="8"/><path d="M250 76L276 48" stroke="#e5484d" stroke-width="6" stroke-linecap="round"/><circle cx="250" cy="76" r="7" fill="#e5484d"/>`);
+const bookPic=()=>svg("0 0 340 130",["#1f5fbf","#00843d","#b65a00","#c2322d"].map((k,i)=>`<rect x="${62+i*56}" y="${14+i%2*10}" width="46" height="${104-i%2*10}" rx="4" fill="${k}"/><path d="M${72+i*56} 44h26M${72+i*56} 56h26" stroke="#fff" stroke-width="4"/>`).join("")+`<path d="M30 120H310" stroke="var(--line)" stroke-width="5"/>`);
+function lessonPic(l){const p=l[2];
+  if(p==="house")return house([],{all:1});if(p==="pyr")return pyramid();if(p==="sun")return solar();if(p==="wall")return wallPic();if(p==="lamp")return lampPic();if(p==="city")return cityPic();if(p==="label")return labelPic();if(p==="tool")return toolPic();if(p==="book")return bookPic();
+  const d=p.slice(4), a=ABBR.find(x=>x[1]===d);return sheet(d,t(a[2]),t(a[3]));
+}
+// рисунок одного факта
+function factPic(f,l){
+  if(PART[f.k]){const i=l?l[5].indexOf(f.k):0;return house(l?l[5].slice(0,i+1).map(k=>PART[k]):[PART[f.k]],{hot:PART[f.k]})}
+  if(f.type==="abbr")return pyramid(f.k);
+  if(f.type==="date"){const [y,m,d]=f.x[1].split("-");return `<div class="docday">${sheet(f.doc,t(f.x[2]).replace(/^Закон «.*|^“.*/,ru()?"Закон 1997":la()?"Qonun 1997":"Қонун 1997"),t(f.x[3]))}<em>→</em><div class="cal"><i></i>${m?`<b>${+d}</b><span>${mon(m)}</span>`:""}<strong>${y}</strong></div></div>`}
+  if(["p25","p26","p27"].includes(f.k))return solar(f.k)+`<p class="bigA">${esc(ans(f))}</p>`;
+  if(f.type==="pair")return `<div class="tiles"><b>${e(f.x[1])}</b><em>→</em><span>${e(f.x[2])}</span></div>`;
+  const x=f.x,lo=x[2],hi=x[3],big=`<p class="bigN">${esc(ans(f))}</p>`;
+  if(x[7][0]==="%")return big+`<div class="grid100">${Array.from({length:100},(_,i)=>`<i class="${i<lo?"on":i<hi?"half":""}"></i>`).join("")}</div>`;
+  if(f.k==="ang")return big+svg("0 0 340 130",`<path d="M60 116H280" stroke="var(--line)" stroke-width="5"/><path d="M90 114L236 12" stroke="#1d5fae" stroke-width="13"/><path d="M150 114A60 60 0 0 0 139 80" fill="none" stroke="#e5484d" stroke-width="4"/><circle cx="60" cy="28" r="17" fill="#fdb913"/>${tx(190,104,"30–40°")}`);
+  if(f.k==="brick")return big+svg("0 0 340 120",`<rect x="10" y="20" width="18" height="60" fill="#fdd35c" stroke="#b98a00" stroke-width="2"/>${tx(64,56,"=","style=\"font-size:26px\"")}<rect x="92" y="20" width="238" height="60" fill="#b5654a"/><path d="M92 40H330M92 60H330" stroke="#e8cdbf" stroke-width="2"/>${tx(30,104,"10")}${tx(210,104,"180 "+t(x[7]))}`);
+  if(Number.isInteger(lo)&&lo===hi&&lo<=60&&lo>=0)return big+`<div class="dots">${"<i></i>".repeat(lo)}</div>`;
+  const mx=x[5];return big+`<div class="meter"><i style="width:${hi/mx*100}%"></i></div><div class="ends"><span>0</span><span>${num(mx)}${esc(unit(x))}</span></div>`;
+}
+
+// ---------- экраны ----------
 let S={scr:"hub"};
 const out=h=>{$("#view").innerHTML=`<div class="play">${h}</div>`};
-const head=(title,i,n)=>`<div class="ghead"><button class="btn sec" data-a="hub">← ${w("back")}</button><b>${title}</b><span>${n?`${i} / ${n}`:""}</span></div>`;
-
-// ---------- дом на главном экране ----------
-function myHouse(L){
-  const c1=CL[L][2];
-  return `<svg viewBox="0 0 320 210" role="img" aria-label="${CL[L][0]}">
-  <path d="M0 186H320" stroke="var(--line)" stroke-width="3"/>
-  ${L>=5?`<circle cx="282" cy="36" r="16" fill="#fdb913"/>`:""}
-  <path d="M50 96L160 26L270 96Z" fill="${L>=2?"#8a4b32":"#7a726a"}"/>
-  ${L>=1?`<path d="M42 97L160 21L278 97" fill="none" stroke="#fdb913" stroke-width="8" stroke-linejoin="round"/>`:""}
-  <rect x="68" y="96" width="184" height="90" fill="${L>=2?"#f0d9b5":"#b9aea0"}"/>
-  ${L>=2?`<rect x="60" y="96" width="9" height="90" fill="#fdb913"/><rect x="251" y="96" width="9" height="90" fill="#fdb913"/>`:`<path d="M92 108l8 14-6 10 9 12M226 160l-8-12 7-9" fill="none" stroke="#5b524a" stroke-width="2.5"/>`}
-  ${[88,190].map(x=>`<rect x="${x}" y="116" width="42" height="34" fill="${L>=4?"#ffe27a":L>=3?"#a9d8f0":"#6f7a80"}" stroke="${L>=3?"#fff":"#5b524a"}" stroke-width="4"/><path d="M${x+21} 116v34" stroke="${L>=3?"#fff":"#5b524a"}" stroke-width="3"/>`).join("")}
-  <rect x="144" y="136" width="32" height="50" fill="${L>=3?"#00843d":"#5b524a"}"/>
-  ${L>=5?`<g fill="#1d3f72" stroke="#cfe0f5" stroke-width="1.5"><path d="M176 42l34 22-12 14-34-22z"/><path d="M214 66l34 22-12 14-34-22z"/></g>`:""}
-  ${L<3?`<g class="flow" fill="none" stroke="#e5484d" stroke-width="${9-L*2.5}"><path d="M120 46q-8-16 0-30"/><path d="M206 50q8-16 0-32"/><path d="M${L>=2?50:56} 140q-16-8-34 0"/></g>`:""}
-  <path d="M6 10h52l12 15-12 15H6z" fill="${c1}"/><text x="14" y="32" font-size="20" font-weight="800" fill="${L===2||L===3?"#141714":"#fff"}">${CL[L][0]}</text></svg>`;
-}
+const lessonNow=()=>LES.find(l=>!done[l[0]]);
 function hub(){
-  const n=learned(), N=ALL.length, L=level(), d=due().length;
-  out(`<div class="card hubtop"><div>${myHouse(L)}</div><div><p class="q" style="margin-bottom:6px">${w("hubT")}</p><p class="hint" style="margin:0 0 12px">${w("hubP")}</p>
-    <div class="bar" style="margin-bottom:8px"><div style="width:${(n/N*100).toFixed(1)}%"></div></div><div class="stat">${w("learned")}: <b>${n}</b> / ${N}</div></div></div>
-  <div class="duebox"><div><b>${w(d?"dueT":"due")}${d?": "+d:""}</b><span>${w(d?"dueP":"dueNo")}</span></div>${d?`<button class="btn" data-a="rev">${w("due")}</button>`:""}</div>
-  <div class="games">${[["house","g1"],["slide","g2"],["time","g3"],["pair","g4"]].map(([a,k])=>`<button data-a="${a}">${ICON[a]}<span><b>${w(k)}</b><small>${w(k+"p")}</small></span></button>`).join("")}</div>`);
+  const n=known(ALL), L=lessonNow(), d=due().length, i=L?LES.indexOf(L):-1;
+  out(`<div class="card first"><p class="hint">${w("hello")}</p>
+    ${L?`<p class="q">${w("lesson")} ${i+1}. ${e(L[3])}</p><button class="btn wide" data-l="${L[0]}">${w(i?"go":"start")}</button>`:`<p class="q">${w("allDone")}</p>`}
+    <div class="bar" style="margin:18px 0 8px"><div style="width:${(n/ALL.length*100).toFixed(1)}%"></div></div><div class="stat">${w("learned")}: <b>${n}</b> ${w("of")} ${ALL.length}</div></div>
+  ${d?`<button class="duebox" data-a="rev"><b>${w("due")}: ${d}</b><span>${w("dueP")}</span></button>`:""}
+  <h2>${w("decks")}</h2><div class="decks">${[["num","dNum","25%"],["doc","dDoc",t(["ПФ","УП"])],["term","dTerm","λ"]].map(([a,b,s])=>`<button data-deck="${a}"><i>${s}</i><b>${w(b)}</b></button>`).join("")}</div>
+  ${Object.keys(SEC).map(s=>`<h2>${e(SEC[s])}</h2><div class="lessons">${LES.filter(l=>l[1]===s).map(l=>`<button data-l="${l[0]}" class="${done[l[0]]?"ok":""}"><i>${done[l[0]]?"✓":LES.indexOf(l)+1}</i><b>${e(l[3])}</b><small>${known(l[5])}/${l[5].length}</small></button>`).join("")}</div>`).join("")}`);
 }
-const ICON={
-house:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 25L24 10l18 15" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 25v15h24V25" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="M24 34c-4-4 4-6 0-11" fill="none" stroke="#e5484d" stroke-width="4" stroke-linecap="round"/></svg>`,
-slide:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 30h38" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="30" cy="30" r="7" fill="#00a04a"/><path d="M30 8v9" stroke="#f37021" stroke-width="4" stroke-linecap="round"/></svg>`,
-time:`<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 6v36" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><g fill="#f37021"><circle cx="13" cy="13" r="5"/><circle cx="13" cy="25" r="5"/><circle cx="13" cy="37" r="5"/></g><path d="M25 13h17M25 25h12M25 37h17" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>`,
-pair:`<svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="8" width="15" height="12" rx="3" fill="#00a04a"/><rect x="29" y="28" width="15" height="12" rx="3" fill="#00a04a"/><rect x="4" y="28" width="15" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><rect x="29" y="8" width="15" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M19 14l10 20" stroke="#00a04a" stroke-width="3"/></svg>`};
+function top(){
+  const l=S.l;
+  return `<div class="ghead"><button class="btn sec" data-a="hub">← ${w("back")}</button>${l?`<b>${e(l[3])}</b>`:`<b>${w(S.name)}</b>`}</div>
+  ${l?`<div class="steps">${[["demo","s1"],["cards","s2"],["quiz","s3"]].map(([a,k],i)=>`<button data-a="${a}" aria-pressed="${S.scr===a}"><i>${i+1}</i>${w(k)}</button>`).join("")}</div>`:""}`;
+}
+const prog=(i,n)=>`<div class="bar"><div style="width:${(i/n*100).toFixed(1)}%"></div></div>`;
+const memo=f=>hint(f)?`<p class="memo"><b>${w("mem")}</b> ${esc(hint(f))}</p>`:"";
 
-// ---------- 1. дом с потерями ----------
-const PARTS=["vent","roof","wall","win","floor"];
-const FLOW={vent:["M92 52V8",30],roof:["M226 62L262 24",25],wall:["M50 152H8",30],win:["M254 150H334",15],floor:["M170 224V256",5]};
-const LAB={vent:[110,20],roof:[170,92],wall:[96,196],win:[222,186],floor:[170,216]};
-const rng=k=>{const x=NUM.find(y=>y[0]==="h_"+k);return x[2]===x[3]?`${x[2]}%`:`${x[2]}–${x[3]}%`};
-function startHouse(){S={scr:"house",order:shuffle(PARTS),i:0,done:{},bad:{},miss:false,msg:"",ins:false};house()}
-function house(){
-  const cur=S.order[S.i], end=!cur, cut=k=>S.ins&&(k==="wall"||k==="roof");
-  const g=k=>`<g class="part ${S.done[k]?"set":""} ${S.shake===k?"shake":""}" data-p="${k}" ${S.done[k]||end?"":`role="button" tabindex="0"`} aria-label="${w(k)}">`;
-  const lab=k=>`<text x="${LAB[k][0]}" y="${LAB[k][1]}" text-anchor="${k==="vent"?"start":"middle"}">${w(k)}${S.done[k]?` ${rng(k)}`:""}</text>`;
-  const svg=`<svg class="loss" viewBox="0 0 340 262">
-   ${g("roof")}<path class="shape" d="M28 118L170 34L312 118Z"/>${S.ins?`<path d="M20 118L170 28L320 118" class="ins"/>`:""}${lab("roof")}</g>
-   ${g("vent")}<rect class="shape" x="78" y="30" width="28" height="60"/><rect class="hitbox" x="66" y="0" width="140" height="${32}"/>${lab("vent")}</g>
-   ${g("wall")}<rect class="shape" x="50" y="118" width="240" height="84"/>${S.ins?`<path d="M45 118V202M295 118V202" class="ins"/>`:""}${lab("wall")}</g>
-   ${g("win")}<rect class="shape glass" x="190" y="128" width="64" height="44"/><path d="M222 128v44" class="frame"/><rect class="hitbox" x="184" y="124" width="80" height="68"/>${lab("win")}</g>
-   ${g("floor")}<rect class="shape" x="40" y="202" width="260" height="20"/>${lab("floor")}</g>
-   <g class="flow" fill="none" stroke="#e5484d">${PARTS.filter(k=>S.done[k]).map(k=>`<path d="${FLOW[k][0]}" stroke-width="${Math.max(2,FLOW[k][1]*(cut(k)?.34:1)*.7)}" opacity="${cut(k)?.65:.9}"/>`).join("")}</g></svg>`;
-  const ok=PARTS.length-Object.keys(S.bad).length;
-  out(head(w("g1"),Math.min(S.i+1,5),5)+`<div class="card">
-   ${end?`<p class="q" style="margin-bottom:8px">${ok} / 5 ${w("score")}</p>`:`<div class="token"><b>${rng(cur)}</b><span>${w("where")}</span></div>`}
-   ${svg}<div class="fb" aria-live="polite">${end?`<span class="note">${w(S.ins?"insP":"allH")}</span>`:S.msg}</div>
-   ${end?`<div class="row">${S.ins?"":`<button class="btn" data-a="ins">${w("ins")}</button>`}<button class="btn ${S.ins?"":"sec"}" data-a="house">${w("again")}</button></div>`:""}</div>`);
-  S.shake=null;
+// 1. показ
+function demo(){
+  const l=S.l, n=l[5].length+1, f=S.i?F[l[5][S.i-1]]:null;
+  out(top()+`<div class="card">${prog(S.i+1,n)}
+   ${f?`<p class="q">${esc(title(f))}</p><div class="stage">${factPic(f,l)}</div>${memo(f)}`
+     :`<p class="q">${w("how")}</p><div class="stage">${lessonPic(l)}</div><p class="say">${e(l[4])}</p>`}
+   <div class="row nav">${S.i?`<button class="btn sec" data-a="prev">${w("prev")}</button>`:""}<button class="btn grow" data-a="${S.i+1<n?"fwd":"cards"}">${w(S.i+1<n?"next":"toCards")}</button></div></div>`);
 }
-function tapPart(k){
-  const cur=S.order[S.i];if(!cur||S.done[k])return;
-  if(k===cur){rec("h_"+k,S.miss?0:1);S.done[k]=1;S.i++;S.miss=false;const x=NUM.find(y=>y[0]==="h_"+k);S.msg=`<span class="yes">${w("right")}</span> <span class="note">${e(x[8])}</span>`}
-  else{S.miss=true;S.bad[cur]=1;S.shake=k;S.msg=`<span class="nope">${w("wrong")}</span>`}
-  house();
+// 2. карточки
+function cards(){
+  const f=F[S.q[0]];
+  if(!f)return finish();
+  const doc=f.doc&&f.doc!=="std"?`style="--c:${COL[f.doc]}"`:"";
+  const face=f.type==="date"?`<b class="fbig">${e(f.x[2])}</b><span>${esc(about(f))}</span><span class="ask">${w(f.x[1].length>4?"when":"whenS")}</span>`:f.type==="num"?`<b class="fq">${e(f.x[1])}</b>`:`<b class="fbig">${e(f.type==="abbr"?f.x[2]:f.x[1])}</b><span class="ask">${w(f.type==="abbr"?"abbr":"g"+f.g).replace(/^[–—] /,"")}</span>`;
+  out(top()+`<div class="cardwrap">${prog(S.n-S.q.length,S.n)}
+   ${S.open?`<div class="flip back" ${doc}><small>${esc(title(f))}</small><b class="${ans(f).length>14?"fmid":"fbig"}">${esc(ans(f))}</b>${f.type==="date"?`<span>${esc(about(f))}</span>`:""}${memo(f)}</div>
+     <div class="row two"><button class="btn bad" data-k="0">${w("no")}</button><button class="btn good" data-k="1">${w("yes")}</button></div><p class="hint">${w("noP")}</p>`
+   :`<button class="flip" data-a="open" ${doc}>${face}</button><p class="hint">${w("think")}</p>`}</div>`);
 }
-
-// ---------- 2. ползунок и повтор ----------
-const qNum=x=>({type:"num",k:x[0],x});
-const qDate=d=>{const oth=shuffle(DATE.filter(y=>y[1].slice(0,4)!==d[1].slice(0,4))).slice(0,3);return {type:"pick",k:d[0],q:[d[2],d[1].length>4?"when":"whenS"],sub:d[3],opts:shuffle([d,...oth]).map(y=>({k:y[0],d:y[1]}))}};
-const qPair=p=>({type:"pick",k:p.k,q:[p.l,"what"],opts:shuffle([p,...shuffle(PF.filter(y=>y.g===p.g&&y.k!==p.k)).slice(0,3)]).map(y=>({k:y.k,r:y.r}))});
-function startSlide(){S={scr:"run",title:"g2",again:"slide",list:pickN(NUM.filter(x=>!x[0].startsWith("h_")),x=>x[0],8).map(qNum),i:0,ok:0};init();run()}
-function startRev(){const l=shuffle(due()).slice(0,15);if(!l.length)return hubGo();S={scr:"run",title:"due",again:"rev",i:0,ok:0,list:l.map(k=>{const n=NUM.find(x=>x[0]===k);if(n)return qNum(n);const d=DATE.find(x=>x[0]===k);return d?qDate(d):qPair(PF.find(p=>p.k===k))})};init();run()}
-function init(){const q=S.list[S.i];S.res=null;S.pick=null;if(q&&q.type==="num"){const [,,lo,hi,mn,mx,st]=q.x,n=Math.round((mx-mn)/st);
-  // старт в случайном месте, но не рядом с ответом
-  do S.val=+(mn+Math.floor(Math.random()*(n+1))*st).toFixed(4);while(S.val>lo-(mx-mn)*.1&&S.val<hi+(mx-mn)*.1)}}
-const unit=x=>{const s=t(x[7]);return s?(/^[%°]/.test(s)&&s!=="°C"?s:" "+s):""};
-function run(){
-  const n=S.list.length, q=S.list[S.i];
-  if(!q)return out(head(w(S.title))+`<div class="card"><p class="big">${S.ok} / ${n}</p><p class="q">${w("fin")}</p><div class="stat">${w("learned")}: <b>${learned()}</b> / ${ALL.length}</div><div class="row">${S.again==="rev"&&!due().length?"":`<button class="btn" data-a="${S.again}">${w(S.again==="rev"?"due":"again")}</button>`}<button class="btn sec" data-a="hub">${w("back")}</button></div></div>`);
-  const nx=`<div class="row"><button class="btn" data-a="nx">${w("next")}</button></div>`;
-  if(q.type==="num"){
-    const x=q.x,[,qq,lo,hi,mn,mx,st]=x, pc=v=>(v-mn)/(mx-mn)*100, done=S.res!==null;
-    const at=v=>`calc(14px + (100% - 28px) * ${(pc(v)/100).toFixed(4)})`;
-    out(head(w(S.title),S.i+1,n)+`<div class="card"><p class="q">${e(qq)}</p>
-     <output class="sval">${num(S.val)}${esc(unit(x))}</output>
-     <div class="track"><input type="range" id="rng" aria-label="${w("slide")}" min="${mn}" max="${mx}" step="${st}" value="${S.val}" ${done?"disabled":""}>
-     ${done?`<i class="zone" style="left:${at(lo)};width:calc((100% - 28px) * ${((pc(hi)-pc(lo))/100).toFixed(4)})"></i><em class="mark" style="left:${at((lo+hi)/2)}"></em>`:""}</div>
-     <div class="ends"><span>${num(mn)}</span><span>${num(mx)}</span></div>
-     <div class="fb" aria-live="polite">${done?`<span class="${S.res===1?"yes":"nope"}">${w(S.res===1?"hit":S.res?"near":"miss")}</span> ${w("ans")} <b>${num(lo)}${hi>lo?"–"+num(hi):""}${esc(unit(x))}</b><span class="memo"><b>${w("mem")}</b> ${e(x[8])}</span>`:""}</div>
-     ${done?nx:`<div class="row"><button class="btn" data-a="chk">${w("check")}</button></div>`}</div>`);
-  }else{
-    const done=S.pick!==null;
-    out(head(w(S.title),S.i+1,n)+`<div class="card"><p class="q">${e(q.q[0])}: ${w(q.q[1])}</p>${q.sub?`<p class="hint">${e(q.sub)}</p>`:""}
-     <div class="opts">${q.opts.map((o,j)=>`<button class="opt gopt ${done?(o.k===q.k?"ok":S.pick===o.k?"no":""):""}" data-o="${o.k}" ${done?"disabled":""}><span class="k">${j+1}</span><span>${o.d?date(o.d):e(o.r)}</span></button>`).join("")}</div>
-     <div class="fb" aria-live="polite">${done?`<span class="${S.pick===q.k?"yes":"nope"}">${w(S.pick===q.k?"right":"miss")}</span>`:""}</div>${done?nx:""}</div>`);
+// 3. игра
+const clash=(a,b)=>a[0]<=b[1]&&b[0]<=a[1];
+function opts(f){ // неверные варианты никогда не пересекаются с верным
+  if(f.type==="num"){
+    const [,,lo,hi,mn,mx,st,u]=f.x, ok=[[lo,hi]];
+    const add=v=>{if(ok.length<3&&v[0]>=mn&&v[1]<=mx&&!(v[0]===0&&lo>0)&&ok.every(z=>!clash(z,v)))ok.push(v)};
+    shuffle(NUM.filter(y=>y[7][1]===u[1]&&y[0]!==f.k)).forEach(y=>add([y[2],y[3]]));
+    const r=v=>+(mn+Math.round((v-mn)/st)*st).toFixed(4);
+    [.5,1.5,2,.25,.75,1.25,3].forEach(m=>{const a=r(lo*m);add([a,+(a+hi-lo).toFixed(4)])});
+    return shuffle(ok);
   }
+  let pool;
+  if(f.type==="date")pool=DATE.filter(y=>y[1].slice(0,4)!==f.x[1].slice(0,4)&&(y[1].length>4)===(f.x[1].length>4)).map(y=>y[0]);
+  else if(f.type==="abbr")pool=ABBR.map(y=>y[0]);
+  else pool=PAIR[f.g][1].map(y=>y[0]);
+  if(f.type==="date"&&f.x[1].length===4)return shuffle([f.x[1],"1980","2010"].filter((v,i,a)=>a.indexOf(v)===i));
+  return shuffle([f.k,...shuffle(pool.filter(k=>k!==f.k)).slice(0,2)]);
 }
-function check(){
-  const q=S.list[S.i],[k,,lo,hi,mn,mx]=q.x,v=S.val,far=v<lo?lo-v:v>hi?v-hi:0;
-  S.res=far<1e-9?1:far/(mx-mn)<=.07?.5:0;if(S.res===1)S.ok++;rec(k,S.res);run();foc("nx");
+const isOk=(f,o)=>f.type==="num"?o[0]===f.x[2]&&o[1]===f.x[3]:o===f.k||o===f.x[1];
+const oText=(f,o)=>f.type==="num"?span(f.x,o[0],o[1]):F[o]?ans(F[o]):date(o);
+const isHouse=()=>S.l&&S.l[0]==="l1";
+function prep(){S.pick=null;S.shake=null;S.miss=false;const f=F[S.q[0]];if(f&&!isHouse())S.o=opts(f)}
+function quiz(){
+  const f=F[S.q[0]];
+  if(!f)return finish();
+  const head=top()+`<div class="card">${prog(S.n-S.q.length,S.n)}`;
+  if(isHouse()){
+    const p=PART[f.k], ok=S.pick!==null;
+    return out(head+`<p class="q">${w("tapHouse").replace("{}",`<mark>${rng(p)}</mark>`)}</p><div class="stage">${house(S.shown.concat(ok?[p]:[]),{tap:!ok,shake:S.shake,hot:ok?p:null})}</div>
+     <div class="fb" aria-live="polite">${ok?`<span class="yes">${w("right")}</span> ${esc(hint(f))}`:S.miss?`<span class="nope">${w("notHere")}</span>`:""}</div>${ok?`<button class="btn wide" data-a="nx">${w("next")}</button>`:""}</div>`);
+  }
+  const dn=S.pick!==null, good=dn&&isOk(f,S.o[S.pick]);
+  out(head+`<p class="q">${esc(title(f))}</p>${about(f)?`<p class="hint abt">${esc(about(f))}</p>`:""}
+   <div class="opts three">${S.o.map((o,j)=>`<button class="opt big3 ${dn?(isOk(f,o)?"ok":S.pick===j?"no":""):""}" data-o="${j}" ${dn?"disabled":""}>${esc(oText(f,o))}</button>`).join("")}</div>
+   <div class="fb" aria-live="polite">${dn?(good?`<span class="yes">${w("right")}</span>`:`<span class="nope">${w("wrong")}</span> <b>${esc(ans(f))}</b><span class="note">${w("againQ")}</span>`)+memo(f):""}</div>
+   ${dn?`<button class="btn wide" data-a="nx">${w("next")}</button>`:""}</div>`);
 }
-const foc=a=>{const b=document.querySelector(`.play [data-a=${a}]`);if(b)b.focus({preventScroll:true})};
-
-// ---------- 3. лента времени ----------
-function startTime(){
-  const l=pickN(DATE,x=>x[0],7);S={scr:"time",line:[l[0]],queue:l.slice(1),n:6,i:0,ok:0,last:null,res:null};time();
-}
-function time(){
-  const cur=S.queue[0];
-  const item=d=>`<li class="${S.last===d[0]?(S.res?"good":"bad"):""}"><time>${date(d[1])}</time><b>${e(d[2])}</b><span>${e(d[3])}</span></li>`;
-  const gap=j=>cur?`<li class="gap"><button data-g="${j}">+ ${w("here")}</button></li>`:"";
-  out(head(w("g3"),Math.min(S.i+1,S.n),S.n)+`<div class="card">
-   ${cur?`<div class="nowdoc"><span>${w("put")}</span><b>${e(cur[2])}</b><small>${e(cur[3])}</small></div>`:`<p class="q" style="margin-bottom:8px">${S.ok} / ${S.n} ${w("score")}</p>`}
-   <div class="fb" aria-live="polite" style="margin-top:8px">${S.res===null?"":`${e(DATE.find(d=>d[0]===S.last)[2])}: <span class="${S.res?"yes":"nope"}">${w(S.res?"right":"no").toLowerCase()}</span>`}</div>
-   <ol class="tl">${gap(0)}${S.line.map((d,j)=>item(d)+gap(j+1)).join("")}</ol>
-   ${cur?"":`<div class="row"><button class="btn" data-a="time">${w("again")}</button><button class="btn sec" data-a="hub">${w("back")}</button></div>`}</div>`);
-}
-function put(j){
-  const d=S.queue.shift(); let r=S.line.findIndex(x=>x[1]>d[1]);if(r<0)r=S.line.length;
-  S.res=j===r;if(S.res)S.ok++;rec(d[0],S.res?1:0);S.line.splice(r,0,d);S.last=d[0];S.i++;time();
-}
-
-// ---------- 4. пары ----------
-function startPair(){
-  // набор, где меньше всего выучено
-  const sc=g=>g[1].reduce((a,p)=>a+((mem[p[0]]||{b:0}).b),0)+Math.random();
-  const g=PAIR.slice().filter(x=>x!==S.prev).sort((a,b)=>sc(a)-sc(b))[0];
-  S={scr:"pair",g,prev:g,L:shuffle(g[1]),R:shuffle(g[1]),done:{},bad:{},sel:null,err:null};pair();
-}
-function pair(){
-  const n=g=>S.g[1].length, fin=Object.keys(S.done).length===n();
-  const b=(p,side)=>{const id=side+p[0],dn=S.done[p[0]];return `<button data-pr="${id}" aria-pressed="${S.sel===id}" class="${dn?"dn":""} ${S.err&&S.err.includes(id)?"er shake":""}" ${dn?"disabled":""}>${e(p[side==="l"?1:2])}</button>`};
-  const order=S.g[1].map(p=>p[0]).filter(k=>S.done[k]);
-  out(head(w("g4"),Object.keys(S.done).length,n())+`<div class="card"><p class="q">${e(S.g[0])}</p>
-   ${fin?`<div class="done2">${S.g[1].map(p=>`<div><b>${e(p[1])}</b><span>${e(p[2])}${S.bad[p[0]]?" ✗":""}</span></div>`).join("")}</div>
-     <p class="q" style="margin:16px 0 0">${n()-Object.keys(S.bad).length} / ${n()} ${w("score")}</p><div class="row"><button class="btn" data-a="pair">${w("next")}</button><button class="btn sec" data-a="hub">${w("back")}</button></div>`
-   :`<div class="pairs"><div>${S.L.map(p=>b(p,"l")).join("")}</div><div>${S.R.map(p=>b(p,"r")).join("")}</div></div>`}</div>`);
-  S.err=null;
-}
-function tapPair(id){
-  if(!S.sel||S.sel[0]===id[0]){S.sel=S.sel===id?null:id;return pair()}
-  const a=S.sel.slice(1),b=id.slice(1);
-  if(a===b){S.done[a]=1;rec(a,S.bad[a]?0:1)}
-  else{S.bad[(S.sel[0]==="l"?S.sel:id).slice(1)]=1;S.err=[S.sel,id]}
-  S.sel=null;pair();
+function finish(){
+  const l=S.l, quizEnd=S.scr==="quiz";
+  if(l&&quizEnd&&!done[l[0]]){done[l[0]]=1;save(LK,done)}
+  const nl=l&&lessonNow(), bad=Object.keys(S.bad).length;
+  out(top()+`<div class="card first"><p class="big">${quizEnd?`${S.n-bad} ${w("of")} ${S.n}`:"✓"}</p>${quizEnd?`<p class="hint">${w("score")}</p>`:""}<p class="q">${w(!quizEnd?"finC":l?"fin":"finR")}</p>
+   ${l&&!quizEnd?`<button class="btn wide" data-a="quiz">${w("toPlay")}</button>`:nl?`<button class="btn wide" data-l="${nl[0]}">${w("nextL")}: ${e(nl[3])}</button>`:`<button class="btn wide" data-a="hub">${w("back")}</button>`}
+   <button class="btn sec wide" data-a="${l?(quizEnd?"quiz":"cards"):S.again}">${w("again")}</button></div>`);
 }
 
-function hubGo(){S={scr:"hub",prev:S.prev};hub()}
-const GO={hub:hubGo,rev:startRev,house:startHouse,slide:startSlide,time:startTime,pair:startPair,ins(){S.ins=true;house()},chk:check,nx(){S.i++;init();run()}};
+// ---------- действия ----------
+const run=(scr,q)=>{S.scr=scr;S.q=q;S.n=q.length;S.bad={};S.open=false;S.shown=[];if(scr==="quiz")prep();render()};
+const weak=ks=>shuffle(ks).sort((a,b)=>((mem[a]||{b:0}).b)-((mem[b]||{b:0}).b));
+function deck(d){S={name:{num:"dNum",doc:"dDoc",term:"dTerm"}[d],d,again:"deck"};run("cards",weak(ALL.filter(k=>F[k].deck===d)).slice(0,10))}
+function openLesson(id){S={l:LES.find(l=>l[0]===id),scr:"demo",i:0};demo()}
+const hubGo=()=>{S={scr:"hub"};hub()};
+const GO={hub:hubGo,deck:()=>deck(S.d),
+  rev(){const q=shuffle(due()).slice(0,15);if(!q.length)return hubGo();S={name:"due",again:"rev"};run("quiz",q)},
+  demo(){S.scr="demo";S.i=0;demo()},fwd(){S.i++;demo()},prev(){S.i--;demo()},
+  cards(){run("cards",S.l?S.l[5].slice():S.q)},quiz(){run("quiz",shuffle(S.l[5]))},
+  open(){S.open=true;cards();foc("[data-k='1']")},
+  nx(){const k=S.q.shift();if(isHouse())S.shown.push(PART[k]);else if(S.redo){S.q.push(k);S.redo=false}prep();quiz()}};
+const foc=s=>{const b=document.querySelector(".play "+s);if(b)b.focus({preventScroll:true})};
+function grade(v){const k=S.q.shift();if(v){if(!S.bad[k])rec(k,true)}else{S.bad[k]=1;rec(k,false);S.q.push(k)}S.open=false;cards();foc(".flip")}
+function pick(j){const f=F[S.q[0]],k=f.k,ok=isOk(f,S.o[j]);S.pick=j;if(ok){if(!S.bad[k])rec(k,true)}else{S.bad[k]=1;S.redo=true;rec(k,false)}quiz();foc("[data-a=nx]")}
+function tapPart(p){
+  const f=F[S.q[0]];if(S.scr!=="quiz"||!isHouse()||!f||S.pick!==null||S.shown.includes(p))return;
+  if(PART[f.k]===p){S.pick=0;S.shake=null;if(!S.bad[f.k])rec(f.k,true)}else{S.miss=true;S.bad[f.k]=1;S.shake=p;rec(f.k,false)}
+  quiz();
+}
 function click(ev){
-  const x=s=>ev.target.closest(s);let el;
-  if((el=x("[data-a]"))){const was=S.scr;GO[el.dataset.a]();if(S.scr!==was)$("#tabs").scrollIntoView({block:"start"});return}
-  if((el=x("[data-p]"))&&S.scr==="house")return tapPart(el.dataset.p);
-  if((el=x("[data-g]")))return put(+el.dataset.g);
-  if((el=x("[data-pr]"))&&!el.disabled)return tapPair(el.dataset.pr);
-  if((el=x("[data-o]"))&&!el.disabled){const q=S.list[S.i];S.pick=el.dataset.o;const ok=S.pick===q.k;if(ok)S.ok++;rec(q.k,ok?1:0);run();foc("nx")}
+  const x=s=>ev.target.closest(s), was=S.scr, wl=S.l;let el;
+  if((el=x("[data-a]")))GO[el.dataset.a]();
+  else if((el=x("[data-l]")))openLesson(el.dataset.l);
+  else if((el=x("[data-deck]")))deck(el.dataset.deck);
+  else if((el=x("[data-k]")))grade(+el.dataset.k);
+  else if((el=x("[data-o]"))&&!el.disabled)pick(+el.dataset.o);
+  else if((el=x("[data-p]")))tapPart(el.dataset.p);
+  if(S.scr!==was||S.l!==wl)$("#view").scrollIntoView({block:"start"});
 }
-function input(ev){if(ev.target.id==="rng"){S.val=+ev.target.value;document.querySelector(".sval").textContent=num(S.val)+unit(S.list[S.i].x)}}
-function key(ev){
-  if((ev.key==="Enter"||ev.key===" ")&&ev.target.closest&&ev.target.closest("g[data-p]")){ev.preventDefault();tapPart(ev.target.closest("g[data-p]").dataset.p)}
-  else if(ev.key==="Enter"&&ev.target.id==="rng"){ev.preventDefault();check()}
-}
-const render=()=>({hub,house,run,time,pair})[S.scr]();
-return {open:hubGo,render,click,input,key};
+function key(ev){const g=ev.target.closest&&ev.target.closest("g[role=button]");if(g&&(ev.key==="Enter"||ev.key===" ")){ev.preventDefault();tapPart(g.dataset.p)}}
+const render=()=>({hub,demo,cards,quiz})[S.scr]();
+return {open:hubGo,render,click,input(){},key};
 };
 
 </script>
