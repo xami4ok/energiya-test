@@ -119,6 +119,12 @@ footer{margin-top:28px;color:var(--mut);font-size:13px}
 .loss [role=button]{cursor:pointer}.loss [role=button]:hover .shape,.loss [role=button]:focus-visible .shape{stroke:var(--acc);stroke-width:4}.loss .hot .shape{fill:light-dark(#f8c9c4,#7a2c28);stroke:#e5484d;stroke-width:4}
 .flow path{stroke-dasharray:14 9;animation:flow 1.1s linear infinite}@keyframes flow{to{stroke-dashoffset:-23}}.shake{animation:shake .25s}@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
 @media(max-width:600px){.stage{min-height:230px}.docday em,.tiles em{font-size:20px}.docday{gap:6px}.docday .sheet{padding:26px 6px 10px}.docday .sheet span{font-size:12.5px;hyphens:auto}.sheet b{font-size:22px}}
+.tabbox{border-color:var(--acc)}
+.tab{width:100%;border-collapse:collapse;table-layout:fixed;margin:0 0 14px;font-size:16px;line-height:1.2}.tab th,.tab td{border:1.5px solid light-dark(#8a928b,#5d655e);padding:6px 3px;height:52px;text-align:center;font-weight:700;overflow-wrap:break-word}.tab small{display:block;font-weight:400;font-size:12px;margin-top:2px}.tab tbody th{font-size:14px}
+.tab .cc{background:light-dark(#dbeafa,#1c3550)}.tab .cm{background:light-dark(#faefcf,#4a3d14)}.tab .ch{background:light-dark(#fadcd3,#552a20)}.tab .off{opacity:.25}.tab .cur{outline:4px solid #f37021;outline-offset:-3px;font-size:26px}.tab .hit{color:var(--g)}
+.lad{display:flex;align-items:flex-end;justify-content:center;gap:6px;margin:0 auto 16px;width:100%;max-width:360px}.lad i{flex:1;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:26px;border-radius:8px 8px 0 0;background:var(--line);color:var(--mut)}.lad .on{background:#f37021;color:#141714}
+.rounds{display:flex;align-items:center;gap:8px;margin-bottom:14px}.rounds i{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:2px solid var(--line);font-style:normal;font-weight:700;font-size:14px}.rounds .on{border-color:var(--ink);background:var(--ink);color:var(--bg)}.rounds .ok{border-color:var(--g);background:var(--g);color:var(--bg)}.rounds span{font-weight:700;margin-left:4px;line-height:1.25}
+.ask2{font-weight:700;margin:0 0 8px}.vals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}.vals button{font:inherit;font-weight:700;font-size:15px;line-height:1.2;min-height:54px;padding:4px 2px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);cursor:pointer}.vals button:hover{border-color:var(--ink)}
 @media(prefers-reduced-motion:reduce){.flow path,.shake,.flip.back{animation:none}}
 @media(max-width:600px){.side{align-items:flex-start}.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:calc(-1*max(4vw,16px));margin-right:calc(-1*max(4vw,16px));padding:0 max(4vw,16px) 4px}.chips::-webkit-scrollbar{display:none}.chips button{flex:none;white-space:nowrap}nav.tabs button{padding:8px 13px;font-size:14px}}
 @media(max-width:600px){.result{grid-template-columns:minmax(0,1fr)}.opt{padding:11px 12px}}
@@ -1601,6 +1607,7 @@ d22:["Янги Қонундан сал кам 2,5 ой кейин: 19 октяб
 // LESSON: [id, раздел, рисунок, название, объяснение «как это устроено», ключи фактов]
 window.GAME_SEC={law:["Ҳужжатлар","Документы"],home:["Уй ва иссиқлик","Дом и тепло"],en:["Энергия ва қуёш","Энергия и солнце"],term:["Атамалар","Термины"]};
 window.GAME_LESSON=[
+["l19","home","tab",["Намлик жадвали: 4 та сон","Таблица влажности: 4 числа"],["",""],["t0h","t1h","t2h","t3h","t0m","t1m","t2m","t3m","t0c","t1c","t2c"]],
 ["l1","home","house",["Иссиқлик уйдан қаерга қочади?","Куда из дома уходит тепло?"],["Ичкарида иссиқ, ташқарида совуқ. Иссиқлик доим совуққа қараб юради: девор, том, дераза, пол ва вентиляция орқали. Ҳозир ҳар бирини кўрсатаман.","Внутри тепло, снаружи холодно. Тепло всегда идёт к холоду: через стены, крышу, окна, пол и вентиляцию. Сейчас покажу каждое место."],["h_wall","h_vent","h_roof","h_win","h_floor"]],
 ["l2","law","pyr",["ЎРҚ, ПФ, ПҚ, ВМҚ нима?","Что такое ЗРУ, УП, ПП и ПКМ?"],["Ҳарфлар ҳужжатни ким чиқарганини билдиради. Энг юқорида қонун, кейин Президент ҳужжатлари, кейин ҳукумат қарори.","Буквы говорят, кто издал документ. Выше всех закон, ниже документы Президента, ещё ниже постановления правительства."],["a1","a2","a3","a4"]],
 ["l3","law","doc:law",["Икки Қонун: эски ва янги","Два Закона: старый и новый"],["Энергия тежаш ҳақида икки қонунни билиш керак: эски – 1997 йил, янги – 2024 йил. Янгиси каттароқ ва синф, аудит қоидаларини белгилайди.","Об экономии энергии надо знать два закона: старый 1997 года и новый 2024 года. Новый больше, он задаёт правила про классы и аудит."],["d2","art97","d21","ch","art","m200","cls","aud"]],
@@ -1642,6 +1649,13 @@ const W={
   yes:["Билардим","Знал"],no:["Билмасдим","Не знал"],noP:["“Билмасдим” карточкалари яна қайтади","Карточки «Не знал» вернутся ещё раз"],
   mem:["Эслаб қолиш:","Как запомнить:"],right:["Тўғри!","Верно!"],wrong:["Нотўғри. Тўғри жавоб:","Неверно. Правильно:"],againQ:["Бу савол яна қайтади","Этот вопрос ещё вернётся"],
   tapHouse:["Расмда уйнинг шу қисмини босинг: {} иссиқлик қаердан чиқади?","Нажмите на часть дома: где уходит {} тепла?"],notHere:["Бу ер эмас. Яна бир уриниб кўринг.","Не здесь. Попробуйте ещё раз."],
+  tabNew:["Намлик жадвали: 4 та сон","Таблица влажности: 4 числа"],tabP:["3 раундда ёддан тўлдиринг","Заполните по памяти за 3 раунда"],
+  t0:["Фақат 4 та сонни ёдланг","Запомните только 4 числа"],t0p:["Жадвалда 11 та катак бор, лекин ҳаммаси шу 4 та сондан тузилган. Бу зина: ҳар қадамда бир поғона юқорига.","В таблице 11 клеток, но все они собраны из этих 4 чисел. Это лесенка: каждый шаг — на ступеньку выше."],
+  t1p:["{} {} дан бошланади. Пастга тушган сари зинадан юқорига чиқамиз.","{}: начинаем с {}. Идём по таблице вниз, а по лесенке вверх."],
+  tcP:["Совуқда зина қисқа: 75 дан кейин сон йўқ, шунинг учун ҳўл режим ҳам йўқ.","В холоде лесенка короткая: после 75 чисел нет, поэтому и мокрого режима нет."],
+  t5:["Бутун жадвал","Вся таблица"],t5p:["Боши: иссиқ 40, ўртача 50, совуқ 60. Тартиб: қуруқ → нормал → нам → ҳўл. Энди ёпамиз ва ёддан тўлдирамиз.","Начало: жарко 40, средне 50, холодно 60. Порядок: сухой → нормальный → влажный → мокрый. Теперь закроем и заполним по памяти."],
+  rd:["Раунд","Раунд"],rd0:["4 та катак ёпиқ","Закрыты 4 клетки"],rd1:["8 та катак ёпиқ","Закрыты 8 клеток"],rd2:["Ҳаммаси ёпиқ: ёддан","Закрыто всё: по памяти"],
+  put:["“?” турган катакка қайси сон тўғри келади?","Что стоит в клетке «?»"],rdOk:["Раунд тугади!","Раунд пройден!"],err:["Хатолар","Ошибок"],nextR:["Кейинги раунд","Следующий раунд"],again3:["Шу раундни қайтариш","Повторить раунд"],
   fin:["Дарс ўтилди!","Урок пройден!"],finC:["Карточкалар тугади","Карточки закончились"],finR:["Такрорлаш тугади","Повтор закончен"],score:["биринчи уринишда тўғри","верно с первого раза"],
   nextL:["Кейинги дарс","Следующий урок"],again:["Яна бир марта","Ещё раз"],of:["/","из"],
   vent:["Вентиляция","Вентиляция"],roof:["Том","Крыша"],wall:["Деворлар","Стены"],win:["Деразалар","Окна"],floor:["Пол","Пол"],
@@ -1665,10 +1679,23 @@ const span=(x,lo,hi)=>num(lo)+(hi>lo?"–"+num(hi):"")+unit(x);
 const MON=[["январь","января"],["февраль","февраля"],["март","марта"],["апрель","апреля"],["май","мая"],["июнь","июня"],["июль","июля"],["август","августа"],["сентябрь","сентября"],["октябрь","октября"],["ноябрь","ноября"],["декабрь","декабря"]];
 const mon=m=>ru()?MON[m-1][1]:la()?lat(MON[m-1][0]):MON[m-1][0];
 function date(s){const [y,m,d]=s.split("-");if(!m)return ru()?y+" год":la()?y+"-yil":y+" йил";return ru()?`${+d} ${mon(m)} ${y}`:`${la()?y+"-yil":y+" йил"} ${+d} ${mon(m)}`}
-const title=f=>f.type==="num"?t(f.x[1]):f.type==="date"?`${t(f.x[2])}: ${w(f.x[1].length>4?"when":"whenS")}`:f.type==="abbr"?`${t(f.x[2])} ${w("abbr")}`:`${t(f.x[1])}${/^(–|—)/.test(w("g"+f.g))?" ":": "}${w("g"+f.g)}`;
+const title=f=>f.type==="num"||f.type==="cell"?t(f.x[1]):f.type==="date"?`${t(f.x[2])}: ${w(f.x[1].length>4?"when":"whenS")}`:f.type==="abbr"?`${t(f.x[2])} ${w("abbr")}`:`${t(f.x[1])}${/^(–|—)/.test(w("g"+f.g))?" ":": "}${w("g"+f.g)}`;
 const ans=f=>f.type==="num"?span(f.x,f.x[2],f.x[3]):f.type==="date"?date(f.x[1]):f.type==="abbr"?t(f.x[3]):t(f.x[2]);
-const hint=f=>f.type==="num"?t(f.x[8]):f.type==="date"?(DH[f.k]?t(DH[f.k]):""):f.type==="abbr"?t(f.x[4]):"";
+const hint=f=>f.type==="num"?t(f.x[8]):f.type==="date"?(DH[f.k]?t(DH[f.k]):""):f.type==="abbr"?t(f.x[4]):f.type==="cell"?t(f.x[3]):"";
 const about=f=>f.type==="date"?t(f.x[3]):"";
+
+// ---------- таблица влажности: 4 числа, каждый столбец поднимается по лесенке ----------
+const LAD=[40,50,60,75];
+const TC=[["c",["Совуқ","Холодно"],["12 °C гача","до 12 °C"],2],["m",["Ўртача","Средне"],["12–24 °C","12–24 °C"],1],["h",["Иссиқ","Жарко"],["24 °C дан ортиқ","больше 24 °C"],0]];
+const TR=[["Қуруқ","Сухой"],["Нормал","Нормальный"],["Нам","Влажный"],["Ҳўл","Мокрый"]];
+const upto=n=>[n+" гача","до "+n], over=n=>[n+" дан ортиқ","больше "+n];
+function cellV(r,s){if(!r)return upto(LAD[s]);const lo=LAD[s+r-1],hi=LAD[s+r];return lo===undefined?null:r===3||hi===undefined?over(lo):[lo+"–"+hi,lo+"–"+hi]}
+const TV=[upto(40),upto(50),upto(60),["40–50","40–50"],["50–60","50–60"],["60–75","60–75"],over(60),over(75)];
+const CELL={};
+TC.forEach(([c,n,d,s])=>TR.forEach((rn,r)=>{const v=cellV(r,s);if(!v)return;const k="t"+r+c;
+  CELL[k]={r,c,v};
+  F[k]={k,type:"cell",deck:"num",x:[k,[rn[0]+" режим, "+n[0].toLowerCase()+" хона ("+d[0]+"): намлик неча %?",rn[1]+" режим, "+n[1].toLowerCase()+" ("+d[1]+"): какая влажность, %?"],v,
+    [n[0]+" "+LAD[s]+" дан бошланади, кейин зинадан юқорига: "+LAD.slice(s).join(" → "),n[1]+": начинаем с "+LAD[s]+", дальше вверх по лесенке: "+LAD.slice(s).join(" → ")]]}}));
 
 // ---------- память: коробки повторения ----------
 const KEY="es-trainer-play-v1", LK="es-trainer-lessons-v1", DAY=864e5, GAP=[3e5,DAY,3*DAY,7*DAY,21*DAY];
@@ -1755,6 +1782,7 @@ function hub(){
   out(`<div class="card first"><p class="hint">${w("hello")}</p>
     ${L?`<p class="q">${w("lesson")} ${i+1}. ${e(L[3])}</p><button class="btn wide" data-l="${L[0]}">${w(i?"go":"start")}</button>`:`<p class="q">${w("allDone")}</p>`}
     <div class="bar" style="margin:18px 0 8px"><div style="width:${(n/ALL.length*100).toFixed(1)}%"></div></div><div class="stat">${w("learned")}: <b>${n}</b> ${w("of")} ${ALL.length}</div></div>
+  ${done.l19?"":`<button class="duebox tabbox" data-l="l19"><b>${w("tabNew")}</b><span>40 · 50 · 60 · 75. ${w("tabP")}</span></button>`}
   ${d?`<button class="duebox" data-a="rev"><b>${w("due")}: ${d}</b><span>${w("dueP")}</span></button>`:""}
   <h2>${w("decks")}</h2><div class="decks">${[["num","dNum","25%"],["doc","dDoc",t(["ПФ","УП"])],["term","dTerm","λ"]].map(([a,b,s])=>`<button data-deck="${a}"><i>${s}</i><b>${w(b)}</b></button>`).join("")}</div>
   ${Object.keys(SEC).map(s=>`<h2>${e(SEC[s])}</h2><div class="lessons">${LES.filter(l=>l[1]===s).map(l=>`<button data-l="${l[0]}" class="${done[l[0]]?"ok":""}"><i>${done[l[0]]?"✓":LES.indexOf(l)+1}</i><b>${e(l[3])}</b><small>${known(l[5])}/${l[5].length}</small></button>`).join("")}</div>`).join("")}`);
@@ -1769,6 +1797,7 @@ const memo=f=>hint(f)?`<p class="memo"><b>${w("mem")}</b> ${esc(hint(f))}</p>`:"
 
 // 1. показ
 function demo(){
+  if(isTab())return tabDemo();
   const l=S.l, n=l[5].length+1, f=S.i?F[l[5][S.i-1]]:null;
   out(top()+`<div class="card">${prog(S.i+1,n)}
    ${f?`<p class="q">${esc(title(f))}</p><div class="stage">${factPic(f,l)}</div>${memo(f)}`
@@ -1780,7 +1809,7 @@ function cards(){
   const f=F[S.q[0]];
   if(!f)return finish();
   const doc=f.doc&&f.doc!=="std"?`style="--c:${COL[f.doc]}"`:"";
-  const face=f.type==="date"?`<b class="fbig">${e(f.x[2])}</b><span>${esc(about(f))}</span><span class="ask">${w(f.x[1].length>4?"when":"whenS")}</span>`:f.type==="num"?`<b class="fq">${e(f.x[1])}</b>`:`<b class="fbig">${e(f.type==="abbr"?f.x[2]:f.x[1])}</b><span class="ask">${w(f.type==="abbr"?"abbr":"g"+f.g).replace(/^[–—] /,"")}</span>`;
+  const face=f.type==="date"?`<b class="fbig">${e(f.x[2])}</b><span>${esc(about(f))}</span><span class="ask">${w(f.x[1].length>4?"when":"whenS")}</span>`:f.type==="num"||f.type==="cell"?`<b class="fq">${e(f.x[1])}</b>`:`<b class="fbig">${e(f.type==="abbr"?f.x[2]:f.x[1])}</b><span class="ask">${w(f.type==="abbr"?"abbr":"g"+f.g).replace(/^[–—] /,"")}</span>`;
   out(top()+`<div class="cardwrap">${prog(S.n-S.q.length,S.n)}
    ${S.open?`<div class="flip back" ${doc}><small>${esc(title(f))}</small><b class="${ans(f).length>14?"fmid":"fbig"}">${esc(ans(f))}</b>${f.type==="date"?`<span>${esc(about(f))}</span>`:""}${memo(f)}</div>
      <div class="row two"><button class="btn bad" data-k="0">${w("no")}</button><button class="btn good" data-k="1">${w("yes")}</button></div><p class="hint">${w("noP")}</p>`
@@ -1797,6 +1826,7 @@ function opts(f){ // неверные варианты никогда не пе�
     [.5,1.5,2,.25,.75,1.25,3].forEach(m=>{const a=r(lo*m);add([a,+(a+hi-lo).toFixed(4)])});
     return shuffle(ok);
   }
+  if(f.type==="cell"){const seen=[t(f.x[2])];return shuffle([f.k,...shuffle(Object.keys(CELL)).filter(k=>{const v=t(CELL[k].v);return !seen.includes(v)&&seen.push(v)}).slice(0,2)])}
   let pool;
   if(f.type==="date")pool=DATE.filter(y=>y[1].slice(0,4)!==f.x[1].slice(0,4)&&(y[1].length>4)===(f.x[1].length>4)).map(y=>y[0]);
   else if(f.type==="abbr")pool=ABBR.map(y=>y[0]);
@@ -1806,9 +1836,41 @@ function opts(f){ // неверные варианты никогда не пе�
 }
 const isOk=(f,o)=>f.type==="num"?o[0]===f.x[2]&&o[1]===f.x[3]:o===f.k||o===f.x[1];
 const oText=(f,o)=>f.type==="num"?span(f.x,o[0],o[1]):F[o]?ans(F[o]):date(o);
-const isHouse=()=>S.l&&S.l[0]==="l1";
+const isHouse=()=>S.l&&S.l[0]==="l1", isTab=()=>S.l&&S.l[2]==="tab";
 function prep(){S.pick=null;S.shake=null;S.miss=false;const f=F[S.q[0]];if(f&&!isHouse())S.o=opts(f)}
+const ladder=(s,n)=>`<div class="lad">${LAD.map((v,i)=>`<i class="${i>=s&&i<s+n?"on":""}" style="height:${46+i*22}px">${v}</i>`).join("")}</div>`;
+// o.show(k) — открыта ли клетка, o.cur — текущая, o.col — выделенный столбец
+function table(o){
+  return `<table class="tab"><thead><tr><th></th>${TC.map(c=>`<th class="c${c[0]}${o.col&&o.col!==c[0]?" off":""}">${e(c[1])}<small>${e(c[2])}</small></th>`).join("")}</tr></thead><tbody>${TR.map((rn,r)=>`<tr><th>${e(rn)}</th>${TC.map(c=>{const k="t"+r+c[0],x=CELL[k];return `<td class="c${c[0]}${o.col&&o.col!==c[0]?" off":""}${o.cur===k?" cur":""}${o.last===k?" hit":""}${o.cur===k&&o.shake?" shake":""}">${!x?"—":o.show(k)?e(x.v):o.cur===k?"?":""}</td>`}).join("")}</tr>`).join("")}</tbody></table>`;
+}
+function tabDemo(){
+  const i=S.i, n=5, col=[null,"h","m","c"][i], T=col&&TC.find(c=>c[0]===col);
+  const body=i===0?`<p class="q">${w("t0")}</p><div class="stage">${ladder(0,4)}</div><p class="say">${w("t0p")}</p>`
+   :T?`<p class="q">${e(T[1])}: ${e(T[2])}</p>${ladder(T[3],4)}${table({col,show:k=>CELL[k].c===col})}<p class="say">${w("t1p").replace("{}",e(T[1])).replace("{}",LAD[T[3]])}${col==="c"?" "+w("tcP"):""}</p>`
+   :`<p class="q">${w("t5")}</p>${table({show:()=>true})}<p class="say">${w("t5p")}</p>`;
+  out(top()+`<div class="card">${prog(i+1,n)}${body}<div class="row nav">${i?`<button class="btn sec" data-a="prev">${w("prev")}</button>`:""}<button class="btn grow" data-a="${i+1<n?"fwd":"quiz"}">${w(i+1<n?"next":"toPlay")}</button></div></div>`);
+}
+function tabRound(r){
+  const ks=S.l[5].slice();S.scr="quiz";S.rd=r;S.bad={};S.miss=false;S.shake=false;S.last=null;S.open=false;
+  S.q=r===2?shuffle(ks):shuffle(ks).slice(0,[4,8][r]);S.hide=S.q.slice();S.n=S.q.length;quiz();
+}
+function tabQuiz(){
+  const cur=S.q[0], b=Object.keys(S.bad).length;
+  if(!cur&&S.rd===2)return finish();
+  out(top()+`<div class="card"><div class="rounds">${[0,1,2].map(i=>`<i class="${i<S.rd||(i===S.rd&&!cur)?"ok":i===S.rd?"on":""}">${i+1}</i>`).join("")}<span>${w("rd")} ${S.rd+1}: ${w("rd"+S.rd)}</span></div>
+   ${table({cur,last:S.last,shake:S.shake,show:k=>!S.hide.includes(k)||!S.q.includes(k)})}
+   ${cur?`<p class="ask2">${w("put")}</p><div class="vals">${TV.map((v,i)=>`<button data-v="${i}">${e(v)}</button>`).join("")}</div><div class="fb" aria-live="polite">${S.miss?`<span class="nope">${esc(hint(F[cur]))}</span>`:""}</div>`
+    :`<p class="q" style="margin:16px 0 4px">${w("rdOk")}</p><p class="hint">${w("err")}: ${b}</p><button class="btn wide" data-a="nr">${w("nextR")}</button>${b?`<button class="btn sec wide" data-a="rr">${w("again3")}</button>`:""}`}</div>`);
+  S.shake=false;
+}
+function tapVal(i){
+  const k=S.q[0];if(!k)return;
+  if(t(TV[i])===t(CELL[k].v)){if(!S.bad[k]&&S.rd===2)rec(k,true);S.q.shift();S.last=k;S.miss=false}
+  else{if(!S.bad[k])rec(k,false);S.bad[k]=1;S.miss=true;S.shake=true}
+  quiz();
+}
 function quiz(){
+  if(isTab())return tabQuiz();
   const f=F[S.q[0]];
   if(!f)return finish();
   const head=top()+`<div class="card">${prog(S.n-S.q.length,S.n)}`;
@@ -1841,7 +1903,7 @@ const hubGo=()=>{S={scr:"hub"};hub()};
 const GO={hub:hubGo,deck:()=>deck(S.d),
   rev(){const q=shuffle(due()).slice(0,15);if(!q.length)return hubGo();S={name:"due",again:"rev"};run("quiz",q)},
   demo(){S.scr="demo";S.i=0;demo()},fwd(){S.i++;demo()},prev(){S.i--;demo()},
-  cards(){run("cards",S.l?S.l[5].slice():S.q)},quiz(){run("quiz",shuffle(S.l[5]))},
+  cards(){run("cards",S.l?S.l[5].slice():S.q)},quiz(){isTab()?tabRound(0):run("quiz",shuffle(S.l[5]))},nr(){tabRound(S.rd+1)},rr(){tabRound(S.rd)},
   open(){S.open=true;cards();foc("[data-k='1']")},
   nx(){const k=S.q.shift();if(isHouse())S.shown.push(PART[k]);else if(S.redo){S.q.push(k);S.redo=false}prep();quiz()}};
 const foc=s=>{const b=document.querySelector(".play "+s);if(b)b.focus({preventScroll:true})};
@@ -1859,6 +1921,7 @@ function click(ev){
   else if((el=x("[data-deck]")))deck(el.dataset.deck);
   else if((el=x("[data-k]")))grade(+el.dataset.k);
   else if((el=x("[data-o]"))&&!el.disabled)pick(+el.dataset.o);
+  else if((el=x("[data-v]")))tapVal(+el.dataset.v);
   else if((el=x("[data-p]")))tapPart(el.dataset.p);
   if(S.scr!==was||S.l!==wl)$("#view").scrollIntoView({block:"start"});
 }
